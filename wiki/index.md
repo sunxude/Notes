@@ -1,0 +1,397 @@
+# Wiki Index
+
+> 自动生成的知识库目录
+
+> Note: Text in backticks after page names shows aliases — alternative names, abbreviations, or translations.
+
+
+## 实体
+
+- [[entities/hal_adcex_calibration_start|hal_adcex_calibration_start]] `aliases: ADC 校准启动函数, ADC Calibration Start` `source: 项目所遇到的问题_321c70` - HAL_ADCEx_Calibration_Start 是 STM32 HAL 库中用于启动 [[ADC]] 内部校准的接口函数，在该踩坑记录中作为 ADC 使用前的必备步骤出现。笔记给出的调用形式为
+- [[entities/示波器|示波器]] `aliases: Oscilloscope, 普通示波器` `source: can_fd与stm32_jh11问答整理_16ab3b` - 在[[sources/can_fd与stm32_jh11问答整理_16ab3b|相关问答整理]]中，示波器是测量CAN物理层差分波形的主要仪器，作者主张优先观察收发器外侧的CAN_H、CAN_L及其差
+- [[entities/逻辑分析仪|逻辑分析仪]] `aliases: LA, Logic Analyzer, 逻辑分析仪波形` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - 逻辑分析仪（Logic Analyzer，LA）是一种采集并显示数字信号时序波形的调试仪器，在嵌入式总线调试中常用于直观观察帧结构、位时序与异常电平。在本次 [[STM32G474VET6]] 与 [
+- [[entities/达妙-jh11-电机|达妙-jh11-电机]] `aliases: JH11, JH11 电机, 达妙电机` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - 达妙 JH11 是一款支持 CAN FD 通信的关节电机，在本调试记录中作为 [[STM32G474VET6]] 的控制对象与总线对端节点出现。它通过 [[TCAN1642]] 收发器接入总线，接收主
+- [[entities/stm32g474_canfd_jh11_调试记录|stm32g474_canfd_jh11_调试记录]] `aliases: STM32G474 CANFD 调试记录, JH11 CAN FD 调试, FDCAN 控制 JH11 调试记录` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - 本页记录一次嵌入式现场调试事件：使用 [[STM32G474VET6]] 的 FDCAN 外设，以 CAN FD 方式（仲裁段 1 Mbps、数据段 5 Mbps）控制 [[达妙 JH11 电机]] 
+- [[entities/stm32g474vet6|stm32g474vet6]] `aliases: STM32G474, STM32G474VE, STM32G4` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - STM32G474VET6 是意法半导体（STMicroelectronics）STM32G4 系列的一款微控制器，在本记录中担任控制 [[达妙 JH11 电机|达妙 JH11 电机]]的主控芯片，并
+- [[entities/tcan1642|tcan1642]] `aliases: CAN FD 收发器, 收发器, TCAN1642 收发器` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - TCAN1642 是调试记录中使用的 CAN FD 收发器型号，位于 [[STM32G474VET6]] 的 FDCAN 控制器与物理总线之间，承担电平转换与总线驱动功能。源文件明确指出该器件支持 [
+- [[entities/stm32|stm32]] `aliases: STM32 微控制器, STM32 MCU, 意法半导体 STM32` `source: can_b94ddd` - STM32 是意法半导体（ST）推出的 32 位微控制器系列，在本笔记中作为 CAN 通信的软硬件落地平台出现，即把 CAN 协议的位时序、采样点等理论参数映射到具体寄存器与库函数上的载体。笔记记录了
+- [[entities/stm32cubemx|stm32cubemx]] `aliases: CubeMX, STM32 CubeMX, STM32CubeMX 配置工具` `source: 时钟树详解_74d192` - STM32CubeMX 是 STM32 生态中的图形化配置工具，也是文中所有时钟配置动作的落地入口：几乎所有对 [[时钟树]] 的观察与调整，最终都要在该工具的 Clock Configuration
+- [[entities/stm32-hal-库|stm32-hal-库]] `aliases: HAL 库, HAL_FDCAN, STM32Cube HAL, HAL库` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - STM32 HAL 库（Hardware Abstraction Layer）是 ST 随 STM32Cube 体系提供的硬件抽象层固件库，为 [[STM32G474VET6]] 等 MCU 的外设提
+- [[entities/fdcan|fdcan]] `aliases: FDCAN 外设, CAN FD 控制器, Flexible Data Rate CAN` `source: can_fd与stm32_jh11问答整理_16ab3b` - FDCAN（Flexible Data Rate CAN）是 [[STM32G474VET6|STM32G474VET6]] 内部集成的可变速率 CAN 控制器外设，在本文所述的调试场景中，它是 ST
+- [[entities/iwdg|iwdg]] `aliases: 独立看门狗, Independent Watchdog` `source: stm32各外设计算方法_453dbc` - IWDG（Independent Watchdog，独立看门狗）是 STM32 微控制器内部的一个独立看门狗定时器。其时钟源为芯片内部的低速振荡器 [[LSI]]，与系统主时钟相互独立，因此即使主时钟
+- [[entities/sse指令集|sse指令集]] `aliases: SSE, Streaming SIMD Extensions, xmmintrin.h` `source: 性能优化技术详解_f209ab` - SSE（Streaming SIMD Extensions，流式单指令多数据扩展）是 x86 处理器上的 [[concepts/simd-单指令多数据|SIMD（单指令多数据）]] 扩展指令集，属于 
+- [[entities/pthread|pthread]] `aliases: POSIX线程, POSIX线程库, POSIX Threads` `source: 性能优化技术详解_f209ab` - pthread（POSIX Threads，POSIX 线程）是 C 语言中实现多线程编程的标准库/编程接口，源文档称"在C语言中，我们可以使用POSIX线程（pthread）库来实现多线程"。使用该
+- [[entities/bms|bms]] `aliases: 电池管理系统, Battery Management System, Bms_Manager` `source: 框架写法_040c02` - BMS 是本文工程管理中的电池管理系统（Battery Management System），按电池组划分为 A、B 两组，分别由 `Bms_Manager.Bms_A_Info` 与 `Bms_Ma
+- [[entities/c语言|c语言]] `aliases: C programming language` `source: 链表_19e3f1` - C语言是一种通用的、过程式编程语言，提供结构体、指针和动态内存分配等底层机制，常用于系统编程与数据结构实现；链表节点即通过其结构体与指针定义，并用 `malloc` 申请空间。程序退出方面，C语言提供
+
+## 概念
+
+- [[concepts/初始化|初始化]] `aliases: Initialization, Init, 初始化流程` `source: 项目所遇到的问题_321c70` - 初始化指外设与中断在正式使用前必须完成的启动与配置流程。按源文件的说法，无论是[[中断]]还是[[外设]]，都需要在初始化阶段进行 start（启动），否则无法正常工作。它是嵌入式开发中启动配置的总纲
+- [[concepts/校准|校准]] `aliases: Calibration, ADC校准, ADC Calibration` `source: 项目所遇到的问题_321c70` - 校准是笔记中针对 [[ADC]] 提出的前置操作，被表述为“使用之前一定要校准”。它是在进行 ADC 采样之前必须执行的准备步骤，用于保证采样精度。
+- [[concepts/中断|中断]] `aliases: Interrupt, 中断机制, IRQ` `source: 项目所遇到的问题_321c70` - 中断（Interrupt）是嵌入式系统（如 STM32）中外设或软件事件向处理器发出的异步通知机制，处理器暂停当前执行流并转入相应的中断服务程序。在本笔记的语境中，中断被作为「关于各外设」一节里与普通
+- [[concepts/外设|外设]] `aliases: Peripheral, Peripherals, 外设模块` `source: 项目所遇到的问题_321c70` - 外设（Peripheral）指微控制器上除内核之外的各类功能模块，如 [[ADC]]、[[DMA]]、定时器与通信接口等。在本笔记的语境中，外设是覆盖面最广的类别，整份记录基本按外设分节组织（各外设、
+- [[concepts/原理图|原理图]] `aliases: 电路原理图, Schematic, 电路图` `source: 项目所遇到的问题_321c70` - 原理图是描述硬件电路连接关系的图纸，用于标明元器件之间的电气连接、引脚定义以及上下拉电阻等硬件配置。在本笔记中，原理图被作为软件侧低功耗配置的硬件依据提出：配置引脚上下拉时必须以原理图为准。
+- [[concepts/项目所遇到的问题|项目所遇到的问题]] `aliases: STM32 踩坑记录, 嵌入式开发踩坑记录, 项目踩坑笔记` `source: 项目所遇到的问题_321c70` - 《项目所遇到的问题》是一份面向嵌入式开发（STM32 项目）的实战踩坑记录。它以"问题—结论"的形式，按主题分节记录了开发过程中遇到的具体问题及对应的配置结论，属于可直接复用的工程备忘录，而非原理性讲
+- [[concepts/标志位|标志位]] `aliases: 标志比特, flag bit, Flag` `source: 项目所遇到的问题_321c70` - 标志位是嵌入式系统与外设中用于记录某一配置项或状态信息的比特（bit）。在低功耗场景中，它通常由硬件或固件在运行过程中被置起，若在进入低功耗流程前未显式清除，残留的标志位会使状态机或外设的状态判断发生
+- [[concepts/上下拉|上下拉]] `aliases: 上拉下拉电阻, 上下拉电阻配置, Pull-up/Pull-down` `source: 项目所遇到的问题_321c70` - 上下拉指电路设计中为引脚配置上拉电阻或下拉电阻的做法，其作用是在引脚未被主动驱动时将其电平钳位到确定的高电平或低电平。在嵌入式低功耗设计中，上下拉配置必须依据原理图上标注的上下拉状态来确定。
+- [[concepts/空指针|空指针]] `aliases: 空指针异常, Null Pointer, 空指针引用` `source: 项目所遇到的问题_321c70` - 空指针是本笔记中明确记录的一种运行时故障现象，指任务表中残留的无效条目被代码当作有效指针访问，从而产生非法访问。笔记将其成因直接归为任务表未清理无用任务：一旦没有及时把废弃任务从任务表中剔除，就会在后
+- [[concepts/circular|circular]] `aliases: 循环模式, DMA 循环模式, Circular Mode` `source: 项目所遇到的问题_321c70` - circular 指 DMA（直接存储器访问）的循环传输模式（Circular Mode），即 DMA 在完成一轮传输后自动将传输计数器复位并重新开始搬运数据，而不是在单次传输完成后停止。在 STM3
+- [[concepts/低功耗|低功耗]] `aliases: Low Power` `source: 项目所遇到的问题_321c70` - 低功耗是笔记中「关于低功耗」小节所讨论的主题，指设备或电路在工作时把功耗控制在较低水平的配置与调试要求。笔记记录了两条来自实战的具体经验：其一，低功耗配置必须参照[[原理图]]上的[[上下拉]]电阻来
+- [[concepts/dma-continuous-requests|dma-continuous-requests]] `aliases: DMA 连续请求, DMA 连续传输请求, DMA Continuous Requests` `source: 项目所遇到的问题_321c70` - DMA Continuous Requests 是一个与 ADC 采样配合使用的配置选项，用于保证由 DMA 承接的转换请求能够连续不断地发出。笔记在 ADC 小节中将它列为必须使能的配置项之一，并以
+- [[concepts/dma|dma]] `aliases: 直接存储器访问, Direct Memory Access, DMA 模式` `source: 项目所遇到的问题_321c70` - DMA（Direct Memory Access，直接存储器访问）是用于在外设与存储器之间直接搬运数据、无需 CPU 逐次干预的数据传输机制。在本知识库的来源笔记中，DMA 是 [[ADC]] 配置场
+- [[concepts/adc|adc]] `aliases: 模数转换器, Analog-to-Digital Converter, 模数转换` `source: 项目所遇到的问题_321c70` - ADC（Analog-to-Digital Converter，模数转换器）是嵌入式项目中用于将模拟信号转换为数字量的外设。在本项目的笔记中，ADC 是"关于 ADC"小节的讨论对象，其重点并非转换原
+- [[concepts/高阻态|高阻态]] `aliases: 高阻状态, High-Z, Hi-Z` `source: gpio的8个模式_ed86d1` - 高阻态是指引脚内部既不主动输出高电平、也不主动输出低电平，对外呈现极大阻抗的一种电气状态，其效果近似于「悬空」或「断开」。处于该状态的引脚不参与电平驱动，引脚上的实际电压完全由外部电路（外部信号源、上
+- [[concepts/默认参数|默认参数]] `aliases: 缺省参数, default argument, 默认实参` `source: 函数参数_ad9f0a` - 默认参数又称缺省参数或默认实参，英文作 default argument。它是一种语言特性：调用函数时可以省略部分实参，被省略的位置由函数声明处预先给出的缺省值填充。[[C语言]]并不原生支持这一特性
+- [[concepts/非法内存访问|非法内存访问]] `aliases: 非法访问, illegal memory access` `source: 栈溢出_4802a7` - 非法内存访问是指程序试图读取或写入不属于自己的内存区域的行为。在[[栈溢出]]场景中，程序访问超出栈空间范围的内存区域，这种越界访问即构成非法内存访问。操作系统通过[[内存管理器]]检测此类访问：内存
+- [[concepts/静态链接|静态链接]] `aliases: static linking, 静态链接方式` `source: 库_3f7c1d` - 静态链接是应用程序与库结合的两种方式之一，与[[动态链接]]并列，指在程序构建过程中把[[静态库]]的目标码直接并入可执行文件的做法。文章在定义[[程序库]]时以“静态链接或动态链接”的二分方式提出这
+- [[concepts/非阻塞日志|非阻塞日志]] `aliases: 异步日志, 环形缓冲日志, Log_Printf` `source: 框架写法_040c02` - 非阻塞日志是一种把日志格式化与串口输出从实时路径中剥离的嵌入式日志实现方法。其核心思路是：调用点只负责把日志内容格式化进内存缓冲并立即返回，真正的串口发送交由调度器轮询与中断回调异步完成，从而让日志调
+- [[concepts/静态库|静态库]] `aliases: 静态链接库, Static Library` `source: 库_3f7c1d` - 静态库（Static Library）是源文明确划定的两种库类型之一，与[[concepts/动态库共享库|动态库（共享库）]]相对而立。其决定性特征是：静态库的代码在程序的[[concepts/链接
+- [[concepts/集合和映射字典或哈希表|集合和映射字典或哈希表]] `aliases: 集合与映射, Set and Map, Map/Set` `source: 数据结构_7777d1` - 集合（Set）与映射（Map，又称字典 Dictionary）是两种重要的抽象数据结构。集合用于存储**互不重复**的元素，其关注点是"某个元素是否属于该集合"；映射用于存储**键值对**（key-v
+- [[concepts/非加权图|非加权图]] `aliases: Unweighted Graph, 无权图` `source: 数据结构_7777d1` - 非加权图是指图中的边不带权重值的图结构，即所有边被视为具有相同的重要性。在非加权图中，两点之间要么存在连接，要么不存在连接，不存在"连接强度"或"代价"的概念。它与[[加权图]]相对，是[[图]]数据
+- [[concepts/阻塞-printf|阻塞-printf]] `aliases: 同步串口打印, printf 阻塞, Blocking printf` `source: 框架写法_040c02` - 阻塞 printf 指在主循环或周期任务中直接调用 `printf` 输出调试信息，函数经由 UART 以轮询（polling）方式逐字节发送，必须等待整条字符串全部发送完毕才返回调用点。在源文件的语
+- [[concepts/隐性电平|隐性电平]] `aliases: Recessive, 隐形电平, 隐性位` `source: can_b94ddd` - 隐性电平是 [[CAN]] 总线上的两种电平状态之一，在笔记给出的电平标准中对应逻辑值 1（原文表述为“隐形电平为1”）。它与 [[显性电平]] 互斥，同一时刻总线只能呈现其中一种状态，二者的交替构成
+- [[concepts/队列|队列]] `aliases: Queue, 队列结构` `source: 数据结构_7777d1` - 队列（Queue）是一种先进先出（FIFO，First In First Out）的数据结构。元素从队尾（rear）加入，称为入队（enqueue）；从队头（front）移除，称为出队（dequeue
+- [[concepts/队列溢出诊断|队列溢出诊断]] `aliases: g_evt_drop_cnt, 丢弃计数, 队列溢出检测` `source: 框架写法_040c02` - 队列溢出诊断是事件投递接口 `Event_Post` 中的一项内建设计：当环形队列已满（即 `next == g_evt_tail`）时，接口既不阻塞也不等待，而是递增丢弃计数器 `g_evt_dro
+- [[concepts/隐式调度|隐式调度]] `aliases: 裸标志轮询, FLAG1MS 写法, Implicit Scheduling` `source: 框架写法_040c02` - 隐式调度是一种对现有单片机/嵌入式主循环写法的定性判断：程序使用 `FLAG1MS`、`FLAG10MS` 这类**裸标志位**，在 `main` 的 `while` 循环里用一串 `if` 逐个判断
+- [[concepts/限制递归深度|限制递归深度]] `aliases: limit recursion depth, 限制递归的深度, 递归深度限制` `source: 栈溢出_4802a7` - 限制递归深度是一种用于避免[[栈溢出]]的编程方法。其核心要求是：在使用[[递归]]时，确保递归调用的层次数不会超过程序可用的[[栈空间]]大小，因为每一次递归调用都会在调用栈上压入新的栈帧，层次过深
+- [[concepts/链接阶段|链接阶段]] `aliases: 链接期, 链接时期, Linking Stage` `source: 库_3f7c1d` - 链接阶段指源程序从目标文件被组合成可执行程序的构建环节。在本 Wiki 的语境中，这一概念主要作为区分库类型的时间维度：判断一个库是[[静态库]]还是[[动态库（共享库）|动态库]]，关键看它的代码是
+- [[concepts/错误计数器tecrec|错误计数器tecrec]] `aliases: TEC/REC, 发送错误计数值（TEC）, 接收错误计数值（REC）` `source: can_b94ddd` - 错误计数器是 CAN 总线协议中用于量化节点出错程度、并驱动节点错误状态迁移的内部机制。它由两个方向独立的计数器构成：**发送错误计数值（TEC，Transmit Error Counter）** 统
+- [[concepts/阈值电压|阈值电压]] `aliases: Threshold Voltage, 门限电压, Vth` `source: gpio的8个模式_ed86d1` - 阈值电压（Threshold Voltage，常记为 Vth）是 GPIO 输入电路中用于判定电平高低的分界电压。只有当外部信号的电压越过这一门限时，引脚才会被内部电路认定为完成了一次电平翻转。它是数
+- [[concepts/链表实现的栈|链表实现的栈]] `aliases: Linked-list Stack, 链式栈, Linked Stack` `source: 栈_1b1538` - 链表实现的栈，也称链式栈，是用[[链表]]作为底层存储结构的[[栈]]。它的栈顶对应链表的头节点，每个节点包含数据域和指向下一个节点的指针。入栈和出栈都在链表头部进行，遵循后进先出原则。
+- [[concepts/野指针|野指针]] `aliases: dangling pointer, 悬空指针` `source: 指针_092fed` - 野指针（dangling pointer，又称悬空指针）是指向其内存已被释放，或从未被初始化过的内存的指针。指针变量中保存的地址已经不再有效：它指向的堆内存可能已被 `free` 归还、已被重新分配给
+- [[concepts/错误检测通知恢复功能|错误检测通知恢复功能]] `aliases: 错误检测与恢复, Error Detection and Recovery, 错误处理机制` `source: can_b94ddd` - 错误检测、通知、恢复功能是 [[CAN]] 的核心特点之一，构成 CAN 高可靠性的基础。该功能指总线上所有单元均具备错误检测能力；任一单元检测到错误后立即向总线上其他所有单元广播该错误；正在发送消息
+- [[concepts/链表|链表]] `aliases: 链式存储, Linked List` `source: 链表_19e3f1` - 链表是一种常见的线性数据结构，用于存储线性数据集合。在C语言中，链表由一系列节点组成，每个节点包含数据域和指向下一个节点的指针域，节点通过指针动态连接，不需要连续的内存空间。与数组相比，链表在插入和删
+- [[concepts/重载值|重载值]] `aliases: Reload Value, 重装载值, IWDG重载值` `source: stm32各外设计算方法_453dbc` - 重载值是独立看门狗 [[iwdg]] 计数器的初值。计数器自该值开始向下递减，递减至 0 时触发系统复位，因此重载值直接决定了看门狗的超时时长。源文件给出的关系式为「超时时间 = 重载值 / 计数器频
+- [[concepts/采样点|采样点]] `aliases: Sample Point, 采样位置, 取样点` `source: stm32各外设计算方法_453dbc` - 采样点（Sample Point）是 CAN 帧位时间中的一个具体时刻，位于时间段1（BS1）结束、时间段2（BS2）开始的交界位置。CAN 控制器在该时刻读取总线电平，并据此判定当前位的逻辑值（显性
+- [[concepts/遍历单链表|遍历单链表]] `aliases: 单链表遍历, 遍历链表, Traverse Singly Linked List` `source: 链表_19e3f1` - 遍历单链表是指从链表头节点之后的首个数据节点开始，沿着各节点的 `next` 指针顺序向后移动，逐个访问链表中每个元素的过程。其核心是使用一个工作指针，在非空条件下不断前进，直到链表末尾。该操作也常被
+- [[concepts/退出状态|退出状态]] `aliases: 退出状态码, exit status, exit code` `source: 退出方式_0553aa` - 退出状态是程序结束时返回给操作系统或父进程的整数值，用于指示程序是正常结束还是异常结束。在 C 程序中，`main` 函数返回 `0` 通常表示成功，返回非 `0` 值表示错误或异常；`exit` 函
+- [[concepts/遥控帧|遥控帧]] `aliases: 远程帧, Remote Frame` `source: can_b94ddd` - 遥控帧（Remote Frame）是 CAN 总线上与数据帧并列的第二种帧类型，其用途被定义为「用于接收单元向具有相同 ID 的发送单元请求数据的帧」。它承载 CAN 的远程数据请求特性：某个单元可以
+- [[concepts/递归|递归]] `aliases: Recursion, 递归函数, recursive function` `source: 栈_1b1538` - 递归是一种编程技术，指函数在其定义中直接或间接地调用自身。每次递归调用时，系统将当前执行状态（包括局部变量与返回地址）压入调用栈；递归结束后，系统从栈中按后进先出（LIFO）的顺序逐个恢复这些状态，直
+- [[concepts/退出方式|退出方式]] `aliases: 程序退出方式, 进程退出, Program Exit Methods` `source: 退出方式_0553aa` - 退出方式指 C 语言程序结束执行、终止进程的机制，主要包括 [[concepts/main函数的返回值|main函数的返回值]]、[[concepts/exit函数|exit函数]]、[[concep
+- [[concepts/迭代|迭代]] `aliases: iteration, 循环迭代` `source: 性能优化技术详解_f209ab` - 在源文语境中，迭代指循环体的一次完整执行，是讨论循环展开技术时的基本计量单位。循环展开通过增加每次迭代中执行的操作数来减少循环次数，因此“迭代”既是循环执行的计数单位，也是衡量优化收益与代价的粒度。
+- [[concepts/进程间通信ipc|进程间通信ipc]] `aliases: IPC, Inter-Process Communication` `source: 退出方式_0553aa` - 进程间通信（IPC，Inter-Process Communication）是操作系统提供的一组机制，用于在多个进程之间交换数据、同步状态和协调执行。IPC使得相互独立的进程能够以受控方式共享信息和协
+- [[concepts/软定时器|软定时器]] `aliases: Soft Timer, SoftTimer_t, 软件定时器` `source: 框架写法_040c02` - 软定时器是一种完全基于系统时基（`HAL_GetTick()`）用软件实现的定时机制。它用一张 `SoftTimer_t` 定时器表，取代 `FLAG10MS`/`FLAG100MS`/`FLAG50
+- [[concepts/运行时|运行时]] `aliases: 运行期, Runtime, 程序运行时` `source: 库_3f7c1d` - 运行时指程序已经完成编译、链接并被载入执行之后所处的阶段与状态。在本文的语境中，它是划分库加载时机的两条时间轴之一，与[[链接阶段]]相对：动态库的代码并不在链接阶段被复制进程序，而是在程序运行时由系
+- [[concepts/远程数据请求|远程数据请求]] `aliases: Remote Data Request, 远程请求, 遥控请求` `source: can_b94ddd` - 远程数据请求是 CAN 总线协议提供的一种通信机制：总线上任一单元可以通过发送**遥控帧**（Remote Frame）主动请求其他单元发送某个指定标识符的数据，而不必被动等待对方周期性地广播。源文件
+- [[concepts/超时等待|超时等待]] `aliases: 超时检测, Timeout Waiting, 超时等待法` `source: 固件升级_a592f9` - 超时等待是 [[Bootloader]] 判断是否进入升级模式的一种方法：设备上电后，在设定时间（如 1 秒）内等待升级信号；若未收到信号，则 [[跳转]] 到 APP 正常运行。
+- [[concepts/运行时任务挂起恢复|运行时任务挂起恢复]] `aliases: Task_Suspend/Task_Resume, 运行时任务控制, Task Suspend/Resume` `source: 框架写法_040c02` - 运行时任务挂起/恢复是[[调度器]]基于[[任务表]]提供的一种动态控制能力：每个 `Task_t` 结构体带有 `state` 字段，任务可处于 `RUNNING`、`SUSPENDED` 或 `S
+- [[concepts/运算符优先级与结合性|运算符优先级与结合性]] `aliases: 声明解读法则, 结合顺序, 运算符优先级, Operator Precedence and Associativity` `source: 指针_092fed` - 运算符优先级与结合性是 C 语言中决定表达式与声明内部各运算符"先与谁结合"的规则集合。在解读复杂声明时，它体现为一套通用法则：从标识符处开始，先观察与它直接结合的是 `*`、`[]` 还是 `()`
+- [[concepts/过载帧|过载帧]] `aliases: Overload Frame, 过载帧（Overload Frame）, CAN 过载帧` `source: can_b94ddd` - 过载帧（Overload Frame）是 CAN 协议规定的五种帧类型之一。它由接收单元主动发出，用于通知总线上的其他单元：自己尚未做好接收准备，请求推迟下一帧（数据帧或遥控帧）的接收。在整个 CAN
+- [[concepts/跳转|跳转]] `aliases: Bootloader跳转, 程序跳转, Jump` `source: 固件升级_a592f9` - 跳转（Jump）在固件升级语境中，指程序执行流在两个独立固件镜像之间切换的过程：从 [[Bootloader]] 进入 [[APP]]，或由 APP 跳回 [[Bootloader]]。它不经过正常的
+- [[concepts/超时检测机制|超时检测机制]] `aliases: 起振超时检测, 时钟起振检测, 超时保护机制` `source: 时钟树详解_74d192` - 超时检测机制是一种面向时钟系统可靠性的软件设计方法：在等待外部晶振起振、锁相环锁定或时钟切换完成等关键状态时设置最大等待时间；一旦超过阈值，即判定相应操作失败，并触发切换到内部时钟、降级运行或报错等处
+- [[concepts/超时时间|超时时间]] `aliases: 溢出时间, Timeout, 看门狗超时时间` `source: stm32各外设计算方法_453dbc` - 超时时间是看门狗外设的关键参数，指计数器从启动到溢出（或跨越窗口）所需的时间。在该时间内未完成喂狗，看门狗将触发复位。对于独立看门狗与窗口看门狗，超时时间的计算方式不同，分别对应长周期兜底复位与短周期
+- [[concepts/调度器scheduler|调度器scheduler]] `aliases: Scheduler, Scheduler_Run, 调度器` `source: 框架写法_040c02` - 调度器是框架的运行核心，由 `Scheduler_Run()` 承载。`main()` 只调用一次 `Scheduler_Run()`，且该函数永不返回，因此整个程序的执行流程完全由调度器接管。其职责
+- [[concepts/设置栈空间大小|设置栈空间大小]] `aliases: set stack size, 配置栈空间大小, 栈空间配置` `source: 栈溢出_4802a7` - 设置栈空间大小是一种通过编译器选项或运行环境配置，为程序显式指定可用栈内存容量的方法，用于规避因栈空间分配不足而引发的[[栈空间|栈溢出]]。它直接针对“未正确指定栈空间的大小”这一常见成因，属于[[
+- [[concepts/读写索引|读写索引]] - No summary
+- [[concepts/计数器频率|计数器频率]] `aliases: Counter Frequency, 计数时钟频率, 计数器时钟频率` `source: stm32各外设计算方法_453dbc` - 计数器频率是外设内部计数单元实际工作时所接收的时钟频率。它通常不等于外设的输入时钟频率，而是输入时钟经[[预分频器]]分频后得到的中间量，用于计算[[超时时间]]、[[更新频率]]与[[定时周期]]等
+- [[concepts/触发条件|触发条件]] `aliases: 升级触发, 进入升级模式的条件` `source: 固件升级_a592f9` - 触发条件指让设备从正常运行状态进入 [[Bootloader]] 升级模式的设计约定。进入 Bootloader 通常有两种方式：一是复位后先执行 Bootloader；二是从 [[APP]] 通过 
+- [[concepts/解引用|解引用]] `aliases: dereference, 取值运算` `source: 指针_092fed` - 解引用（dereference）是通过 `*` 运算符，依据指针变量中保存的地址去访问该地址所对应内存单元内容的过程。通俗地说，就是「将地址解码提取里边的值」——指针本身存放的是一个地址编号，解引用才
+- [[concepts/表驱动状态机|表驱动状态机]] `aliases: FSM, 表驱动有限状态机, 状态转移表` `source: 框架写法_040c02` - 表驱动状态机是一种把「状态迁移逻辑」从散落的判断代码中抽出、集中表示为二维查表结构的状态机实现手法。它维护两个有限集合——状态集合与事件集合——并用一张 `转移表[状态][事件]` 描述每个组合对应的
+- [[concepts/被动错误状态|被动错误状态]] `aliases: Error Passive, 被动错误, Error Passive State` `source: can_b94ddd` - 被动错误状态（Error Passive）是 CAN 单元在错误管理中可能进入的第二种错误状态，笔记中称其为“易引起错误的状态”。它是介于[[主动错误状态]]与[[总线关闭态]]之间的中间状态：节点仍
+- [[concepts/表达式求值|表达式求值]] `aliases: Expression Evaluation, 表达式计算` `source: 栈_1b1538` - 表达式求值是指按照运算符优先级和结合性规则，对数学或逻辑表达式进行解析并计算其结果的过程。该过程通常涉及将中缀表达式转换为可顺序处理的表示形式（如后缀表达式），并借助栈结构存储中间操作数和操作符，在有
+- [[concepts/节点|节点]] `aliases: 结点, Node` `source: 链表_19e3f1` - 节点是链表的基本组成单元，在 C 语言中通常由一个结构体定义。源文件中的 `Node` 结构体包含整型数据域 `data` 和指向下一个节点的指针 `next`；各节点通过 `next` 指针连接形成
+- [[concepts/缓存行利用|缓存行利用]] `aliases: cache line utilization, 缓存行优化` `source: 性能优化技术详解_f209ab` - 缓存行利用是[[缓存优化]]的第一个方向，其核心原理是：缓存由[[缓存行]]组成，缓存行大小通常为 64 字节，当数据被加载进缓存时，整个缓存行会被一并填充。因此，对连续内存的访问（如数组遍历）可以复
+- [[concepts/编译器|编译器]] `aliases: compiler, 编译程序, 编译工具链` `source: 性能优化技术详解_f209ab` - 编译器（compiler）是把 C 源码翻译为机器指令的工具。在性能优化的语境中，它被视为多项优化能否生效的关键执行者：源码只是输入，最终生成的指令序列由编译器决定，因此优化技巧多数依赖于编译器的配合
+- [[concepts/缓存行|缓存行]] `aliases: cache line, 缓存块` `source: 性能优化技术详解_f209ab` - 缓存行（cache line）是 CPU 缓存进行数据搬运与存储的基本单位；CPU 缓存不以单个字节或单个变量为单位搬运和存储数据。源文档明确指出，缓存行的大小通常为 64 字节；当程序访问某个地址上
+- [[concepts/缓存优化|缓存优化]] `aliases: cache optimization, 缓存性能优化` `source: 性能优化技术详解_f209ab` - 缓存优化是一类以提升数据访问速度为目标的方法，核心思路是充分利用 CPU 缓存的组织方式，让程序的数据访问模式与缓存的物理结构相匹配。作者在源文档中提出“缓存是提高数据访问速度的关键组件”，并将缓存优
+- [[concepts/结构体指针|结构体指针]] `aliases: struct pointer, 指向结构体的指针, 结构体指针变量` `source: 指针_092fed` - 结构体指针是指向结构体类型对象的指针变量，其存储的是某个结构体变量或动态分配的结构体内存的起始地址。程序既可以通过箭头运算符 `->` 直接访问其成员，也可以先解引用再用点运算符 `.` 访问成员，两
+- [[concepts/缓存|缓存]] `aliases: cache, 高速缓存` `source: 性能优化技术详解_f209ab` - 缓存（cache，亦称 CPU 缓存）是位于处理器与主存之间的一层高速存储，用于存放近期可能被再次访问的数据与指令，从而缩短数据访问的延迟。在程序性能优化语境中，缓存是缓存优化的核心对象：优化工作围绕
+- [[concepts/结构体|结构体]] `aliases: struct` `source: 链表_19e3f1` - 结构体（struct）是C语言中用户自定义的复合数据类型，允许将不同类型的数据成员封装在一个整体中。在本源语境下，结构体用于定义链表节点：`typedef struct Node { int data
+- [[concepts/线与|线与]] `aliases: Wired-AND, 线与逻辑, 线与功能` `source: gpio的8个模式_ed86d1` - 线与（Wired-AND）是[[开漏输出模式]]所附带的一种逻辑特性：当多个开漏引脚并联到同一条信号线上时，只要其中任意一个引脚输出低电平，整条总线就被拉低为低电平；只有当所有引脚都处于高阻态、由[[
+- [[concepts/空间复杂度|空间复杂度]] `aliases: Space Complexity, 空间复杂性` `source: 栈_1b1538` - 空间复杂度是衡量算法或数据结构在运行过程中所需存储空间随输入规模增长趋势的度量指标，通常以大 O 记号表示。它关注的是额外存储空间（辅助空间）与输入规模之间的增长关系，而非实际占用的绝对字节数。英文文
+- [[concepts/程序库|程序库]] `aliases: 库文件, Library, 代码仓库` `source: 库_3f7c1d` - 程序库是软件作者为了实现发布方便、替换方便或二次发布方便，而制作的一组二进制可重定位目标码文件。它可以被单独与应用程序进行 [[静态链接]] 或 [[动态链接]]：既可在编译阶段由编译器直接链接进可执
+- [[concepts/窗口值|窗口值]] `aliases: Window Value, 窗口上限值, WWDG 窗口值` `source: stm32各外设计算方法_453dbc` - 窗口值是窗口看门狗 WWDG 中设定的比较阈值，用于限定允许"喂狗"的计数器区间上限。只有当递减计数器的值**低于**该阈值时，喂狗操作才被允许；在计数器仍高于窗口值时进行的喂狗会被视为非法并触发复位
+- [[concepts/空指针赋值|空指针赋值]] `aliases: p = NULL, 置空指针, 避免野指针` `source: 指针_092fed` - 空指针赋值是指在调用 `free` 释放堆内存之后，立即把指向该内存的指针变量显式置为 `NULL`（源笔记中写作 `NUll`），使该指针不再指向任何有效地址。它是 C 语言动态内存使用流程中的一个
+- [[concepts/移植顺序学习路线|移植顺序学习路线]] `aliases: 学习路线建议, 按依赖顺序移植, Porting Order` `source: 框架写法_040c02` - 移植顺序（学习路线）是指在把一套裸机工程改造为「RTOS 之前的裸机高级架构」时，按**依赖关系**排列、且**每一步都可独立验证**的渐进式实施路径。它由六个有序步骤组成：非阻塞日志 → 软定时器 
+- [[concepts/硬件流控制|硬件流控制]] `aliases: 硬件流控, Hardware Flow Control, RTS/CTS 流控制` `source: gpio的8个模式_ed86d1` - 硬件流控制（Hardware Flow Control）是串口通信中借助专用握手引脚在收发双方之间协调数据发送节奏的机制。当接收方缓冲区接近满载时，通过硬件信号线通知发送方暂停发送，待缓冲区腾空后再恢
+- [[concepts/状态机转移日志|状态机转移日志]] `aliases: FSM 日志, FSM 打印, 状态迁移日志` `source: 框架写法_040c02` - 状态机转移日志是在状态机事件处理函数 `Pwr_Fsm_PostEvent` 末尾自动打印的一行调试输出，格式为 `printf("[FSM] state=%d event=%d\r\n", g_pw
+- [[concepts/环形缓冲|环形缓冲]] - No summary
+- [[concepts/用结构体返回多个值|用结构体返回多个值]] `aliases: 结构体返回多值, ReturnValues, 返回多个值, 结构体返回多个值` `source: 指针_092fed` - 「用结构体返回多个值」是一种 C 语言编程技巧：由于 C 语言函数只能返回一个值，可以先把多个结果打包进一个结构体，再以结构体（或其指针）的形式一次性返回，从而绕开单返回值的限制。典型做法是先定义 `
+- [[concepts/框架写法|框架写法]] `aliases: 裸机框架写法, 模块化框架设计, Framework Writing` `source: 框架写法_040c02` - 框架写法是指一套面向 STM32U0 裸机工程的架构改造方法：把原本依靠 `FLAG1MS` / `FLAG10MS` / `FLAG200MS` 这类裸标志轮询所实现的**隐式调度**，升级为**以
+- [[concepts/环形数组优势|环形数组优势]] - No summary
+- [[concepts/环形数组|环形数组]] - No summary
+- [[concepts/灌电流|灌电流]] `aliases: Sink Current, 灌入电流` `source: gpio的8个模式_ed86d1` - 灌电流（Sink Current）是指外部电流经芯片引脚流入芯片内部、并最终泄放到地的电流形式。它衡量的是引脚在输出低电平状态下「吸收」外部负载电流的能力，与电流从引脚流出的[[拉电流]]（Sourc
+- [[concepts/浮空输入模式|浮空输入模式]] `aliases: GPIO_Mode_IN_FLOATING, 输入浮空, Floating Input` `source: gpio的8个模式_ed86d1` - 浮空输入模式（GPIO_Mode_IN_FLOATING）是 STM32 系列微控制器 GPIO 端口的第一种输入配置。在该模式下，引脚内部的[[上拉电阻]]与下拉电阻均被断开，引脚既不接到电源轨也不
+- [[concepts/栈空间|栈空间]] `aliases: stack space, 栈内存空间, stack memory` `source: 栈溢出_4802a7` - 栈空间（stack space）是程序运行时分配给调用栈的一块内存区域，用于存放函数调用过程中的局部变量、返回地址以及递归调用时产生的栈帧。它是程序内存布局中与堆、全局/静态区、代码区并列的组成部分，
+- [[concepts/模拟输入模式|模拟输入模式]] `aliases: GPIO_Mode_AIN, 模拟输入, Analog Input Mode` `source: gpio的8个模式_ed86d1` - 模拟输入模式（GPIO_Mode_AIN）是通用输入/输出（GPIO）的一种工作模式。在该模式下，GPIO 引脚直接与芯片内部的模拟电路相连，绕过数字逻辑电平的整形与阈值判断，专门接收连续变化的模拟电
+- [[concepts/校验|校验]] `aliases: 固件校验, 数据校验, Verification` `source: 固件升级_a592f9` - 校验是固件升级流程（[[跳转]] → [[握手]] → [[下载阶段|下载]] → **校验** → [[固件切换|切换]]）中的第四步，用于确认接收到的固件数据完整、版本正确，避免将损坏或不匹配的镜
+- [[concepts/树|树]] `aliases: Tree, 树形结构, Trees` `source: 数据结构_7777d1` - 树（Tree）是一种分层（层次化）的数据结构，由节点（Node）与连接节点的边（Edge）组成。它以一个唯一的根节点（Root）为起点，除根节点外每个节点有且仅有一个父节点，并可以有零个或多个子节点；
+- [[concepts/树算法|树算法]] `aliases: Tree Algorithm, 树遍历算法, 树结构算法` `source: 数据结构_7777d1` - 树算法是围绕树（Tree）这一非线性数据结构展开的一类算法，涵盖二叉树的前序、中序、后序与层次遍历，树的构建与平衡，以及二叉搜索树（BST）的查找、插入与删除等操作。其核心目标是在保持树结构性质的前提
+- [[concepts/栈溢出的检测及处理|栈溢出的检测及处理]] `aliases: 栈溢出检测与处理, stack overflow detection and handling, 栈溢出检测` `source: 栈溢出_4802a7` - 栈溢出的检测及处理是指在程序运行期间，由操作系统及其[[内存管理器]]识别[[栈溢出]]这一[[非法内存访问]]行为，并通过[[异常处理机制]]加以介入与应对的完整过程。它不是编程阶段由开发者完成的静
+- [[concepts/查看提交历史|查看提交历史]] `aliases: git log, log, 提交日志` `source: git操作命令_899169` - 查看提交历史是 Git 中对应 `git log` 命令的操作方法，用于按时间倒序列出当前分支的提交记录，每条记录包含提交哈希、作者、日期与提交信息。它属于只读的查询类命令，不修改工作区、暂存区或仓库
+- [[concepts/栈溢出|栈溢出]] `aliases: Stack Overflow, 堆栈溢出` `source: 栈_1b1538` - - [[concepts/栈|栈]]
+- [[concepts/更新频率|更新频率]] `aliases: Update Frequency, 溢出频率, 更新率` `source: stm32各外设计算方法_453dbc` - 更新频率指定时器计数器完成一次完整计数（从 0 计到自动重装载值后回到 0）并产生更新事件（溢出）的频率，即单位时间内发生的更新事件次数。它是配置定时中断与 PWM 周期的基础量，与计数器频率、自动重
+- [[concepts/栈下溢|栈下溢]] `aliases: Stack Underflow` `source: 栈_1b1538` - 栈下溢（Stack Underflow）是指在栈为空时尝试执行出栈操作所导致的异常情况。它反映了栈后进先出操作的前置约束：必须在栈非空时才能弹出元素。源文件的注意事项中明确指出，栈下溢是指尝试在栈为空
+- [[concepts/查看仓库状态|查看仓库状态]] `aliases: git status, status, 仓库状态查看` `source: git操作命令_899169` - 查看仓库状态是 Git 中对应 `git status` 命令的操作，用于显示当前所在分支、工作区中被修改的文件、已暂存待提交的改动以及未被跟踪的新文件。它回答的是「此刻仓库处于什么状态」这一基本问题
+- [[concepts/栈|栈]] `aliases: Stack, 堆栈, LIFO 数据结构` `source: 栈_1b1538` - 栈是一种特殊的线性[[concepts/数据结构|数据结构]]，按照后进先出（LIFO）原则组织数据。源文件将其定义为程序中最常用的抽象数据类型之一，元素只能在同一端进行插入和删除操作。栈的基本操作包
+- [[concepts/有向图|有向图]] `aliases: Directed Graph, 有向图结构` `source: 数据结构_7777d1` - 有向图（Directed Graph）是图的一种类型，其每条边都具有方向性，即边从一个顶点（起点）指向另一个顶点（终点）。与无向图中边仅表示双向连接不同，有向图的边是有序顶点对，通常记作 (u, v)
+- [[concepts/查找算法|查找算法]] `aliases: Search Algorithm, 搜索算法, 查找方法` `source: 数据结构_7777d1` - 查找算法（Search Algorithm）是一类用于在数据结构中定位特定元素的操作方法。其核心目标是在给定数据集合中高效地确定目标元素是否存在及其位置。常见的查找算法包括线性查找、二分查找和哈希查找
+- [[concepts/时间量子|时间量子]] `aliases: TQ, Time Quantum, 时间份额` `source: stm32各外设计算方法_453dbc` - 时间量子（Time Quantum，简称 TQ）是 [[CAN]] 位时序中的最小时间单位，所有位时间段均以 TQ 计数。其取值为 APB1 时钟经波特率预分频器（BRP）分频后的时钟周期：
+- [[concepts/显性电平|显性电平]] `aliases: Dominant, 显性位, Dominant Level` `source: can_b94ddd` - 显性电平是 CAN 总线上的两种电平状态之一，在 CAN 电平标准中对应逻辑值 **0**。总线电平只分为显性电平与隐性电平，二者必居其一；控制器根据两根总线线上的电位差来判别当前处于哪一种状态。发送
+- [[concepts/暂存区|暂存区]] `aliases: 暂存区域, staging area, index` `source: git操作命令_899169` - 暂存区（又称「暂存区域」，英文 staging area / index）是 Git 中位于工作区与提交历史之间的中间层。它并非通过某条专门命令直接创建，而是由 `git add` 操作间接定义：把工
+- [[concepts/显性位与隐性位|显性位与隐性位]] `aliases: Dominant / Recessive, 显性位, 隐性位` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - 显性位（Dominant）与隐性位（Recessive）是 CAN / CAN FD 总线差分电平的两种基本逻辑状态。总线采用“线与”（wired-AND）逻辑：只要有一个节点输出显性位，总线即呈现显
+- [[concepts/时间复杂度|时间复杂度]] `aliases: Time Complexity` `source: 栈_1b1538` - 时间复杂度（Time Complexity）是衡量算法执行时间随输入规模增长而变化的理论指标，通常用大 O 表示法描述算法运行时间的渐进上界。在栈的性能分析中，数组实现的栈和链表实现的栈在入栈与出栈操
+- [[concepts/时间段2|时间段2]] `aliases: BS2, Time Segment 2, TSEG2` `source: stm32各外设计算方法_453dbc` - 时间段2（BS2，Time Segment 2）是 CAN 位时间结构中位于[[采样点]]之后、至本位结束为止的那一段，长度可在 1 至 8 个[[时间量子]]（TQ）之间配置。源文件图示将其标注为“
+- [[concepts/时间段1|时间段1]] `aliases: BS1, Time Segment 1` `source: stm32各外设计算方法_453dbc` - 时间段1（BS1，Time Segment 1）是 CAN 位时间（Bit Time）中位于 [[同步段]]（SS）之后、[[采样点]]之前的那一段，长度可在 1 至 16 个时间量子（TQ）之间配置
+- [[concepts/无损位仲裁|无损位仲裁]] `aliases: 非破坏性仲裁, Lossless Bitwise Arbitration, 无损仲裁, 仲裁` `source: can_fd与stm32_jh11问答整理_16ab3b` - 无损位仲裁是 CAN（含 CAN FD）总线用于解决多个节点同时发送报文冲突的机制，即在多位节点同时开始发送时，通过逐位比较非破坏性地决定哪一帧获得总线使用权。其物理基础是总线“线与”逻辑：显性位 0
+- [[concepts/时钟树详解|时钟树详解]] `aliases: STM32时钟树, Clock Tree, RCC时钟树` `source: 时钟树详解_74d192` - 时钟树（Clock Tree）是微控制器内部由时钟源、选通开关（Mux）、分频器（Prescaler）、倍频器（PLL）与各级总线分配网络共同构成的多级时钟分发体系。它决定了芯片中每个功能模块「以多快
+- [[concepts/断点续传|断点续传]] `aliases: 断点恢复, 断点续传下载, Resumable Download` `source: 固件升级_a592f9` - 断点续传是一种用于固件或数据包下载阶段的可靠性机制：传输过程中将当前已确认的包序号等进度信息保存到 Flash；当掉电或通信中断后，系统可依据该记录从断点继续传输，而不必从头开始。在 [[Bootlo
+- [[concepts/时钟树|时钟树]] `aliases: Clock Tree, 时钟树结构, Clock Tree Structure` `source: 时钟树详解_74d192` - 时钟树（Clock Tree）是 STM32 内部由时钟源、多路复用器、倍频器与各级分频器构成的树状时钟分发网络。它以 [[HSI]]、[[HSE]] 等时钟源为根节点，经 [[PLL]] 的输入选择
+- [[concepts/文件系统|文件系统]] `aliases: File System, 文件管理系统, 文件系統` `source: 数据结构_7777d1` - 文件系统是操作系统中用于组织、存储和访问文件与目录的机制。它定义了数据在存储介质上的组织方式、命名规则以及访问接口。在数据结构视角下，文件系统常借助[[树]]与[[图]]等结构来实现层次化的目录管理和
+- [[concepts/无向图|无向图]] `aliases: Undirected Graph, 无向图形` `source: 数据结构_7777d1` - 无向图是图的一种类型，其中每条边没有方向，表示两个顶点之间的对称关系。在无向图中，若顶点 A 与顶点 B 之间存在一条边，则该边同时从 A 通向 B 且从 B 通向 A，二者地位对等。
+- [[concepts/数组指针|数组指针]] `aliases: pointer to array, int (*p)[3], 指向数组的指针` `source: 指针_092fed` - 数组指针（pointer to array）是一个**指向数组整体**的指针变量，典型声明形式为 `int (*p)[3]`。它指向的不是某个单独的 `int` 元素，而是一个「由 3 个整数组成的数
+- [[concepts/数组|数组]] `aliases: Array` `source: 栈_1b1538` - 数组（Array）是一种由相同类型元素构成的线性数据结构，元素在内存中连续存储，并可通过整数索引直接访问任意位置。源文件中，数组被用作栈的底层存储，通过 `top` 指针标识栈顶元素的位置。
+- [[concepts/数组实现的栈|数组实现的栈]] `aliases: Array-based Stack, 顺序栈, 数组栈` `source: 栈_1b1538` - 数组实现的栈（Array-based Stack）是一种使用连续存储空间的数组来保存栈元素，并维护一个 `top` 指针（索引）表示栈顶位置的栈实现方式。源文件给出了 `initStack`、`pus
+- [[concepts/数据段|数据段]] `aliases: 数据阶段, Data Phase, 数据比特率` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - 数据段（Data Phase）是 CAN FD 帧中承载有效载荷（payload）的传输阶段。与经典 CAN 帧不同，CAN FD 帧在仲裁段结束后可以选择切换到更高的比特率，从而在该阶段以更快的速率
+- [[concepts/数据帧|数据帧]] `aliases: Data Frame, CAN Data Frame, CAN 数据帧, CAN标准帧结构` `source: can_b94ddd` - 数据帧（Data Frame）是 CAN 总线五种帧类型中最主要的一种，用于发送单元向接收单元传送数据。它是承载实际应用数据的载体，CAN 报文中的有效载荷即由数据帧传输。
+- [[concepts/数据访问的局部性|数据访问的局部性]] `aliases: 数据局部性, data locality` `source: 性能优化技术详解_f209ab` - 数据访问的局部性是指程序在运行过程中倾向于访问最近刚访问过的数据，或访问与当前访问地址相邻的内存区域。这种访问模式使得数据更有可能已存在于缓存之中，从而更充分地利用 [[缓存行]]，减少对主存的访问次
+- [[concepts/数据结构|数据结构]] `aliases: Data Structure, Data Structures, 资料结构` `source: 栈_1b1538` - 数据结构是计算机科学中用于组织和存储数据的方式，它规定了数据元素之间的逻辑关系、在计算机中的存储表示，以及定义在该结构上的操作集合。数据结构决定了数据的访问、插入、删除与检索方式，是设计与分析算法的基
+- [[concepts/数据库|数据库]] `aliases: Database, DB, 数据库系统` `source: 数据结构_7777d1` - 数据库（Database）是用于存储、管理和检索数据的系统。它通过特定的数据组织方式与访问接口，使大量数据能够被持久化保存、按需查询并保持一致性与完整性。数据库的实现高度依赖底层数据结构，其中索引结构
+- [[concepts/数据对齐|数据对齐]] `aliases: 内存对齐, #pragma pack, Memory Alignment, pragma pack` `source: 性能优化技术详解_f209ab` - 数据对齐（内存对齐）是指数据在内存中的存放地址必须是该数据大小的整数倍。例如，4 字节的 `int` 变量应存放在能被 4 整除的地址上。源文档将其列为 C 语言性能优化的第一项基本技巧。
+- [[concepts/故障封闭|故障封闭]] `aliases: 故障隔离, Fault Confinement, 故障界定` `source: can_b94ddd` - 故障封闭是 CAN 总线的核心容错机制之一，指网络能够判断错误来源于外部噪声等短暂干扰，还是来源于节点内部故障、驱动器故障、断线等持续数据错误，并据此采取不同处置。对于持续故障，可将引起故障的单元从总
+- [[concepts/数据一致性|数据一致性]] `aliases: 一致性, Data Consistency, 线程数据一致性` `source: 退出方式_0553aa` - 数据一致性是指在多线程（并发）环境中，共享数据在并发访问、修改以及程序退出过程中保持正确、完整和可预期状态的要求。源文件指出，程序的退出方式需要特别处理，以确保线程间的数据一致性和安全性；尤其当 `m
+- [[concepts/故障管理|故障管理]] `aliases: Fault Manager, Fault_Record, 故障位图` `source: 框架写法_040c02` - 故障管理是一套嵌入式固件的运行时故障处理机制：它以故障位图记录「当前正在发生什么」，以累计计数表记录「历史上发生过多少次」，并在故障发生瞬间通过事件系统广播出去、同时打印一行可追溯的日志。作者将其视作
+- [[concepts/提交|提交]] `aliases: git push, 推送, push` `source: git操作命令_899169` - 此处的「提交」在源文档中实际指**推送**，对应命令为 `git push` 或 `git push origin sx_dev`，作用是把本地分支上已有的提交上传到远端同名分支，使远端仓库与本地保持
+- [[concepts/故障转化为事件|故障转化为事件]] `aliases: EVT_FAULT_OCCURRED, 故障事件化, 故障事件投递` `source: 框架写法_040c02` - 故障转化为事件是故障管理器与事件队列之间的衔接机制。故障管理器在记录故障时，先由 `Fault_Record` 置位对应的故障位图、累加故障计数，随后调用 `Event_Post(EVT_FAULT_
+- [[concepts/操作系统|操作系统]] `aliases: OS, operating system, 作业系统` `source: 栈溢出_4802a7` - 操作系统（Operating System，OS）是管理和控制计算机硬件与软件资源的系统软件，它位于应用程序与硬件之间，为程序提供运行环境并分配所需资源。在源文件的语境中，操作系统是内存访问行为的安全
+- [[concepts/握手|握手]] `aliases: Handshake, 握手过程` `source: 固件升级_a592f9` - 握手（Handshake）是固件升级前终端与上位机确认通信状态、版本信息和固件包信息的过程。双方需确认准备就绪、当前版本、目标版本，以及固件名、大小和校验值，以确认通信正常、校验版本并确定升级包信息，
+- [[concepts/提交更改|提交更改]] `aliases: git commit, commit, 提交到本地仓库` `source: git操作命令_899169` - 提交更改是 Git 中将暂存区内容固化为版本历史记录的操作，对应命令 `git commit -m "提交信息"`。执行后，暂存区中已登记的改动会连同一条说明文字一起，形成一条不可变的提交记录写入本地
+- [[concepts/推挽输出模式|推挽输出模式]] `aliases: GPIO_Mode_OUT_PP, 推挽输出, Push-Pull Output` `source: gpio的8个模式_ed86d1` - 推挽输出模式（GPIO_Mode_OUT_PP）是 GPIO 的一种输出配置，能够直接输出高电平与低电平，并具有很强的驱动能力。其内部由一对互补的 MOS 管构成：输出高电平时，P 型 MOS 管导通
+- [[concepts/指针数组与数组指针|指针数组与数组指针]] `aliases: int *p[3] 与 int (*p)[3], 指针数组和数组指针, pointer array vs array pointer` `source: 指针_092fed` - **指针数组**与**数组指针**是 C 语言中两个书写极为相似、语义却完全不同的声明形式，区别仅在于一对括号的位置：
+- [[concepts/指针数组|指针数组]] `aliases: array of pointers, int *p[3], 指针的数组` `source: 指针_092fed` - 指针数组是一个**数组**，其每个元素都是指针。典型声明形式为 `int *p[3]`，表示 `p` 是一个含有 3 个元素的数组，每个元素都是一个指向 `int` 类型数据的指针。
+- [[concepts/排序算法|排序算法]] `aliases: Sorting Algorithm, 排序` `source: 数据结构_7777d1` - 排序算法（Sorting Algorithm）是一类用于将数据元素按特定顺序（如升序或降序）重新排列的算法。排序是计算机科学中最基础且研究最深入的问题之一，其目标是在尽可能低的时间和空间开销下，使数据
+- [[concepts/拉取|拉取]] `aliases: git pull, pull` `source: git操作命令_899169` - 拉取对应 Git 命令 `git pull`，其作用是把远程仓库中的最新提交取回，并合并进当前所在的本地分支，使本地代码与团队进度保持同步。文档给出两种使用形式：不带参数的 `git pull`，以及
+- [[concepts/指针|指针]] `aliases: 指针类型, Pointer` `source: 链表_19e3f1` - 指针是 C 语言中用于存储内存地址而非数据值本身的变量，声明形式为 `int *p;`（定义一个指向整数的指针变量，其中 `*` 表示该变量是指向整型的指针），通过 `p = &a;` 让指针指向变量
+- [[concepts/指令集架构|指令集架构]] `aliases: ISA, Instruction Set Architecture, 指令集体系结构` `source: 性能优化技术详解_f209ab` - 指令集架构（Instruction Set Architecture，ISA）是处理器向软件层提供的一整套指令集合与寄存器约定，它规定了可用的指令种类、数据类型、寄存器数量与寻址方式，以及可实现的并行
+- [[concepts/指令集优化|指令集优化]] `aliases: 指令级优化, instruction-level optimization` `source: 性能优化技术详解_f209ab` - 指令集优化（文中亦称**指令级优化**，即 instruction-level optimization）是指通过理解和利用编译器与处理器的底层细节来编写更高效代码的一类优化方法。其核心在于让代码的形
+- [[concepts/指令流水线|指令流水线]] `aliases: Instruction Pipeline, 流水线` `source: 性能优化技术详解_f209ab` - 指令流水线是一种处理器实现技术，将指令执行过程划分为取指、译码、执行、访存、写回等多个阶段，并让多条指令在不同阶段重叠执行，以提高处理器的指令吞吐量和硬件利用率。分支预测的主要目标就是提高流水线效率，
+- [[concepts/总线电平|总线电平]] `aliases: Bus Level, 总线电位, CAN总线电平` `source: can_b94ddd` - 总线电平是 [[CAN]] 总线物理层的基本概念，指 CAN 控制器通过判断 CAN_H 与 CAN_L 两根信号线上的电位差而得出的电平状态。总线电平分为 [[显性电平]] 和 [[隐性电平]] 两
+- [[concepts/总线关闭态|总线关闭态]] `aliases: Bus Off, 总线关闭, Bus-Off` `source: can_b94ddd` - 总线关闭态（Bus Off）是 CAN 单元三种错误状态中最严重的一种，其定义可概括为：信息的接收和发送均被禁止。处于该状态的节点彻底退出总线通信，从物理上不再对网络产生任何干扰，可视为故障封闭机制在
+- [[concepts/括号匹配|括号匹配]] `aliases: Bracket Matching, 括号配对, 括号匹配检查` `source: 栈_1b1538` - 括号匹配（又称括号配对，Bracket Matching）是检查字符串中括号是否正确成对出现、闭合顺序是否正确的过程。它通常用于验证代码或表达式中的 `()`、`[]`、`{}` 等括号是否合法嵌套。
+- [[concepts/性能优化技术详解|性能优化技术详解]] `aliases: C 语言性能优化技术详解, Performance Optimization Techniques, 性能优化技术笔记` `source: 性能优化技术详解_f209ab` - 《性能优化技术详解》是一份面向 C 语言的性能优化笔记，内容按「基本概念和技巧—缓存与指令集优化—并行编程」三层结构组织。第一部分给出三项基础技巧：通过 `#pragma pack` 实现的[[数据对
+- [[concepts/循环展开|循环展开]] `aliases: loop unrolling, 循环展开优化` `source: 性能优化技术详解_f209ab` - 循环展开（loop unrolling，亦称 loop unrolling / 循环unrolling）是一种编译与手工代码优化技术：通过增加每次迭代中执行的操作数量、相应减少循环的迭代次数，从而降低
+- [[concepts/循环开销|循环开销]] `aliases: loop overhead, 循环额外开销, 循环控制开销` `source: 性能优化技术详解_f209ab` - 循环开销（loop overhead）是指在程序执行循环结构时，除循环体实际业务逻辑之外所额外付出的成本，主要来源于循环控制、条件判断与迭代计数等操作。每执行一次迭代，处理器都需要更新循环变量、比较循
+- [[concepts/循环链表|循环链表]] `aliases: Circular Linked List, 循环单链表, 环形链表` `source: 数据结构_7777d1` - 循环链表是一种特殊的链表结构，其最后一个节点的指针不指向空，而是指回第一个节点，使整个链表首尾相连形成一个环。这种结构使得从链表中任意一个节点出发，都能沿着指针方向遍历到链表中的所有节点。循环链表既可
+- [[concepts/延迟传送|延迟传送]] `aliases: Suspend Transmission, 暂停发送, 延迟发送` `source: can_b94ddd` - 延迟传送（Suspend Transmission）是 CAN 总线协议中针对**被动错误状态**单元施加的一项发送时序约束：处于被动错误状态的单元在完成一次发送后，不能立即开始下一次发送，而必须在帧
+- [[concepts/形参|形参]] `aliases: 形式参数, formal parameter, formal argument` `source: 函数参数_ad9f0a` - 形参（形式参数）是函数定义时在参数列表中声明的参数变量，用于在函数体内接收调用方传入的数据。它在函数被调用时创建、在函数返回时销毁，其生命周期与调用方提供的 [[实参]] 相互独立，只是暂时承接实参传
+- [[concepts/异常处理机制|异常处理机制]] `aliases: 异常处理, 异常处理流程, Exception Handling` `source: 栈溢出_4802a7` - 异常处理机制（exception handling，亦简称「异常处理」）是操作系统在检测到运行期错误（如栈溢出）后所采用的一套规范化处理流程。它把底层的、难以直接观测的内存访问错误，转化为操作系统可以
+- [[concepts/开漏输出模式|开漏输出模式]] `aliases: GPIO_Mode_OUT_OD, 开漏输出, Open-Drain Output` `source: gpio的8个模式_ed86d1` - 开漏输出模式（GPIO_Mode_OUT_OD）是 GPIO 引脚的一种输出配置方式：其输出级只包含一个接地的 N 沟道 MOS 管，源极接地、漏极开路引出到引脚。当内部开关管导通时，引脚被直接拉低到
+- [[concepts/库文件后缀|库文件后缀]] `aliases: 库文件扩展名, 库文件后缀名, library file extension` `source: 库_3f7c1d` - 库文件后缀是源文给出的平台级命名约定，用于在文件系统中识别程序库的类型。源文规定：Linux 平台下静态库后缀为 `.a`、动态库后缀为 `.so`；Windows 平台下静态库后缀为 `.lib`、
+- [[concepts/并联过渡pwr_st_run_ab|并联过渡pwr_st_run_ab]] `aliases: PWR_ST_RUN_AB, 双电并联换电过渡态, 并联过渡状态` `source: 框架写法_040c02` - PWR_ST_RUN_AB 是表驱动电源状态机中的“双电并联”状态，专门用于电池组切换的过渡阶段。当某一组电池被判定为电量低（PWR_EV_BAT_A_LOW 或 PWR_EV_BAT_B_LOW）时
+- [[concepts/帧间隔|帧间隔]] `aliases: Inter-Frame Space, 间隔帧, 帧间空间` `source: can_b94ddd` - 帧间隔（Inter-Frame Space）是 [[CAN]] 协议中规定的五种帧种类之一，用于把 [[数据帧]] 和 [[遥控帧]] 与前面已发送的帧分隔开来。它本身不承载仲裁字段或数据字段，作用是
+- [[concepts/常见升级方式|常见升级方式]] `source: 固件升级_a592f9` - 常见升级方式指嵌入式固件在 IAP（在应用编程）升级过程中，[[Bootloader]] 与上位机（升级源）之间建立通信连接的三类典型接入通道：**有线升级**（UART/USB）、**热插拔升级**
+- [[concepts/并行编程|并行编程]] `aliases: parallel programming, 并行编程基础, 并行程序设计` `source: 性能优化技术详解_f209ab` - 并行编程是一种允许多个任务同时执行的编程范式。在源文档的语境中，它被作为性能优化主题的第三部分引入，接续此前的单线程优化讨论，把优化维度从指令级、单线程层面扩展到并发执行层面。作者特别指出，在 C 语
+- [[concepts/差分升级|差分升级]] `source: 固件升级_a592f9` - 差分升级（Delta Update，亦称差分 OTA）是一种固件升级方式：上位机不发送完整固件包，而是只发送旧版本与新版本之间的差异数据及补丁。设备端以当前固件内容为基准，应用补丁在本地还原出完整的新
+- [[concepts/平衡二叉树|平衡二叉树]] `aliases: Balanced Binary Tree, 自平衡二叉树, BBT` `source: 数据结构_7777d1` - 平衡二叉树（Balanced Binary Tree）是一种特殊的[[二叉树]]，其任意节点的左右子树高度差被限制在一定范围（平衡因子）内，从而使整棵树的高度大致保持在 O(log n) 量级。通过维
+- [[concepts/尾插入法|尾插入法]] `aliases: 尾插法` `source: 链表_19e3f1` - 尾插入法是创建单链表的一种方法。它通过维护一个始终指向当前链表尾结点的尾指针 `r`，将每个新结点依次链接到链表尾部，从而使生成的链表结点次序与输入顺序一致。
+- [[concepts/实参|实参]] `aliases: 实际参数, actual argument` `source: 函数参数_ad9f0a` - 实参（实际参数，actual argument）是函数调用时由调用方实际传入的表达式或变量。它与函数定义中声明的[[concepts/形参|形参]]一一对应，是参数传递过程中数据的来源。例如在示例的 
+- [[concepts/定时器|定时器]] `aliases: TIM, 通用定时器, Timer` `source: stm32各外设计算方法_453dbc` - 定时器是笔记第四节讨论的通用计数外设，用于产生定时中断、更新事件，或作为 [[PWM]] 的时基。其工作方式是对定时器时钟进行分频计数，再由计数器溢出产生周期性事件，因此定时器本质上是一个"时钟分频 
+- [[concepts/字符指针数组|字符指针数组]] `aliases: char *str[], char **str, 字符串数组传参` `source: 指针_092fed` - 字符指针数组是指元素类型为 `char *` 的数组，即"指针的数组"。数组中每个元素本身都是一个字符指针，存放某个字符串首字符的内存地址；数组名在多数表达式中退化为指向首元素的指针，因此其类型为 `
+- [[concepts/宏|宏]] `aliases: macro, 宏定义, C 宏` `source: 函数参数_ad9f0a` - 宏（macro）是 C 语言在预处理阶段执行的文本替换机制。它由 `#define` 指令定义，在正式编译之前由预处理器将源码中出现的宏名替换为对应的替换文本，因此宏本身不参与常规的函数调用、类型检查
+- [[concepts/定时周期|定时周期]] `aliases: Timer Period, 定时时间, 定时器周期` `source: stm32各外设计算方法_453dbc` - 定时周期是定时器连续两次更新事件之间的时间间隔，等于更新频率的倒数，即：
+- [[concepts/子进程|子进程]] `aliases: child process, 子进程创建` `source: 性能优化技术详解_f209ab` - 子进程（child process）是由一个已有进程（即父进程）通过系统调用复制出来的独立执行实体，拥有自己的地址空间与执行流。父进程通过 [[fork()]] 一类的系统调用创建子进程后，二者各自持
+- [[concepts/字符串|字符串]] `aliases: String, 字串, 文本串` `source: 数据结构_7777d1` - 字符串（String）是由零个或多个字符按一定顺序排列而成的有限序列，是一种特殊的线性数据结构，专门用于存储和处理文本数据。字符串中的每个数据元素都是单个字符，元素之间存在一对一的前驱与后继关系；不含
+- [[concepts/多进程|多进程]] `aliases: multiprocessing, 进程级并行, 多进程编程` `source: 性能优化技术详解_f209ab` - 多进程（multiprocessing，又称多进程编程）是一种并行编程形式，允许同时运行多个相互独立的进程。源文档指出，多进程是相对于 [[concepts/多线程|多线程]] 的“另一种形式的并行编
+- [[concepts/大数组|大数组]] `aliases: 大型数组, Large Array` `source: 栈溢出_4802a7` - 大数组是指在函数内部声明、占用内存非常大的数组。作为局部变量，它通常被分配在栈上，因而其规模直接关系到程序栈空间是否足够。
+- [[concepts/头插入法|头插入法]] `aliases: 头插法, Head Insertion Method` `source: 链表_19e3f1` - 头插入法是一种创建单链表的方法：每次将新节点插入到当前链表的表头位置，使其成为新的首节点。在带头节点的单链表中，新节点 `p` 的 `next` 指向当前表头节点的后继 `L->next`，再将表头节
+- [[concepts/多线程|多线程]] `aliases: multithreading, 多线程编程` `source: 退出方式_0553aa` - 多线程是一种并发执行模型，允许多个线程在同一进程内共享地址空间并同时执行。在本源文件中，多线程环境对程序退出方式提出了特殊要求：需要特别注意线程间的数据一致性与安全性。
+- [[concepts/多级指针|多级指针]] `aliases: 二级指针, char **, multi-level pointer` `source: 指针_092fed` - 多级指针是「指向指针的指针」。以 `int **p` 为例，`p` 是一个二级指针，它保存的是一个「指向 int 的指针」的地址；因此需要连续两次[[解引用]]（`**p`）才能得到最终的整数值。按同
+- [[concepts/多级指针在嵌入式的应用|多级指针在嵌入式的应用]] `aliases: 嵌入式中的二级指针应用, char **字符串发送, 二级指针命令表遍历` `source: 指针_092fed` - 多级指针在嵌入式的应用，指在嵌入式开发中利用二级指针（`char **`）及其更高层级的指针形式，对一组字符串首地址进行统一管理与批量处理的编程方法。其典型形态是把字符串指针数组 `const cha
+- [[concepts/复用推挽输出模式|复用推挽输出模式]] `aliases: GPIO_Mode_AF_PP, 复用推挽, Alternate Function Push-Pull` `source: gpio的8个模式_ed86d1` - 复用推挽输出模式（GPIO_Mode_AF_PP）是 GPIO 的一种工作模式：引脚的输出驱动级仍采用推挽结构，但输出电平不再由通用输出数据寄存器决定，而是交由片上外设模块（定时器、串口、SPI 等）
+- [[concepts/多主控制|多主控制]] `aliases: 多主架构, Multi-Master, Multi-Master Control` `source: can_b94ddd` - 多主控制是 [[CAN]] 协议最核心的架构特性之一，指总线上不存在固定的主从角色划分，所有接入总线的单元地位平等，均具备主动发起通信的能力。总线空闲时，任何单元都可以开始发送信息，最先访问总线的单元
+- [[concepts/复用开漏输出模式|复用开漏输出模式]] `aliases: GPIO_Mode_AF_OD, 复用开漏, AF_OD` `source: gpio的8个模式_ed86d1` - 复用开漏输出模式（GPIO_Mode_AF_OD）是 [[GPIO]] 的一种工作模式：它将引脚的控制权从通用 GPIO 输出寄存器移交给片上其他外设模块（如 USART、SPI、定时器等），同时保留
+- [[concepts/堆|堆]] `aliases: Heap, 堆数据结构, 二叉堆` `source: 数据结构_7777d1` - 堆（Heap）是一种特殊的树形数据结构，通常表现为一棵完全二叉树。根据父子节点之间的大小关系，堆分为两种类型：最大堆（父节点的值大于或等于其子节点的值）和最小堆（父节点的值小于或等于其子节点的值）。这
+- [[concepts/复位原因取证|复位原因取证]] `aliases: Reset Cause, System_Reset_Info, 复位原因诊断` `source: 框架写法_040c02` - 复位原因取证是一种启动诊断方法：在 `main` 函数的最开始读取 RCC（复位与时钟控制）的复位标志寄存器，判断上一次复位究竟来自看门狗、上电复位、软件复位还是其他来源，并在把结论打印出来之后清除这
+- [[concepts/复用功能|复用功能]] `aliases: Alternate Function, AF, 引脚复用` `source: gpio的8个模式_ed86d1` - 复用功能（Alternate Function，AF）是指把 GPIO 引脚的控制权从通用输入输出寄存器移交给片上其他外设模块（如 USART、SPI、I2C 等），使同一物理引脚能够承担特定外设的时
+- [[concepts/地址传递|地址传递]] `aliases: 按地址传递, pass by address, 传址调用` `source: 函数参数_ad9f0a` - 地址传递是一种函数参数传递方式：把实参的地址（即指针）复制到函数的形参中，形参因此持有了指向原始变量的地址。函数内部通过对该指针解引用（如 `*a = 42`）即可直接改写调用方变量所在内存的内容，从
+- [[concepts/图算法|图算法]] `aliases: Graph Algorithm, Graph Algorithms` `source: 数据结构_7777d1` - 图算法是处理图结构的算法，用于在由顶点和边构成的图数据模型上进行遍历、搜索与路径计算。常见类别包括深度优先搜索（DFS）、广度优先搜索（BFS）以及最短路径算法（如Dijkstra算法、Floyd算法
+- [[concepts/固件升级|固件升级]] `aliases: Firmware Upgrade, 固件更新, FW升级` `source: 固件升级_a592f9` - 固件升级（Firmware Upgrade）是指通过特定接口与协议，将新版本固件映像写入嵌入式设备的非易失性存储器（通常是 Flash），以修复缺陷、增加功能或更新配置的过程。在嵌入式系统中，固件升级
+- [[concepts/图|图]] `aliases: Graph, 图结构, Graph 数据结构` `source: 数据结构_7777d1` - 图（Graph）是一种由顶点（Vertex）和边（Edge）组成的数据结构，用于表示对象之间多对多的关系。顶点表示数据元素，边表示元素之间的关联。图可以是有向图或无向图，边可以带权（网）或不带权。在数
+- [[concepts/在线擦写|在线擦写]] `aliases: Flash在线擦写, 运行时擦写, Flash自编程` `source: 固件升级_a592f9` - 在线擦写（Flash 自编程）指芯片在正常运行状态下，由片内软件对自身 Flash 存储器执行擦除与写入操作的能力。它不依赖外部烧录器，也不需要复位进入厂商固化的启动模式。
+- [[concepts/固件切换|固件切换]] `aliases: 切换, Bank切换, Firmware Switching` `source: 固件升级_a592f9` - 固件切换是固件升级流程的最后一步：在校验通过后，把设备的执行入口从旧固件／[[Bootloader]] 转移到新的固件镜像。源文件将 [[Bootloader]] 的职责概括为“通信、下载、校验与切换
+- [[concepts/回滚|回滚]] `source: 固件升级_a592f9` - 回滚指新固件验证失败或运行异常时，退回旧版本继续运行的能力。源文件将其列为[[双Bank]]方案的核心优势之一（"安全可靠，支持回滚，但占用 Flash 更大"），并指出[[单Bank]]加差分升级"
+- [[concepts/哈希表|哈希表]] `aliases: Hash Table, 散列表` `source: 数据结构_7777d1` - 哈希表（又称散列表）是一种通过哈希函数将键（Key）映射到数组索引位置的数据结构，从而实现键值对的快速存取。其核心思想是以空间换时间：借助哈希函数把关键字直接计算为存储地址，使查找、插入与删除操作在平
+- [[concepts/哈希函数|哈希函数]] `aliases: Hash Function, 散列函数, 哈希算法` `source: 数据结构_7777d1` - 哈希函数是一种将任意大小的输入映射到固定大小输出的函数，通常用于[[哈希表]]中将键映射到数组索引。一个好的哈希函数应具备确定性、均匀性和抗碰撞性，以尽量减少冲突并保证[[哈希表]]的性能。在源文件中
+- [[concepts/回调函数|回调函数]] `aliases: callback, callback function, 回调` `source: 指针_092fed` - 回调函数是**函数指针作为参数**传入某个函数、再由该函数在其内部某个时机调用的机制，属于函数指针的高级用法。其典型形式是先定义一个回调类型，让目标函数以该类型作为形参接收调用方提供的函数，并在内部执
+- [[concepts/向量化|向量化]] `aliases: vectorization, 自动向量化` `source: 性能优化技术详解_f209ab` - 向量化（vectorization）是指把对标量逐个执行的循环改写为一次处理多个数据的操作，从而利用处理器提供的 SIMD（单指令多数据）指令。它的核心是把“一次算一个”的标量循环，转换为“一次算一批
+- [[concepts/后进先出|后进先出]] `aliases: LIFO, Last In, First Out` `source: 栈_1b1538` - 后进先出（Last In First Out，LIFO）是一种数据组织与访问原则：在一组元素中，最后加入的元素最先被移除。它是栈区别于其他线性数据结构的关键特性，因此也常被直接称为“栈的原则”。
+- [[concepts/合并分支|合并分支]] `aliases: git merge, merge, 分支合并` `source: git操作命令_899169` - 合并分支是把某一分支上的改动并入当前所在分支的操作流程。文档中以 `git switch sx_dev`、`git merge feature`、`git push` 三条命令串联成一条完整流程：先切
+- [[concepts/后缀表达式|后缀表达式]] `aliases: 逆波兰表达式, Reverse Polish Notation, RPN` `source: 栈_1b1538` - 后缀表达式（Postfix Expression），又称逆波兰表达式（Reverse Polish Notation, RPN），是一种将运算符置于其操作数之后的表达式表示法。例如，中缀表达式 `(3
+- [[concepts/后缀表达式求值|后缀表达式求值]] `aliases: 逆波兰表达式求值, Postfix Expression Evaluation, 后缀表达式计算` `source: 栈_1b1538` - 后缀表达式求值是一种基于栈的算法，用于计算后缀表达式（又称逆波兰表达式，英文 Postfix Expression Evaluation）的值。在后缀表达式中，运算符位于操作数之后，表达式的运算顺序完
+- [[concepts/同步段|同步段]] `aliases: SS, Synchronization Segment` `source: stm32各外设计算方法_453dbc` - 同步段（Synchronization Segment，SS）是 CAN 位时间的第一个组成部分，固定占 **1 个时间量子（1 TQ）**，用于实现总线上各节点的位同步。源文件以图示给出位时间的构成
+- [[concepts/变砖|变砖]] `aliases: 设备变砖, brick, 砖化` `source: 固件升级_a592f9` - 变砖指设备在固件升级失败后陷入的一种失效状态：既无法正常启动运行原有功能，也无法再进入升级流程进行修复。由于设备对外表现为完全不可用、形同废砖，故称“变砖”。在固件升级方案的风险评估中，变砖是衡量方案
+- [[concepts/发送错误计数tec|发送错误计数tec]] `aliases: TEC, Transmit Error Counter, 发送错误计数器` `source: can_fd与stm32_jh11问答整理_16ab3b` - 发送错误计数（TEC，Transmit Error Counter）是 CAN 控制器内部维护的发送错误计数器，通常为 8 位，用于累计节点在发送报文过程中检测到的错误事件。TEC 与 [[接收错误计
+- [[concepts/可执行程序|可执行程序]] `aliases: 可执行文件, Executable, 可执行程序文件` `source: 库_3f7c1d` - 可执行程序是链接与加载过程最终产生的程序本体，也是本文用来判定链接时机的参照物。库文件与它的结合方式有两种：一种是在编译时由编译器直接把库代码复制进程序之中，另一种是程序本体不含库代码、直到运行时才由
+- [[concepts/可变参数列表|可变参数列表]] `aliases: 可变参数, variadic arguments, 不定参数` `source: 函数参数_ad9f0a` - 可变参数列表（variadic arguments），又称**变长参数**，是允许函数接受数量不定的实参的编程机制。在 C 语言中，该机制由标准头文件 `stdarg.h` 提供的一组宏（`va_li
+- [[concepts/双bootloader|双bootloader]] `source: 固件升级_a592f9` - 双 Bootloader（双引导程序）是一种固件引导架构方案：在设备 Flash 中同时部署主 Bootloader 与子 Bootloader 两级引导程序。正常运行时由主 Bootloader 负
+- [[concepts/双向链表|双向链表]] `aliases: Doubly Linked List, 双链表` `source: 数据结构_7777d1` - 双向链表是链表的一种变体，每个节点包含两个指针：一个指向前驱节点（prev），一个指向后继节点（next）。这种结构允许在两个方向上遍历数据，使插入和删除操作更加灵活，但每个节点需要额外的空间来存储前
+- [[concepts/取模运算|取模运算]] - No summary
+- [[concepts/占空比分辨率|占空比分辨率]] `aliases: Duty Resolution, PWM分辨率, 占空比精度` `source: stm32各外设计算方法_453dbc` - 占空比分辨率指 PWM 信号在一个周期内可划分的最小调节档位数，即占空比能够被精细调节到的最小步进。源文件给出的计算关系为：
+- [[concepts/占空比|占空比]] `aliases: Duty Cycle, Duty` `source: stm32各外设计算方法_453dbc` - 占空比（Duty Cycle）是 PWM 输出中高电平持续时间占整个信号周期的比例，通常以百分比表示。在定时器 PWM 场景下，它并非独立设定的参数，而是由比较寄存器 [[CCR]] 与自动重装载值 
+- [[concepts/单向链表的初始化|单向链表的初始化]] `aliases: 链表初始化, listinit` `source: 链表_19e3f1` - 单向链表的初始化是建立链表头结点并将其 `next` 指针置空的过程。源代码通过 `listinit` 函数实现：先通过 `malloc` 申请一个 `Node` 类型头结点空间，再由 `L->nex
+- [[concepts/双bank|双bank]] `aliases: 双Bank模式, Dual Bank, 双Bank升级` `source: 固件升级_a592f9` - 双 Bank 是一种固件存储与升级方案：在 Flash 中划分两个独立的固件存储区（Bank），设备正常运行时从其中一个 Bank 启动，升级时将新固件写入另一个备用 Bank，写入并校验成功后再切换
+- [[concepts/单bank|单bank]] `aliases: 单Bank模式, Single Bank, 单Bank升级` `source: 固件升级_a592f9` - 单 Bank 是一种固件存储与升级布局：设备仅保留一个固件存储区域，升级时直接在该区域擦除旧固件并写入新固件。与 [[双Bank]] 通过备用 Bank 保留可回滚副本的方式不同，单 Bank 不维护
+- [[concepts/单生产者单消费者环形队列|单生产者单消费者环形队列]] `aliases: SPSC 环形队列, 无锁环形队列, SPSC Ring Buffer` `source: 框架写法_040c02` - 单生产者/单消费者环形队列（Single Producer / Single Consumer Ring Buffer，SPSC）是一种在中断上下文与任务上下文之间传递数据的底层缓冲结构，在事件队列与
+- [[concepts/单向链表|单向链表]] `aliases: 单链表, Singly Linked List` `source: 链表_19e3f1` - 单向链表是链表的一种常见形式，每个节点包含数据域 `data` 和指针域 `next`，只通过 `next` 指向后继节点，因此只能从前向后单向遍历，访问任意位置元素需要从头节点开始，时间复杂度为 O
+- [[concepts/升级流程|升级流程]] `aliases: 固件升级流程, Firmware Upgrade Process, IAP升级流程` `source: 固件升级_a592f9` - 升级流程是固件升级中按阶段推进的更新方法，通常概括为**跳转、握手、下载、校验、切换**五个阶段：先进入 Bootloader，再确认设备状态与升级包信息，完成固件传输和完整性校验后切换至新固件。该流
+- [[concepts/动态规划|动态规划]] `aliases: Dynamic Programming, DP, 动态规划法` `source: 数据结构_7777d1` - 动态规划（Dynamic Programming）是一种解决具有**重叠子问题**和**最优子结构**性质的问题的算法策略。其核心思想是将原问题分解为若干相互关联的子问题，并把子问题的解存储起来以避免
+- [[concepts/升级标志位|升级标志位]] `aliases: 升级标志, Upgrade Flag, 固件升级标志位` `source: 固件升级_a592f9` - 升级标志位是固件升级流程中的状态标志，由上位机在发起升级时设置。[[Bootloader]] 启动时读取并检查该标志；若标志有效，则停留在升级模式并接收新固件，否则按正常流程 [[跳转]] 至应用程序
+- [[concepts/协议状态读取fdcan-protocol-status|协议状态读取fdcan-protocol-status]] `aliases: FDCAN Protocol Status, GetProtocolStatus, 协议状态寄存器` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - 协议状态读取是一种 FDCAN 控制器排查方法：调用 HAL 库接口 `HAL_FDCAN_GetProtocolStatus()`，将控制器当前的协议层错误状态与总线活动状态一次性填充进 `FDCA
+- [[concepts/动态链接|动态链接]] `aliases: dynamic linking, 动态连接` `source: 库_3f7c1d` - 动态链接是与静态链接并列的一种程序库使用与绑定方式。采用动态链接时，库代码不会在链接阶段被复制进程序，程序仅保留对所需库的引用与依赖信息；待程序加载或运行时，再由操作系统及动态链接器按运行环境把相应的
+- [[concepts/包序号|包序号]] `aliases: 包索引, packet index, 包编号` `source: 固件升级_a592f9` - 包序号是固件下载过程中为每个数据包分配并记录的进度状态量，用于标识当前已接收或已写入的数据包位置。下载时通常会将当前包序号同步保存到 Flash，使设备在掉电或通信中断后仍能获知升级进度。
+- [[concepts/动态库共享库|动态库共享库]] `aliases: 共享库, Shared Library, Dynamic Library, 动态库` `source: 库_3f7c1d` - 动态库（源文同时称其为共享库）是与[[静态库]]相对的另一种[[程序库]]形态。其核心定义特征是：动态库的代码**不会**在[[链接阶段]]被复制进程序内部，而是由程序在运行时经[[动态加载]]机制由
+- [[concepts/动态加载|动态加载]] `aliases: 运行时动态加载, 运行期加载, Dynamic Loading` `source: 库_3f7c1d` - 动态加载（又称**运行时加载**，dynamic loading）指程序在运行时根据操作系统的运行环境，按需要将库（文件）载入内存的机制。它是库的两种存在方式之一：库既可以在编译（链接）阶段被链接进可
+- [[concepts/切换分支|切换分支]] `aliases: git switch, git checkout, checkout` `source: git操作命令_899169` - 切换分支是指将当前工作区与 HEAD 指向从一个分支转移到另一个分支的 Git 操作。文档中给出两种等价写法：较新的 `git switch sx_dev` 与经典的 `git checkout sx
+- [[concepts/加权图|加权图]] `aliases: Weighted Graph, 带权图, 有权图` `source: 数据结构_7777d1` - 加权图是一种图结构，其中每条边都关联一个权重值（weight），用于表示距离、成本、时间等度量。与边不带数值信息的图不同，加权图通过权重刻画边的"代价"或"强度"，从而能够更精确地建模现实世界中的度量
+- [[concepts/删除分支|删除分支]] `aliases: git branch -d, 删除本地分支, delete branch` `source: git操作命令_899169` - 删除分支是 Git 中用于清理已完成使命的分支的操作。文档将其拆分为两种情形：删除本地分支使用 `git branch -d sx_dev`，删除远端分支使用 `git push origin --d
+- [[concepts/分支预测|分支预测]] `aliases: branch prediction, 分支预测器` `source: 性能优化技术详解_f209ab` - 分支预测是处理器在前端取指阶段，对条件分支的走向（跳转或不跳转）以及跳转目标地址进行推测的硬件机制。其目的是在分支结果尚未确定时继续取指和执行，掩盖控制冒险、减少流水线停顿，提高指令级并行与吞吐率。源
+- [[concepts/创建分支|创建分支]] `aliases: git checkout -b, 新建分支并切换` `source: git操作命令_899169` - 创建分支是 Git 中用于新建一条开发分支的操作。在文档中以命令 `git checkout -b sx_dev` 表示：通过 `-b` 参数，一条命令同时完成「新建分支」与「切换到该分支」两个动作，
+- [[concepts/分支预测优化|分支预测优化]] `aliases: branch prediction optimization, 分支优化` `source: 性能优化技术详解_f209ab` - 分支预测优化是一类面向处理器控制流的指令级优化方法。现代处理器依赖分支预测机制猜测程序的下一条指令地址，以维持指令流水线的填充度；一旦预测失败，流水线需要清空并重新取指，造成性能损失。因此，通过降低条
+- [[concepts/分层依赖规则|分层依赖规则]] `aliases: 三层架构, 单向依赖, Layered Dependency Rule` `source: 框架写法_040c02` - 分层依赖规则是一种用于嵌入式 C 工程的架构约束方法：它同时规定**目录如何划分**与**头文件可以朝哪个方向包含**。目录划分为 `application/framework`、`service`、
+- [[concepts/分包|分包]] `aliases: 数据分包, 数据包切分, Packetization` `source: 固件升级_a592f9` - 分包指把完整固件切分成若干数据包后逐包传输的机制，是固件升级[[下载阶段]]的基本工作单元。源文件以“分包完成，接收数据时有俩种模式”作为下载阶段的起点，随后展开对单 Bank 与双 Bank 两种接
+- [[concepts/函数调用栈|函数调用栈]] `aliases: 调用栈, Call Stack, 函数调用堆栈` `source: 栈_1b1538` - 函数调用栈是程序在函数调用过程中用于保存现场和恢复执行状态的栈结构。当一个函数调用另一个函数时，系统会创建一个栈来存储当前函数的状态，包括返回地址、局部变量和参数；被调函数完成后，系统从栈中恢复调用函
+- [[concepts/函数调用开销|函数调用开销]] `aliases: function call overhead, 调用开销, 函数调用成本` `source: 性能优化技术详解_f209ab` - 函数调用开销（function call overhead）是指程序在执行一次函数调用时，除函数体本身的实际运算之外，为完成参数传递、控制权转移、栈帧建立与销毁、返回值回传等动作而额外付出的时间与空间
+- [[concepts/函数指针数组|函数指针数组]] `aliases: array of function pointers, 函数指针集合` `source: 指针_092fed` - 函数指针数组是一组函数指针的集合，用来存储多个具有相同签名的函数地址。其本质是「元素类型为函数指针」的数组，因此既具备数组的连续存放与下标寻址特性，又具备函数指针「指向可调用代码」的能力。当程序需要根
+- [[concepts/函数调用|函数调用]] `aliases: Function Call, Function Invocation` `source: 栈_1b1538` - 函数调用是程序运行时将控制权从调用函数转移到被调用函数的过程。系统通过调用栈保存当前函数的状态，待被调用函数执行结束后，再恢复调用函数的状态并继续执行。
+- [[concepts/函数指针作为参数|函数指针作为参数]] `aliases: 函数指针传参, behavior parameter, 函数指针作形参` `source: 指针_092fed` - 函数指针作为参数（函数指针传参）是指把函数指针类型声明为另一个函数的形参，使调用者能够把一段特定的行为传入被调用函数，由被调用函数在内部通过该指针完成调用。它把"数据"之外的另一类输入——"行为"——
+- [[concepts/函数指针作为返回值|函数指针作为返回值]] `aliases: 返回函数指针, 函数工厂, function pointer as return value` `source: 指针_092fed` - **函数指针作为返回值**指函数在返回时交出另一个函数的地址（即函数指针），使调用方能够在运行期间间接调用目标函数。在 C 语言中，由于函数本身不能作为值传递，返回函数采用的是「返回指向函数的指针」这
+- [[concepts/函数参数传递|函数参数传递]] `aliases: 参数传递, parameter passing, 参数传递方式` `source: 函数参数_ad9f0a` - 函数参数传递指调用函数时，实参向形参传递数据的方式，它决定了函数内部能否、以及如何影响调用方的数据。源文件将其区分为两条路径：**值传递**把实参的值复制进形参；**地址传递**把参数的地址（指针）复
+- [[concepts/函数指针|函数指针]] `aliases: function pointer, 指向函数的指针` `source: 指针_092fed` - 函数指针是一种特殊的指针类型，它存储的是函数在内存中的入口地址，而非数据的地址。源文件将其表述为「指向函数的指针，它存储了函数的地址」。在 C 语言中，其声明形式为 `int (*func_ptr)(
+- [[concepts/函数内联|函数内联]] `aliases: inline, 内联函数, 函数内联优化` `source: 性能优化技术详解_f209ab` - 函数内联（inline）是一种代码级优化技术：编译器在函数调用点直接展开被调用函数的函数体，用一个内联副本替代原本的调用指令，从而消除函数调用本身带来的开销。在 C 语言中，可以通过 `inline`
+- [[concepts/减少缓存失效|减少缓存失效]] `aliases: reduce cache misses, 降低缓存未命中, 减少缓存未命中, 缓存失效` `source: 性能优化技术详解_f209ab` - 减少缓存失效是缓存优化的第二个方向。缓存失效指缓存中的数据不再有效、需要从主存中重新加载；由于主存访问延迟远高于缓存，失效次数越多，程序停顿越明显，因此减少缓存失效可以直接提高程序性能。在具体实现上，
+- [[concepts/函数参数|函数参数]] `aliases: Function Parameters, 函数形参, Function Arguments` `source: 函数参数_ad9f0a` - 函数参数是 C 语言中函数定义与函数调用之间传递数据的接口。函数定义中声明的参数称为形参，调用时传入的值或地址称为实参。参数传递方式决定了函数内部能否修改调用者的数据，是 C 函数接口设计的核心机制之
+- [[concepts/出栈|出栈]] `aliases: Pop, 弹栈, 出栈操作` `source: 栈_1b1538` - 出栈（Pop，又称弹栈）是[[concepts/栈|栈]]数据结构的基本操作之一，用于移除栈顶元素并返回该元素的值。出栈直接体现后进先出原则：最后压入栈中的元素最先被移除。在源文件对栈操作的列举中，出
+- [[concepts/克隆仓库|克隆仓库]] `aliases: git clone, 克隆, clone repository` `source: git操作命令_899169` - 克隆仓库是使用 `git clone` 命令把远端 Git 仓库完整复制到本地，形成可继续开发的工作副本的操作。在本文档中，其具体形式为 `git clone git@192.168.0.201:su
+- [[concepts/内存管理器|内存管理器]] `aliases: memory manager, 内存管理程序` `source: 栈溢出_4802a7` - 内存管理器（memory manager）是操作系统内核中负责管理程序内存的组件，承担内存的分配、回收与访问控制等职责。它通过维护每个程序的内存分配记录，界定程序可合法访问的内存区域；一旦发生越界访问
+- [[concepts/内存管理|内存管理]] `aliases: Memory Management, 内存分配与释放, MM` `source: 栈_1b1538` - 内存管理是在程序运行过程中正确分配、使用和释放内存资源的过程。它确保程序在需要时获得足够的内存空间，并在不再需要时及时归还，从而保证内存使用的正确性与效率。
+- [[concepts/值传递|值传递]] `aliases: 按值传递, pass by value, 传值调用` `source: 函数参数_ad9f0a` - > 别名：按值传递 · pass by value
+- [[concepts/入栈|入栈]] `aliases: Push, 入栈操作` `source: 栈_1b1538` - 入栈（Push，又称压栈）是栈数据结构的基本操作之一，用于将一个新元素添加到栈的顶部位置。在执行入栈操作前，需要检查栈是否已满，若栈已满仍继续入栈，则会导致[[栈溢出]]。入栈操作的时间复杂度为 O(
+- [[concepts/位掩码取模|位掩码取模]] - No summary
+- [[concepts/任务表task-table|任务表task-table]] `aliases: Task_t, g_task_table, Task Table, 任务表` `source: 框架写法_040c02` - 任务表是整个嵌入式软件框架的「目录」：它把原本散落在 `main` 的 `while` 循环里的各段业务代码抽取出来，统一登记为一张只读常量数组（`g_task_table`）。表中的每一项是一个 `
+- [[concepts/倍频系数|倍频系数]] `aliases: 倍频因子, Multiplier Factor, Multiplier` `source: stm32各外设计算方法_453dbc` - 倍频系数（Multiplier Factor）用于描述 STM32 定时器时钟与 APB 总线时钟之间的倍数关系。源文件给出的计算关系为「定时器时钟频率 = APB时钟频率 × 倍频系数」。当 APB
+- [[concepts/位错误|位错误]] `aliases: Bit Error, 位错, Bit Error Detection` `source: can_fd与stm32_jh11问答整理_16ab3b` - 位错误（Bit Error）是 CAN 总线错误检测机制之一：发送节点在将自己的输出位与总线回读位进行比较时，若发现两者不一致，即判定发生了位错误。
+- [[concepts/仲裁失败|仲裁失败]] `aliases: 仲裁丢失, Arbitration Lost, Lost Arbitration` `source: can_fd与stm32_jh11问答整理_16ab3b` - 仲裁失败（Arbitration Lost）指 CAN 总线上的一个节点在仲裁字段中发送隐性位（recessive，逻辑 1）、却在总线上回读到显性位（dominant，逻辑 0）的情形。此时该节点判
+- [[concepts/位时间|位时间]] `aliases: Bit Time, 1 Bit Time` `source: stm32各外设计算方法_453dbc` - 位时间（Bit Time）是 CAN 总线上传输一个比特所占据的总时长。它由三段拼接而成：同步段 SS（Synchronization Segment）、时间段 1 BS1（Bit Segment 1
+- [[concepts/传播延迟|传播延迟]] `aliases: Propagation Delay, 收发器延迟, 传播延迟时间` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - 传播延迟（Propagation Delay）指信号在收发器内部以及总线物理介质上往返传输所产生的时间延时。在 CAN FD 通信中，该延时由发送端收发器延迟、总线传播时间与接收端收发器延迟共同构成，
+- [[concepts/事件队列|事件队列]] `aliases: Event Queue, EventQueue, 事件队列机制` `source: 框架写法_040c02` - 事件队列是嵌入式系统中中断层（ISR）与任务层之间唯一合法的通信通道，用于取代在中断服务程序里直接 `memcpy` 加就地解析的传统做法。其核心数据结构是 `Event_t`，由 `id`、`par
+- [[concepts/任务-initrun-分离|任务-initrun-分离]] `aliases: init 钩子, 任务初始化与执行分离, init/run separation` `source: 框架写法_040c02` - 任务 init/run 分离是一种任务结构设计手法：任务结构体 `Task_t` 将单个任务拆分为两个函数指针成员——`init` 与 `run`。`init` 负责上电后的一次性初始化工作，若为 `
+- [[concepts/仲裁段|仲裁段]] `aliases: Arbitration Phase, Nominal Bit Rate, 仲裁阶段` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - 仲裁段是 CAN FD 帧中用于传输帧起始、标识符和控制位等内容的阶段。多个节点在该阶段同时发送时，通过逐位仲裁决定报文优先级；因此，总线上所有节点必须在仲裁段使用相同的标称速率。仲裁段结束后，CAN
+- [[concepts/二叉树|二叉树]] `aliases: Binary Tree, BT` `source: 数据结构_7777d1` - 二叉树（Binary Tree）是树形数据结构的一种基本形式：它或为空树，或由根节点及两棵互不相交的、分别称为左子树和右子树的二叉树递归构成。普通树中每个节点的子节点数目不受限制，而二叉树规定每个节点
+- [[concepts/代码大小|代码大小]] `aliases: 代码体积, code size, 程序体积` `source: 性能优化技术详解_f209ab` - 代码大小指编译产物（目标代码或可执行文件）所占用的存储空间规模，通常以字节数、指令条数或缓存占用行数来衡量，又称**代码膨胀**（code size）。在性能优化语境中，代码大小并非独立的优化目标，而
+- [[concepts/二进制可重定位目标码文件|二进制可重定位目标码文件]] `aliases: 可重定位目标文件, relocatable object file, 可重定位目标码文件` `source: 库_3f7c1d` - 二进制可重定位目标码文件是源文件经编译器处理后产生的机器码文件形态，此时代码与数据尚未完成地址绑定与符号解析，因此不能直接执行，只能作为链接器的输入参与后续加工。它同时也是构成程序库的实体材料——库在
+- [[concepts/事件分发器|事件分发器]] `aliases: Event_Dispatch, 事件路由器, Event Dispatcher` `source: 框架写法_040c02` - 事件分发器是嵌入式事件驱动框架中负责「把事件送到正确处理者」的中心环节，作者将其称为整个框架的「路由器」。它由 [[事件队列]] 的消费者 `Event_Queue_Process` 在出队时调用 `
+- [[concepts/中断关闭与堆栈重设|中断关闭与堆栈重设]] `aliases: 跳转前准备, __disable_irq和__set_MSP, Disable IRQ and Reset MSP` `source: 固件升级_a592f9` - 中断关闭与堆栈重设是 [[Bootloader]] 与 [[APP]] 相互跳转前必须完成的两项准备工作。其核心要求是：在执行 [[跳转]] 之前，先关闭全局中断、重设主堆栈指针（MSP），再跳转至目
+- [[concepts/中断竞争|中断竞争]] `aliases: ISR 与主循环竞争, 数据竞争, Interrupt Race Condition` `source: 框架写法_040c02` - 中断竞争指中断服务程序（ISR）与主循环（后台任务）同时访问同一份共享数据——如裸标志 `FLAG1MS` 或接收缓冲区——而缺少同步机制时产生的时序风险。由于中断可在任意时刻抢占主循环，主循环读取共
+- [[concepts/事件源与执行机构解耦|事件源与执行机构解耦]] `aliases: 判断与动作分离, 事件源/执行机构解耦, 事件与动作解耦` `source: 框架写法_040c02` - 事件源与执行机构解耦是[[表驱动状态机]]的核心设计原则：负责检测的模块（电压判断、心跳超时等）只判断“什么时候切”，并向上产生事件；状态机转移表统一决定“怎么切”，并调用 GPIO 使能等具体动作。
+- [[concepts/主动错误状态|主动错误状态]] `aliases: Error Active, 主动错误, Error Active state` `source: can_b94ddd` - 主动错误状态（Error Active）是 CAN 单元三种错误状态之一，指节点“可以正常参加总线通信的状态”。处于该状态的单元一旦检测出错误，会输出**主动错误标志**，即以连续显性位的方式积极打断
+- [[concepts/下载阶段|下载阶段]] `aliases: 固件下载, 下载过程, Firmware Download Phase` `source: 固件升级_a592f9` - 下载阶段是 [[IAP]] 升级流程中的第三步（跳转→握手→下载→校验→切换），位于握手之后、[[校验]] 之前，负责把主机侧固件数据以 [[分包]] 为单位传输并写入设备 Flash。该阶段需依据芯
+- [[concepts/与-运算符|与-运算符]] `aliases: 点运算符与箭头运算符, 结构体成员访问运算符, 成员访问运算符` `source: 指针_092fed` - `. 与 ->` 运算符是 C 语言中用于访问结构体成员的两个运算符。点运算符 `.` 作用于结构体变量（即结构体实体本身），直接访问其成员；箭头运算符 `->` 作用于指向结构体的指针（即地址），其
+- [[concepts/下拉输入模式|下拉输入模式]] `aliases: GPIO_Mode_IPD, 输入下拉, 下拉输入` `source: gpio的8个模式_ed86d1` - 下拉输入模式（GPIO_Mode_IPD）是通用输入/输出端口（GPIO）的一种数字输入配置模式。它与[[上拉输入模式]]相反，通过芯片内部的下拉电阻将引脚电平拉低至接近地电位（GND），使引脚在无外
+- [[concepts/上拉输入模式|上拉输入模式]] `aliases: GPIO_Mode_IPU, 输入上拉, Input Pull-Up` `source: gpio的8个模式_ed86d1` - 上拉输入模式（GPIO_Mode_IPU，Input Pull-Up）是通用输入输出（[[GPIO]]）的一种输入配置方式：引脚内部接通一个上拉电阻到电源 VDD，使引脚在**外部没有强驱动信号时被拉
+- [[concepts/下拉电阻|下拉电阻]] `aliases: 内部下拉, Pull-down Resistor, 下拉电阻器` `source: gpio的8个模式_ed86d1` - 下拉电阻是 STM32 微控制器 GPIO 端口内部可选的可编程电阻，连接在引脚与地（GND）之间。其作用是在引脚没有外部驱动源时，把引脚电位钳位到接近地电位的低电平，从而为引脚提供确定无疑的默认状态
+- [[concepts/上拉电阻|上拉电阻]] `aliases: Pull-up Resistor, 内部上拉, Pull-up` `source: gpio的8个模式_ed86d1` - 上拉电阻是连接在信号线与高电平电源（VDD）之间的电阻，用于在无其他器件主动驱动该线路时，把线路电平稳定在接近 VDD 的高电平。在 GPIO 与总线电路的语境中，它既可以是芯片内部集成的**内部上拉
+- [[concepts/_exit函数|_exit函数]] `aliases: _exit(), _exit, _ exit函数` `source: 退出方式_0553aa` - `_exit` 函数是 POSIX 标准定义的进程终止函数，声明于 `<unistd.h>`，属于系统调用级退出方式。它与 `exit` 类似但更底层：不执行 C 运行时库的清理代码，也不关闭所有打开
+- [[concepts/va_start|va_start]] `aliases: va_start 宏, va_start macro, 可变参数初始化宏` `source: 函数参数_ad9f0a` - - [[concepts/va_list|va_list]]
+- [[concepts/wwdg|wwdg]] `aliases: 窗口看门狗, Window Watchdog` `source: stm32各外设计算方法_453dbc` - WWDG（Window Watchdog，窗口看门狗）是 STM32 微控制器内置的窗口看门狗定时器。它由 APB1 时钟经固定 4096 分频得到 WWDG 时钟，再经 1、2、4、8 四档预分频得
+- [[concepts/__wfi-空闲睡眠|__wfi-空闲睡眠]] `aliases: WFI, Wait For Interrupt, 等待中断指令` `source: 框架写法_040c02` - `__WFI` 是 ARM Cortex-M 架构的**等待中断**（Wait For Interrupt）指令，通常通过 CMSIS 提供的内建函数 `__WFI()` 调用。在裸机（前后台）调度器
+- [[concepts/va_list|va_list]] `aliases: 可变参数列表类型, 可变参数类型` `source: 函数参数_ad9f0a` - va_list 是 C 标准库头文件 `stdarg.h` 中定义的一种类型，用来保存遍历可变参数所需的内部状态，相当于一个指向参数列表当前读取位置的游标。标准并未规定它的内部结构，只规定了它配合 [
+- [[concepts/typedef-类型定义|typedef-类型定义]] `aliases: 类型别名, typedef, 类型定义` `source: 指针_092fed` - `typedef` 是 C 语言中的关键字，用于为已有类型（包括基本类型、结构体、共用体、枚举以及函数指针等派生类型）声明一个新的类型别名。它并不创建新的数据类型，而只是为某个类型引入一个便于书写的同
+- [[concepts/va_end|va_end]] `aliases: va_end 宏, va_end macro` `source: 函数参数_ad9f0a` - `va_end` 是 C 标准库头文件 `stdarg.h` 提供的宏，用于在可变参数使用完毕后清理 [[concepts/va_list|va_list]]，释放或复位与之相关的内部状态。它与 [[
+- [[concepts/va_arg|va_arg]] `aliases: va_arg 宏, va_arg macro, 可变参数取值宏` `source: 函数参数_ad9f0a` - `va_arg` 是 C 标准库头文件 `stdarg.h` 中提供的一个宏，用于从 [[va_list]] 类型的参数列表中取出下一个可变参数，并将内部的读取位置向后移动一个参数。其典型调用形式为 
+- [[concepts/uart-空闲中断-+-dma-接收|uart-空闲中断-+-dma-接收]] `aliases: UART IDLE + DMA, IDLE 中断接收, 串口空闲中断 + DMA 接收` `source: 框架写法_040c02` - UART 空闲中断 + DMA 接收是一种串口帧接收的实现方法：由 DMA 将 USART 数据寄存器收到的字节自动搬运进接收缓冲区，CPU 不参与逐字节搬运；再利用 UART 的 IDLE（空闲）中
+- [[concepts/swdjtag-接口|swdjtag-接口]] `aliases: SWD, JTAG, 调试接口` `source: 固件升级_a592f9` - SWD/JTAG 是芯片的调试与编程接口，源文件将其定位为 [[ICP（In Circuit Programing）|ICP（在线编程）]] 的物理通道：使用仿真器经 SWD/JTAG 接口直接把程序
+- [[concepts/tdctransmit-delay-compensation|tdctransmit-delay-compensation]] `aliases: 发送延迟补偿, TDC, TDCO` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - TDC（Transmit Delay Compensation，发送延迟补偿）是 CAN FD 控制器为抵消收发器环路延迟而引入的一种定时补偿机制。在 CAN FD 的高速率数据段中，发送节点会把自己
+- [[concepts/sysclk|sysclk]] `aliases: System Clock, 系统时钟` `source: 时钟树详解_74d192` - SYSCLK是STM32的主时钟源，是CPU（Cortex-M内核）运行的基准时钟，也是[[HCLK]]、[[PCLK]]等其他所有时钟的源头。其频率直接决定CPU的运算速度，是整个[[时钟树]]性能
+- [[concepts/system-clock-mux系统时钟多路选择器|system-clock-mux系统时钟多路选择器]] `aliases: System Clock Mux, 系统时钟Mux, 系统时钟多路选择器` `source: 时钟树详解_74d192` - System Clock Mux 是 STM32 时钟树中用于选择 [[SYSCLK]] 最终来源的硬件多路选择器（[[Mux]]）。它位于时钟树的末端汇聚位置，从多个候选输入中选定一路作为系统时钟，
+- [[concepts/spi总线|spi总线]] `aliases: SPI, Serial Peripheral Interface, 串行外设接口` `source: gpio的8个模式_ed86d1` - SPI 总线（Serial Peripheral Interface，串行外设接口）是一种同步串行通信总线标准，用于主设备与从设备之间的全双工数据交换。它主要由 MOSI（主出从入）、MISO（主入从
+- [[concepts/stm32各外设计算方法|stm32各外设计算方法]] `aliases: STM32 外设计算方法, STM32 外设参数计算, STM32 peripheral calculation` `source: stm32各外设计算方法_453dbc` - stm32各外设计算方法是一套面向 STM32 微控制器常用外设的时序参数计算与寄存器取值方法，覆盖独立看门狗（IWDG）、窗口看门狗（WWDG）、PWM、通用定时器、RTC 与 CAN 六类外设。其
+- [[concepts/simd单指令多数据|simd单指令多数据]] `aliases: SIMD, 单指令多数据, Single Instruction Multiple Data` `source: 性能优化技术详解_f209ab` - SIMD（Single Instruction Multiple Data，单指令多数据）是处理器的一种并行执行能力：用一条指令同时对多个数据元素执行相同的操作。它是现代处理器普遍具备的硬件特性，也是
+- [[concepts/reset_handler|reset_handler]] `aliases: Reset Handler, 复位处理函数, 复位向量` `source: 固件升级_a592f9` - Reset_Handler 是 [[APP]] 固件复位后真正开始执行的处理函数入口。其入口地址存放在 APP 向量表的第二个 32 位字中，即 `APP_ADDRESS + 4`。向量表首字 `AP
+- [[concepts/sai|sai]] `aliases: Serial Audio Interface, 串行音频接口` `source: 时钟树详解_74d192` - SAI（Serial Audio Interface，串行音频接口）是 STM32 微控制器中一种高性能、多通道的音频专用外设接口，专为数字音频信号的传输而设计。它支持 I²S、PCM、TDM 等多种
+- [[concepts/ram运行bootloader|ram运行bootloader]] `aliases: RAM Bootloader, RAM-resident Bootloader, RAM 运行 Bootloader` `source: 固件升级_a592f9` - RAM 运行 Bootloader 是一种 Bootloader 执行方式：上电后由固化在芯片内部 ROM 中的一级引导程序（或最小启动代码）将 Bootloader 从 Flash 搬运到 RAM，
+- [[concepts/rtc|rtc]] `aliases: 实时时钟, Real-Time Clock, Real Time Clock` `source: stm32各外设计算方法_453dbc` - RTC（Real-Time Clock，实时时钟）是 STM32 系列微控制器内置的独立计时外设，可在低功耗模式下依靠备份域供电持续运行。在 STM32 的外设参数计算体系中，RTC 除提供日历/时间
+- [[concepts/ram缓冲区|ram缓冲区]] `source: 固件升级_a592f9` - RAM 缓冲区是 IAP 下载阶段用于暂存收到的固件分包的 RAM 区域。源文件给出了明确的容量建议：至少预留 2~3 倍单包大小的空间。之所以需要多倍余量，是因为同一块数据要同时承担接收缓存、校验计
+- [[concepts/rcc|rcc]] `aliases: Reset and Clock Control, 复位与时钟控制器` `source: 时钟树详解_74d192` - RCC 是 Reset and Clock Control（复位与时钟控制器）的缩写，是 STM32 中同时负责两类职责的外设：控制各外设的硬件复位，以及为 CPU 内核与外设提供稳定的时钟信号。它是
+- [[concepts/prescaler预分频器|prescaler预分频器]] `aliases: Prescaler, 预分频器, 分频器, PSC` `source: 时钟树详解_74d192` - 预分频器（Prescaler）是 STM32CubeMX「Clock Configuration」界面中用于降低时钟频率的核心组件。它对输入时钟执行分频运算（即除以某个整数），从而为不同外设提供与其最
+- [[concepts/period_ms-=-0-事件驱动任务|period_ms-=-0-事件驱动任务]] `aliases: 0=事件驱动, 事件驱动任务, period_ms 为 0 的任务` `source: 框架写法_040c02` - `period_ms = 0 事件驱动任务` 指在[[任务表（Task Table）|任务表]]中把 `period_ms` 字段登记为 `0`、并以注释“0=事件驱动”标记的一类任务。该约定的含义是
+- [[concepts/p型mos管|p型mos管]] `aliases: P-MOS, PMOS, P 型 MOS 管` `source: gpio的8个模式_ed86d1` - P型MOS管（P-channel MOSFET，简称 P-MOS / PMOS）是沟道为 P 型半导体的绝缘栅场效应管。在推挽输出结构中，它作为「拉高」一侧的开关器件出现：栅极电平被拉低（相对源极为负
+- [[concepts/pwm|pwm]] `aliases: 脉冲宽度调制, Pulse Width Modulation, 脉宽调制` `source: stm32各外设计算方法_453dbc` - PWM（脉冲宽度调制，Pulse Width Modulation）是由定时器输出的方波信号，通过调节其**频率**与**占空比**来控制外设（如 LED 亮度、电机转速、舵机角度等）。在 STM32
+- [[concepts/pll|pll]] `aliases: Phase-Locked Loop, 锁相环` `source: 时钟树详解_74d192` - PLL（Phase-Locked Loop，锁相环）是 STM32 时钟系统中用于时钟倍频／分频的核心硬件模块。它的作用是把较低频率的输入时钟倍频到较高频率，例如将 8MHz 的 [[HSE]] 倍频
+- [[concepts/mallocfree|mallocfree]] `aliases: 动态内存分配, 堆内存管理, malloc 与 free` `source: 指针_092fed` - malloc 与 free 是 C 标准库中用于在堆（heap）上动态申请与释放内存的一对配套函数。malloc 按字节数向系统申请一块连续内存并返回指向其首地址的 `void *` 指针，free 
+- [[concepts/pll-source-muxpll源多路选择器|pll-source-muxpll源多路选择器]] `aliases: PLL源选择器, PLL Source Multiplexer, PLL时钟源选择` `source: 时钟树详解_74d192` - PLL Source Mux 是 STM32 时钟树中的一个硬件选通开关，其职责是为 [[PLL]] 选择输入时钟源，即决定"喂给"锁相环的原始时钟信号来自哪一个振荡器。它是"原始时钟 → PLL 倍
+- [[concepts/n型mos管|n型mos管]] `aliases: N-MOS, NMOS, N 沟道 MOS 管` `source: gpio的8个模式_ed86d1` - N 型 MOS 管（N 沟道金属氧化物半导体场效应管）是推挽输出结构中负责「拉低」一侧的开关器件。其导通时把引脚直接连接到地，使引脚输出低电平，并具备灌入电流（sink current）的能力。在推挽
+- [[concepts/mco|mco]] `aliases: Microcontroller Clock Output, 微控制器时钟输出` `source: 时钟树详解_74d192` - MCO 是 Microcontroller Clock Output（微控制器时钟输出）的缩写，指 STM32 芯片上的一类特殊复用功能引脚。它把芯片内部的时钟信号——例如 [[PLL]] 输出、[[
+- [[concepts/mux|mux]] `aliases: Multiplexer, 多路复用器, 多路选择器` `source: 时钟树详解_74d192` - Mux 是 Multiplexer（多路复用器）的缩写，可理解为一种电子选通开关电路，能够从多个输入信号中选择一路输出到单一通道。在 STM32 时钟树语境中，Mux 承担的是"路径选择"角色，而非"
+- [[concepts/main函数的返回值|main函数的返回值]] `aliases: main返回值, return value of main, main函数返回码` `source: 退出方式_0553aa` - main函数的返回值是C语言程序退出状态的主要来源，也是[[退出方式]]中列出的第一种退出机制：返回0表示程序成功执行，返回非0值表示执行过程中出现错误或异常。该返回值会作为退出状态码传递给操作系统或
+- [[concepts/malloc|malloc]] `aliases: malloc函数, 动态内存分配, malloc()` `source: 链表_19e3f1` - malloc 是 C 标准库（`<stdlib.h>`）中用于动态内存分配的函数，在程序运行时向堆（heap）申请指定字节大小的连续内存空间，并返回指向该空间首地址的指针。在链表实现中，malloc 
+- [[concepts/main函数|main函数]] `aliases: main, 主函数, main function` `source: 退出方式_0553aa` - main函数是C语言程序的标准入口函数。程序从main函数开始执行，其返回值通常作为进程退出状态：返回0表示程序成功执行，返回非0表示执行过程中出现错误或异常。在源文件讨论中，main函数与[[exi
+- [[concepts/lec|lec]] `aliases: LastErrorCode, Last Error Code` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - LEC（Last Error Code，最后错误代码）是 FDCAN 协议状态寄存器中的字段，用于记录控制器最近一次协议错误的类型。读取该字段即可判断错误属于 ACK Error、Form Error
+- [[concepts/main-只干一件事|main-只干一件事]] `aliases: main 瘦身, 15 行 main, 精简 main` `source: 框架写法_040c02` - 「main() 只干一件事」指嵌入式固件中 `main()` 函数只承担唯一的职责——**运行调度器**。其内容被压缩为一条固定流水线：HAL 初始化 → 时钟与 GPIO/DMA/外设初始化 → 复
+- [[concepts/lsi|lsi]] `aliases: LSI频率, 内部低速时钟, Low-Speed Internal` `source: stm32各外设计算方法_453dbc` - LSI（Low-Speed Internal）是 STM32 微控制器内部集成的低速 RC 振荡器，标称频率约为 32kHz。它作为芯片内部的独立时钟源存在，专门为 [[iwdg]]（独立看门狗）提供
+- [[concepts/lse|lse]] `aliases: 低速外部晶振, Low Speed External, LSE 时钟` `source: 时钟树详解_74d192` - LSE（Low Speed External，低速外部时钟）是微控制器时钟系统中一类低频率的外部时钟源，由芯片外部连接的晶振提供，最常用的谐振频率为 32.768 kHz。它属于 [[RCC]]（复位
+- [[concepts/iwdg|iwdg]] `aliases: 独立看门狗, Independent Watchdog` `source: stm32各外设计算方法_453dbc` - IWDG（Independent Watchdog，独立看门狗）是 STM32 微控制器内部的一个独立看门狗定时器。其时钟源为芯片内部的低速振荡器 [[LSI]]，与系统主时钟相互独立，因此即使主时钟
+- [[concepts/isr-只做投递|isr-只做投递]] `aliases: ISR 最小化, 只拷贝 + 投递, ISR minimalism` `source: 框架写法_040c02` - ISR 只做投递是源文件给出的中断层职责边界：中断服务程序（ISR）只完成硬件标志清除、DMA 停止、拷贝一帧数据，然后调用 `Event_Post` 投递事件或启动软定时器，不在中断上下文里做协议解
+- [[concepts/linkedlistreplace|linkedlistreplace]] `aliases: 链表元素修改, 修改链表元素` `source: 链表_19e3f1` - LinkedListReplace 是源代码中用于修改单链表元素值的函数。它接收链表 L、原值 x 和新值 k，遍历每个节点；当节点的 data 字段等于 x 时，将其替换为 k。该函数不改变链表结构
+- [[concepts/icpin-circuit-programing|icpin-circuit-programing]] `aliases: In Circuit Programming, 在线编程, ICP` `source: 固件升级_a592f9` - ICP 是 In Circuit Programing（在线编程）的缩写，指通过仿真器（如 J-Link、ST-Link）经 SWD/JTAG 接口直接对目标芯片进行在线编程的烧录方式。编程时由仿真器
+- [[concepts/ispin-system-programing|ispin-system-programing]] `source: 固件升级_a592f9` - ISP（In System Programing，亦常写作 In System Programming，系统内编程）是一种利用芯片出厂固化的 [[Bootloader]]（ROM Bootloader
+- [[concepts/iso-11898-3|iso-11898-3]] `aliases: 容错CAN, Fault-Tolerant CAN, 低速容错CAN` `source: can_b94ddd` - ISO 11898-3 是 CAN 国际标准体系中规定**容错（Fault-Tolerant）CAN** 的部分，通常也被称为**低速容错 CAN**。它与规定高速 CAN 物理层与位时序的 ISO 
+- [[concepts/iapin-applicating-programing|iapin-applicating-programing]] `aliases: In Application Programming, 应用内编程, IAP` `source: 固件升级_a592f9` - IAP（In Application Programming，资料中写作 In applicating Programing）指在软件运行过程中实现对 Flash 的擦除、写入与编程，从而完成固件更新
+- [[concepts/int_min|int_min]] `aliases: 最小整数值, 整型最小值` `source: 函数参数_ad9f0a` - INT_MIN 是 C 语言中表示 `int` 类型可表示的最小值的宏常量，通常由标准头文件 `limits.h` 提供。它属于编译期确定的实现相关常量，其具体数值取决于编译器和平台下 `int` 的
+- [[concepts/hse|hse]] `aliases: 高速外部晶振, High Speed External` `source: 时钟树详解_74d192` - HSE（High Speed External，高速外部时钟）指芯片外部连接的高速晶振，是微控制器时钟树中的高速外部时钟源。其典型频率范围为 4MHz 到 26MHz，用于为芯片内部逻辑与外设提供高速
+- [[concepts/i2c总线|i2c总线]] `aliases: I2C, I²C, SDA/SCL 总线` `source: gpio的8个模式_ed86d1` - I2C（Inter-Integrated Circuit）总线是一种同步、多主多从的串行通信总线标准，由 SDA（数据线）与 SCL（时钟线）两根信号线构成，多个设备共享这两根线进行数据传输。在 [[
+- [[concepts/hsi|hsi]] `aliases: 高速内部时钟, 高速内部晶振, High Speed Internal` `source: 时钟树详解_74d192` - HSI（High Speed Internal，高速内部时钟）是微控制器芯片内部集成的时钟源，其名称中 HS 代表 High Speed（高速）、I 代表 Internal（内部）。该时钟源不需要任何
+- [[concepts/hal_gettick-回绕|hal_gettick-回绕]] `aliases: tick 回绕, 49.7 天回绕, HAL_GetTick wraparound` `source: 框架写法_040c02` - HAL_GetTick() 回绕指 STM32 HAL 库的 `HAL_GetTick()` 返回一个 32 位无符号毫秒计数，其取值范围为 0 ~ 2³²−1（即 4294967295 ms），因此
+- [[concepts/gpio的8个模式|gpio的8个模式]] `aliases: STM32 GPIO八种工作模式, GPIO工作模式, GPIO Modes` `source: gpio的8个模式_ed86d1` - GPIO的8个模式指 STM32 微控制器通用输入/输出端口（GPIO）可配置的八种工作模式。按信号方向分为输入类四种与输出类四种：输入侧为 [[浮空输入模式]]（GPIO_Mode_IN_FLOAT
+- [[concepts/gpio|gpio]] `aliases: 通用输入输出, General Purpose Input/Output, GPIO引脚` `source: gpio的8个模式_ed86d1` - GPIO（General Purpose Input/Output，通用输入输出）指微控制器上可由软件配置为输入方向或输出方向的通用引脚。它不属于某一专用外设的固定通路，而是由开发者通过寄存器配置来决
+- [[concepts/hclk|hclk]] `aliases: AHB Clock, 高速总线时钟, AHB时钟` `source: 时钟树详解_74d192` - HCLK 是高速总线（AHB 总线）的时钟，由 [[SYSCLK]] 经过 [[Prescaler|AHB Prescaler（AHB 分频器）]]分频得到。其分频系数可配置为 1、2、4、8、16、
+- [[concepts/fdcan-位时序配置|fdcan-位时序配置]] `aliases: Bit Timing, 波特率计算, FDCAN 位定时配置, 位时序` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - FDCAN 位时序配置是指通过标称段（仲裁段）与数据段各自的分频系数和时间段参数，把 FDCAN 内核时钟分配到位时间的同步段、时间段 1 与时间段 2，从而确定通信比特率与采样点位置的过程。其核心参
+- [[concepts/free函数|free函数]] `aliases: free, free(), 内存释放函数` `source: 栈溢出_4802a7` - free函数是 C 语言标准库（`<stdlib.h>`）中用于释放动态分配内存的函数。它接收一个先前由 [[malloc函数]]（或 `calloc`、`realloc`）返回的指针，将该指针所指向
+- [[concepts/error-flag|error-flag]] `aliases: 错误帧, 错误标志, Error Frame` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - Error Flag（错误标志）是 CAN / CAN FD 节点在检测到协议错误后，主动向总线发送的一段显性位序列，用于打断当前正在传输的帧、宣告错误状态并通知其他节点丢弃该帧。它是错误帧（Erro
+- [[concepts/fork|fork]] `aliases: fork系统调用, fork system call, fork调用` `source: 性能优化技术详解_f209ab` - fork() 是 C 语言（POSIX 系统接口）中用于创建新进程的系统调用。调用成功后，内核会复制调用者（父进程）的地址空间与执行上下文，产生一个几乎完全相同的子进程；此后父进程与子进程从 fork
+- [[concepts/exit函数|exit函数]] `aliases: exit(), exit` `source: 退出方式_0553aa` - `exit` 是 C 标准库中用于终止程序执行的函数，声明于 `<stdlib.h>`，属于受控的正常退出路径。调用时需要传入整型退出状态码：`0` 表示成功，非 `0` 表示异常退出。`exit` 
+- [[concepts/dlec|dlec]] `aliases: DataLastErrorCode, Data Last Error Code, 数据段最后错误码` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - DLEC（DataLastErrorCode，数据段最后错误码）是 FDCAN 协议状态寄存器中的一个字段，专门用于记录**数据段**（即高比特率阶段，本项目中高达 5 Mbps）上一次发生的协议错误
+- [[concepts/cp++-和-++cp-的区别|cp++-和-++cp-的区别]] `aliases: *cp++ 与 *++cp, *cp++ vs *++cp, 指针自增解引用顺序, *cp++和*++cp的区别` `source: 指针_092fed` - `*cp++` 与 `*++cp` 是 C 语言中把解引用运算符 `*` 与自增运算符 `++` 组合在同一指针上的两种写法。二者最终都会让指针 `cp` 前进一个元素，但由于运算符优先级与结合性的差
+- [[concepts/crc-delimiter-ack-ack-delimiter-eof|crc-delimiter-ack-ack-delimiter-eof]] `aliases: 帧尾字段, ACK 位, 帧结束段` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - CRC Delimiter（CRC 界定符）、ACK（应答位）、ACK Delimiter（应答界定符）与 EOF（帧结束）是 CAN / CAN FD 数据帧尾部的**固定格式字段**，位于 CRC
+- [[concepts/clock-configuration|clock-configuration]] `aliases: 时钟配置界面, Clock Configuration 界面, 时钟树配置` `source: 时钟树详解_74d192` - Clock Configuration 是 [[STM32CubeMX]] 中用于图形化配置整棵时钟树的界面。用户在该界面内完成时钟源选择、[[PLL]] 参数设定以及各路预分频系数的分配，最终确定 
+- [[concepts/c运行时库|c运行时库]] `aliases: C runtime library, CRT, 运行时库` `source: 退出方式_0553aa` - C运行时库（C Runtime Library，简称 CRT）是C程序运行时所依赖的基础系统库，负责程序启动时的初始化以及退出时的清理工作，包括关闭打开的文件、刷新缓冲区、释放资源等运行期支持，是C程
+- [[concepts/ccr|ccr]] `aliases: 捕获/比较寄存器, Capture/Compare Register, CCR 寄存器` `source: stm32各外设计算方法_453dbc` - CCR（Capture/Compare Register，捕获/比较寄存器）是通用定时器中与比较通道绑定的寄存器。在 PWM 输出模式下，CCR 的取值决定该通道输出高电平所持续的时间（以计数脉冲为单
+- [[concepts/can-错误类型ack-error-form-error-bit-error-crc-error-stuff-error|can-错误类型ack-error-form-error-bit-error-crc-error-stuff-error]] `aliases: CAN 错误分类, 错误码类型, CAN Error Types` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - CAN 错误类型指 CAN / CAN FD 控制器在收发帧过程中能够自动检测、并由硬件记录的五类协议层错误：**ACK Error（应答错误）**、**Form Error（格式错误）**、**Bi
+- [[concepts/can|can]] `aliases: CAN总线, FDCAN, Controller Area Network` `source: stm32各外设计算方法_453dbc` - CAN（Controller Area Network，控制器局域网）是一种多主、基于报文广播的串行总线通信协议，广泛应用于嵌入式系统、汽车电子与工业现场总线。CAN 控制器通过两根总线之间的**电位
+- [[concepts/c-语言复杂声明解析|c-语言复杂声明解析]] `aliases: 右左法则, 声明阅读法, C 声明解析` `source: 指针_092fed` - C 语言复杂声明解析是一种阅读 C 类型声明的通用方法（常被称为「右左法则」或「声明阅读法」）：从声明中的标识符出发，按照 C 的结合性与优先级规则——括号优先、`[]` 与 `()` 的优先级高于 
+- [[concepts/b树|b树]] `aliases: B-Tree, 多路平衡查找树` `source: 数据结构_7777d1` - B树（B-Tree）是一种多路平衡查找树，其每个节点可以包含多个键值和多个子节点，并保持树在所有叶子节点深度上大致平衡。B树通常用于磁盘或其他直接存取辅助设备上的数据存储，通过降低树的高度来减少磁盘 
+- [[concepts/can-fd|can-fd]] `aliases: 可变速率 CAN` `source: stm32g474_canfd_jh11_调试记录_de6cd8` - CAN FD（CAN with Flexible Data-rate）是在经典 CAN 总线基础上演进而来的串行通信标准，核心变化是在同一帧内引入**可变数据速率**与**更长的数据场**：仲裁段沿用
+- [[concepts/bootloader|bootloader]] `aliases: 引导程序, 引导加载程序, Boot Loader` `source: 固件升级_a592f9` - Bootloader（引导程序）是系统复位或上电后首先运行的引导代码。在 IAP 架构中，它根据[[升级标志位]]、[[超时等待]]结果或外部命令，决定停留在升级模式，还是[[跳转]]到 [[APP]
+- [[concepts/baudrate|baudrate]] `aliases: 波特率, 位速率, Baud Rate` `source: stm32各外设计算方法_453dbc` - BaudRate（波特率）在 CAN 总线语境下指每秒传输的位数，即位速率的数值，它是[[位时间]]的倒数。笔记给出的计算式为：
+- [[concepts/brp|brp]] `aliases: 波特率预分频器, Baud Rate Prescaler, BRP寄存器` `source: stm32各外设计算方法_453dbc` - BRP（Baud Rate Prescaler，波特率预分频器）是 CAN 控制器中用于对总线时钟进行分频、从而产生[[时间量子]]的寄存器字段。源文件给出的关系为：
+- [[concepts/b+树|b+树]] `aliases: B+ Tree, B+树索引` `source: 数据结构_7777d1` - B+树是[[B树]]的一种变体。在B+树中，所有数据记录都存储在叶子节点中，内部节点仅保存索引键（key）用于引导查找；同时所有叶子节点通过指针依次连接，形成一个有序链表。这一结构使得范围查询与顺序访
+- [[concepts/audio-clock-input-iis_ckin|audio-clock-input-iis_ckin]] `aliases: IIS_CKIN, 音频时钟输入, Audio Clock Input` `source: 时钟树详解_74d192` - Audio Clock Input (IIS_CKIN) 是 STM32 在 [[RCC]] 配置中的一项音频时钟输入选项，用于为音频外设（典型为 [[SAI]] 接口）引入外部或独立的音频时钟源。它
+- [[concepts/arr|arr]] `aliases: 自动重装载寄存器, Auto-Reload Register, ARR 寄存器` `source: stm32各外设计算方法_453dbc` - ARR（Auto-Reload Register，自动重装载寄存器）是定时器中用于存放重装载值的寄存器。它决定计数器完成一个完整计数周期所需的计数个数：计数器从 0 累加到 ARR（或从 ARR 递减
+- [[concepts/app|app]] `aliases: 应用程序, Application` `source: 固件升级_a592f9` - APP（Application，应用程序）是 [[IAP]]（In Application Programming，在应用中编程）架构中的应用程序部分，承载产品的实际业务逻辑。在典型的 IAP 双区结
+- [[concepts/apb1时钟|apb1时钟]] `aliases: APB1, APB1总线时钟, APB1 bus clock` `source: stm32各外设计算方法_453dbc` - APB1 时钟是 STM32 微控制器中低速外设总线（APB1）的工作时钟频率，由系统时钟经总线分频器配置得到。它是挂接在该总线上的外设进行时间参数换算时的基准频率，在 [[WWDG]]（窗口看门狗）
+- [[concepts/apb|apb]] `aliases: Advanced Peripheral Bus, 高级外设总线, APB总线` `source: 时钟树详解_74d192` - APB（Advanced Peripheral Bus，高级外设总线）是 STM32 片上总线架构的核心组成部分之一，与 [[AHB]] 共同构成连接 CPU、内存与外设并完成数据传输的总线体系。在定
+- [[concepts/ack-error|ack-error]] `aliases: ACK 错误, 应答错误, Acknowledge Error` `source: can_fd与stm32_jh11问答整理_16ab3b` - ACK Error（应答错误）是 CAN/CAN FD 发送节点在 ACK Slot 输出隐性位后，回读总线仍为隐性时检测到的发送错误。它表示报文未被至少一个其他节点以显性位正确应答。
+- [[concepts/ahb|ahb]] `aliases: Advanced High-performance Bus, 高级高性能总线` `source: 时钟树详解_74d192` - AHB（Advanced High-performance Bus，高级高性能总线）是 STM32 片上总线架构的核心组成部分之一，用于连接中央处理器（CPU）、内存与外设，实现数据传输。在 STM3
+- [[concepts/abort函数|abort函数]] `aliases: abort(), abort` `source: 退出方式_0553aa` - `abort` 是 C 标准库中用于异常终止进程的函数，通常声明在 `<stdlib.h>` 中。它通过向当前进程发送 `SIGABRT` 信号来立即终止程序，不执行常规的清理操作；默认情况下会导致进
+
+## 来源
+
+- [[sources/项目所遇到的问题_321c70|项目所遇到的问题_321c70]] `aliases: STM32 项目踩坑记录, 项目所遇到的问题.md`
+- [[sources/框架写法_040c02|框架写法_040c02]] `aliases: STM32U0 裸机框架改造方案, 框架写法：目标架构总览` `source: iwdg`
+- [[sources/链表_19e3f1|链表_19e3f1]] `aliases: Linked List, 链表笔记`
+- [[sources/退出方式_0553aa|退出方式_0553aa]] `aliases: 程序退出方式, C语言程序退出方式`
+- [[sources/数据结构_7777d1|数据结构_7777d1]] `aliases: 数据结构与算法核心知识, Data Structures`
+- [[sources/栈溢出_4802a7|栈溢出_4802a7]] `aliases: Stack Overflow（栈溢出笔记）, C 语言栈溢出`
+- [[sources/栈_1b1538|栈_1b1538]] `aliases: Stack, 堆栈`
+- [[sources/时钟树详解_74d192|时钟树详解_74d192]] `aliases: STM32 时钟树详解, STM32 Clock Tree`
+- [[sources/指针_092fed|指针_092fed]] `aliases: C语言指针学习笔记, C Pointer Notes`
+- [[sources/性能优化技术详解_f209ab|性能优化技术详解_f209ab]] `aliases: C语言性能优化技术详解, 性能优化技术详解笔记`
+- [[sources/固件升级_a592f9|固件升级_a592f9]] `aliases: Firmware Upgrade, 嵌入式固件升级方式`
+- [[sources/库_3f7c1d|库_3f7c1d]] `aliases: 程序库基础概念, C 语言库（静态库与动态库）, Library`
+- [[sources/stm32各外设计算方法_453dbc|stm32各外设计算方法_453dbc]] `aliases: STM32外设参数计算方法, STM32 Peripheral Calculation Methods` `source: iwdg`
+- [[sources/stm32g474_canfd_jh11_调试记录_de6cd8|stm32g474_canfd_jh11_调试记录_de6cd8]] `aliases: STM32G474 CAN FD 达妙 JH11 调试记录, CAN FD 帧尾 Error 排查记录`
+- [[sources/函数参数_ad9f0a|函数参数_ad9f0a]] `aliases: C 语言函数参数, C Function Parameters, 函数参数.md`
+- [[sources/can_fd与stm32_jh11问答整理_16ab3b|can_fd与stm32_jh11问答整理_16ab3b]] `aliases: CAN FD 与 STM32—JH11 通信问答整理, STM32 FDCAN 与达妙 JH11 通信调试问答, CAN FD & STM32-JH11 Communication FAQ`
+- [[sources/gpio的8个模式_ed86d1|gpio的8个模式_ed86d1]] `aliases: STM32 GPIO 八种工作模式速查, GPIO 八种模式详解`
+- [[sources/git操作命令_899169|git操作命令_899169]] `aliases: Git 命令速查表, git操作命令.md`
+- [[sources/c-语言函数指针栈溢出与参数传递方式讨论|c-语言函数指针栈溢出与参数传递方式讨论]] `aliases: C 语言函数指针与栈溢出讨论, C function pointers, stack overflow and parameter passing`
+- [[sources/can_b94ddd|can_b94ddd]] `aliases: CAN 总线学习笔记, 控制器局域网（CAN）协议笔记`

@@ -1,0 +1,13 @@
+/* Mermaid 图适应正文宽度 */
+.markdown-rendered .mermaid svg {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* 编辑模式实时预览 */
+.markdown-source-view.mod-cm6 .mermaid svg {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+}

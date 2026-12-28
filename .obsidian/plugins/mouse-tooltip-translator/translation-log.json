@@ -1,0 +1,2468 @@
+{
+  "version": 1,
+  "entries": {
+    "v2|google|auto|zh-CN|return": {
+      "sourceText": "return",
+      "targetText": "返回",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "动词",
+          "terms": [
+            "返回",
+            "退回",
+            "退还"
+          ]
+        },
+        {
+          "pos": "名词",
+          "terms": [
+            "归还",
+            "回来"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 2,
+      "firstSeen": 1780151862025,
+      "lastSeen": 1786972065105
+    },
+    "v2|google|auto|zh-CN|data为自定义的数据类型": {
+      "sourceText": "data为自定义的数据类型",
+      "targetText": "data为自定义的数据类型",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780151870048,
+      "lastSeen": 1780151870048
+    },
+    "v2|google|auto|zh-CN|data为自定义的数据类型，next为指向下一个链表节点的指针。": {
+      "sourceText": "data为自定义的数据类型，next为指向下一个链表节点的指针。",
+      "targetText": "data为自定义的数据类型，next为指向下一个链表节点的指针。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780151872478,
+      "lastSeen": 1780151872478
+    },
+    "v2|google|auto|zh-CN|data": {
+      "sourceText": "data",
+      "targetText": "数据",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "数据",
+            "资料",
+            "材料"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1780151874762,
+      "lastSeen": 1780151874762
+    },
+    "v2|google|auto|zh-CN|，Python": {
+      "sourceText": "，Python",
+      "targetText": "， Python",
+      "sourceLang": "sv",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780151882630,
+      "lastSeen": 1780151882630
+    },
+    "v2|google|auto|zh-CN|while": {
+      "sourceText": "while",
+      "targetText": "尽管",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "连词",
+          "terms": [
+            "而",
+            "却",
+            "当时"
+          ]
+        },
+        {
+          "pos": "动词",
+          "terms": [
+            "消磨",
+            "消"
+          ]
+        },
+        {
+          "pos": "名词",
+          "terms": [
+            "时间"
+          ]
+        },
+        {
+          "pos": "介词",
+          "terms": [
+            "直到"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1780151886472,
+      "lastSeen": 1780151886472
+    },
+    "v2|google|auto|zh-CN|利用指针指向下一个节点元素的方式进行逐个创建": {
+      "sourceText": "利用指针指向下一个节点元素的方式进行逐个创建",
+      "targetText": "利用指针指向下一个节点元素的方式进行逐个创建",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152028634,
+      "lastSeen": 1780152028634
+    },
+    "v2|google|auto|zh-CN|The goal of this project is provide a loader for ELF file format for ARMv7-M (thumb-2) architecture (Aka Cortex-M, Cortex-R in Thumb2 mode) over bare-metal or RTOS enviroment.": {
+      "sourceText": "The goal of this project is provide a loader for ELF file format for ARMv7-M (thumb-2) architecture (Aka Cortex-M, Cortex-R in Thumb2 mode) over bare-metal or RTOS enviroment.",
+      "targetText": "该项目的目标是在裸机或 RTOS 环境下为 ARMv7-M (thumb-2) 架构（又名 Cortex-M、Thumb2 模式下的 Cortex-R）提供 ELF 文件格式的加载程序。",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152171620,
+      "lastSeen": 1780152171620
+    },
+    "v2|google|auto|zh-CN|链表是一种常见的数据结构，用于存储线性数据集合。在C语言中，链表由一系列节点组成，每个节点包含数据和指向下一个节点的指针。": {
+      "sourceText": "链表是一种常见的数据结构，用于存储线性数据集合。在C语言中，链表由一系列节点组成，每个节点包含数据和指向下一个节点的指针。",
+      "targetText": "链表是一种常见的数据结构，用于存储线性数据集合。在C语言中，链表由一系列节点组成，每个节点包含数据和指向下一个节点的指针。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152189497,
+      "lastSeen": 1780152189497
+    },
+    "v2|google|auto|zh-CN|链表基础": {
+      "sourceText": "链表基础",
+      "targetText": "链表基础",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152189636,
+      "lastSeen": 1780152189636
+    },
+    "v2|google|auto|zh-CN|定义了一个名为Node的结构体。\ndata为自定义的数据类型，next为指向下一个链表节点的指针。\n相比起数组，链表解决了数组不方便移动，插入，删除元素的弊端，但链表付出了更加大的内存牺牲换来了这些功能。": {
+      "sourceText": "定义了一个名为Node的结构体。\ndata为自定义的数据类型，next为指向下一个链表节点的指针。\n相比起数组，链表解决了数组不方便移动，插入，删除元素的弊端，但链表付出了更加大的内存牺牲换来了这些功能。",
+      "targetText": "定义了一个名为Node的结构体。\ndata为自定义的数据类型，next为指向下一个链表节点的指针。\n相比起数组，链表解决了数组不方便移动，插入，删除元素的弊端，但链表付出了更加大的内存牺牲换来了这些功能。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152189779,
+      "lastSeen": 1780152189779
+    },
+    "v2|google|auto|zh-CN|单向链表的初始化": {
+      "sourceText": "单向链表的初始化",
+      "targetText": "单向链表的初始化",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152189962,
+      "lastSeen": 1780152189962
+    },
+    "v2|google|auto|zh-CN|一定要判断是否开辟空间失败，否则有未知的风险。\n头插入法创建单链表：利用指针指向下一个节点元素的方式进行逐个创建，使用头插入法最终得到的结果是逆序的。": {
+      "sourceText": "一定要判断是否开辟空间失败，否则有未知的风险。\n头插入法创建单链表：利用指针指向下一个节点元素的方式进行逐个创建，使用头插入法最终得到的结果是逆序的。",
+      "targetText": "一定要判断是否开辟空间失败，否则有未知的风险。\n头插入法创建单链表：利用指针指向下一个节点元素的方式进行逐个创建，使用头插入法最终得到的结果是逆序的。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152190107,
+      "lastSeen": 1780152190107
+    },
+    "v2|google|auto|zh-CN|尾插入法创建单链表：结点的次序和输入的顺序一致，必须增加一个尾指针r，使其始终指向当前链表的尾结点。": {
+      "sourceText": "尾插入法创建单链表：结点的次序和输入的顺序一致，必须增加一个尾指针r，使其始终指向当前链表的尾结点。",
+      "targetText": "尾插入法创建单链表：结点的次序和输入的顺序一致，必须增加一个尾指针r，使其始终指向当前链表的尾结点。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152190628,
+      "lastSeen": 1780152190628
+    },
+    "v2|google|auto|zh-CN|遍历单链表": {
+      "sourceText": "遍历单链表",
+      "targetText": "遍历单链表",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152190883,
+      "lastSeen": 1780152190883
+    },
+    "v2|google|auto|zh-CN|从头开始，逐步向后进行每一个元素的访问。": {
+      "sourceText": "从头开始，逐步向后进行每一个元素的访问。",
+      "targetText": "从头开始，逐步向后进行每一个元素的访问。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152191038,
+      "lastSeen": 1780152191038
+    },
+    "v2|google|auto|zh-CN|对元素进行修改操作": {
+      "sourceText": "对元素进行修改操作",
+      "targetText": "对元素进行修改操作",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152191170,
+      "lastSeen": 1780152191170
+    },
+    "v2|google|auto|zh-CN|在学习面向对象时，Python 面向对象详解\n是一篇很好的参考文章。": {
+      "sourceText": "在学习面向对象时，Python 面向对象详解\n是一篇很好的参考文章。",
+      "targetText": "在学习面向对象时，Python 面向对象详解\n是一篇很好的参考文章。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152191366,
+      "lastSeen": 1780152191366
+    },
+    "v2|google|auto|zh-CN|This loader not required MMU or special OS support (only aligned memory alloc) and run with minimun memory overhead (only required parts of files is loaded in memory).": {
+      "sourceText": "This loader not required MMU or special OS support (only aligned memory alloc) and run with minimun memory overhead (only required parts of files is loaded in memory).",
+      "targetText": "该加载程序不需要 MMU 或特殊操作系统支持（仅对齐内存分配），并且以最小的内存开销运行（仅将文件所需的部分加载到内存中）。",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152192349,
+      "lastSeen": 1780152192349
+    },
+    "v2|google|auto|zh-CN|This is developed using gcc arm embedded compiler from GCC arm embedded (arm-none-eabi) but is successful tested with linaro arm-linux-gnueabihf in freestangin mode.": {
+      "sourceText": "This is developed using gcc arm embedded compiler from GCC arm embedded (arm-none-eabi) but is successful tested with linaro arm-linux-gnueabihf in freestangin mode.",
+      "targetText": "这是使用来自 GCC Arm Embedded (arm-none-eabi) 的 gcc arm 嵌入式编译器开发的，但在 freestangin 模式下使用 linaro arm-linux-gnueabihf 进行了成功测试。",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152193310,
+      "lastSeen": 1780152193310
+    },
+    "v2|google|auto|zh-CN|ELF creation": {
+      "sourceText": "ELF creation",
+      "targetText": "ELF创作",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152194218,
+      "lastSeen": 1780152194218
+    },
+    "v2|google|auto|zh-CN|For correct handling, The code must be compiled with certain characteristics:": {
+      "sourceText": "For correct handling, The code must be compiled with certain characteristics:",
+      "targetText": "为了正确处理，代码必须具有某些特征进行编译：",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152195765,
+      "lastSeen": 1780152195765
+    },
+    "v2|google|auto|zh-CN|No common section is allowed. All non-init data is in bss (CC -fno-common)": {
+      "sourceText": "No common section is allowed. All non-init data is in bss (CC -fno-common)",
+      "targetText": "不允许有公共部分。 所有非初始化数据都在 bss 中（CC -fno-common）",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152196296,
+      "lastSeen": 1780152196296
+    },
+    "v2|google|auto|zh-CN|R_ARM_ABS32 Emmited on every data access and some jmp (weak/extern)": {
+      "sourceText": "R_ARM_ABS32 Emmited on every data access and some jmp (weak/extern)",
+      "targetText": "R_ARM_ABS32 每次数据访问和一些 jmp 时发出（弱/外部）",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152196724,
+      "lastSeen": 1780152196724
+    },
+    "v2|google|auto|zh-CN|R_ARM_THB_JMP/CALL Emmited on some short jumps (CC -mlong-call flag not fix it)": {
+      "sourceText": "R_ARM_THB_JMP/CALL Emmited on some short jumps (CC -mlong-call flag not fix it)",
+      "targetText": "R_ARM_THB_JMP/CALL 在一些短跳转时发出（CC -mlong-call 标志无法修复它）",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152197307,
+      "lastSeen": 1780152197307
+    },
+    "v2|google|auto|zh-CN|Relocatable ELF is required (LD -r option)": {
+      "sourceText": "Relocatable ELF is required (LD -r option)",
+      "targetText": "需要可重定位 ELF（LD -r 选项）",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152198177,
+      "lastSeen": 1780152198177
+    },
+    "v2|google|auto|zh-CN|No start library (LD -nostartfiles)": {
+      "sourceText": "No start library (LD -nostartfiles)",
+      "targetText": "无启动库（LD -nostartfiles）",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152198518,
+      "lastSeen": 1780152198518
+    },
+    "v2|google|auto|zh-CN|Additionally, following memory sections are recognized: .sdram_data, .sdram_rodata, .sdram_bss.": {
+      "sourceText": "Additionally, following memory sections are recognized: .sdram_data, .sdram_rodata, .sdram_bss.",
+      "targetText": "此外，还可以识别以下内存部分：.sdram_data、.sdram_rodata、.sdram_bss。",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152198960,
+      "lastSeen": 1780152198960
+    },
+    "v2|google|auto|zh-CN|An example of application is found in the app folder": {
+      "sourceText": "An example of application is found in the app folder",
+      "targetText": "应用程序示例可在应用程序文件夹中找到",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152199863,
+      "lastSeen": 1780152199863
+    },
+    "v2|google|auto|zh-CN|Usage": {
+      "sourceText": "Usage",
+      "targetText": "用法",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "用法",
+            "运用"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1780152199968,
+      "lastSeen": 1780152199968
+    },
+    "v2|google|auto|zh-CN|The API is simple, first call to #load_elf to obtain an execution context.": {
+      "sourceText": "The API is simple, first call to #load_elf to obtain an execution context.",
+      "targetText": "API很简单，首先调用#load_elf来获取执行上下文。",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152200444,
+      "lastSeen": 1780152200444
+    },
+    "v2|google|auto|zh-CN|This function take a path to a file, and ELFEnv_t is a struct containing:": {
+      "sourceText": "This function take a path to a file, and ELFEnv_t is a struct containing:",
+      "targetText": "该函数采用文件路径，ELFEnv_t 是一个包含以下内容的结构：",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152201018,
+      "lastSeen": 1780152201018
+    },
+    "v2|google|auto|zh-CN|exported: Array of symbols to resolve in executable. ELFSymbol_t is a struct contains const char *name for C-String symbol name and void *ptr pointer to memory related to symbol (entry point of function, variable address, etc)": {
+      "sourceText": "exported: Array of symbols to resolve in executable. ELFSymbol_t is a struct contains const char *name for C-String symbol name and void *ptr pointer to memory related to symbol (entry point of function, variable address, etc)",
+      "targetText": "导出：要在可执行文件中解析的符号数组。  ELFSymbol_t 是一个结构体，包含用于 C 字符串符号名称的 const char *name 和指向与符号相关的内存的指针（函数的入口点、变量地址等）",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152201645,
+      "lastSeen": 1780152201645
+    },
+    "v2|google|auto|zh-CN|size: Size of exported symbol array in elements number": {
+      "sourceText": "size: Size of exported symbol array in elements number",
+      "targetText": "size：导出符号数组的大小（以元素数为单位）",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152202259,
+      "lastSeen": 1780152202259
+    },
+    "v2|google|auto|zh-CN|Then, #jumpTo and #get_func calls can be made:": {
+      "sourceText": "Then, #jumpTo and #get_func calls can be made:",
+      "targetText": "然后，可以进行 #jumpTo 和 #get_func 调用：",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152202805,
+      "lastSeen": 1780152202805
+    },
+    "v2|google|auto|zh-CN|to execute code at the entry point of the ELF.": {
+      "sourceText": "to execute code at the entry point of the ELF.",
+      "targetText": "在ELF的入口点执行代码。",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152203513,
+      "lastSeen": 1780152203513
+    },
+    "v2|google|auto|zh-CN|Use": {
+      "sourceText": "Use",
+      "targetText": "使用",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "动词",
+          "terms": [
+            "使用",
+            "利用",
+            "用"
+          ]
+        },
+        {
+          "pos": "名词",
+          "terms": [
+            "用",
+            "用途",
+            "采用"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1780152203634,
+      "lastSeen": 1780152203634
+    },
+    "v2|google|auto|zh-CN|The goal of this project is provide a loader for ELF file format for ARMv7-M (thumb-2) architecture (Aka Cortex-M, Cortex-R in Thumb2 mode) over bare-metal or RTOS enviroment.\n\nThis loader not required MMU or special OS support (only aligned memory alloc) and run with minimun memory overhead (only required parts of files is loaded in memory).\n\nThis is developed using gcc arm embedded compiler from [GCC arm embedded (arm-none-eabi)](https://launchpad.net/gcc-arm-embedded) but is successful tested with linaro arm-linux-gnueabihf in freestangin mode.\n\n### ELF creation\n\n[](https://github.com/martinribelotta/elfloader#elf-creation)\n\nFor correct handling, The code must be compiled with certain characteristics:\n\n- No common section is allowed. All non-init data is in bss (CC -fno-common)\n- Only word relocation is allowed. (CC -mword-relocation) This is not realy true, some compilers produce **R_ARM_THB_CALL/JMP** relocation and ignore word-relocation flags, therefore, the loader handling only two relocation:\n    - **R_ARM_ABS32** Emmited on every data access and some jmp (weak/extern)\n    - **R_ARM_THB_JMP/CALL** Emmited on some short jumps (CC -mlong-call flag not fix it)\n- Relocatable ELF is required (LD -r option)\n- No start library (LD -nostartfiles)\n\nAdditionally, following memory sections are recognized: .sdram_data, .sdram_rodata, .sdram_bss.\n\nAn example of application is found in the **app** folder\n\n### Usage\n\n[](https://github.com/martinribelotta/elfloader#usage)\n\nThe API is simple, first call to #load_elf to obtain an execution context.\n\nC\n    extern int load_elf(const char *path, const ELFEnv_t *env, ELFExec_t **exec);\n\n\nThis function take a path to a file, and ELFEnv_t is a struct containing:\n\nC\n\ttypedef struct {\n\t  const ELFSymbol_t *exported;\n\t  size_t exported_size;\n\t} ELFEnv_t;\n\n\n- exported: Array of symbols to resolve in executable. ELFSymbol_t is a struct contains const char *name for C-String symbol name and void *ptr pointer to memory related to symbol (entry point of function, variable address, etc)\n- size: Size of exported symbol array in elements number\n\nThen, #jumpTo and #get_func calls can be made:\n\nC\n    extern int jumpTo(ELFExec_t *exec);\n\n- MSG(msg) puts style macro used on info/warning": {
+      "sourceText": "The goal of this project is provide a loader for ELF file format for ARMv7-M (thumb-2) architecture (Aka Cortex-M, Cortex-R in Thumb2 mode) over bare-metal or RTOS enviroment.\n\nThis loader not required MMU or special OS support (only aligned memory alloc) and run with minimun memory overhead (only required parts of files is loaded in memory).\n\nThis is developed using gcc arm embedded compiler from [GCC arm embedded (arm-none-eabi)](https://launchpad.net/gcc-arm-embedded) but is successful tested with linaro arm-linux-gnueabihf in freestangin mode.\n\n### ELF creation\n\n[](https://github.com/martinribelotta/elfloader#elf-creation)\n\nFor correct handling, The code must be compiled with certain characteristics:\n\n- No common section is allowed. All non-init data is in bss (CC -fno-common)\n- Only word relocation is allowed. (CC -mword-relocation) This is not realy true, some compilers produce **R_ARM_THB_CALL/JMP** relocation and ignore word-relocation flags, therefore, the loader handling only two relocation:\n    - **R_ARM_ABS32** Emmited on every data access and some jmp (weak/extern)\n    - **R_ARM_THB_JMP/CALL** Emmited on some short jumps (CC -mlong-call flag not fix it)\n- Relocatable ELF is required (LD -r option)\n- No start library (LD -nostartfiles)\n\nAdditionally, following memory sections are recognized: .sdram_data, .sdram_rodata, .sdram_bss.\n\nAn example of application is found in the **app** folder\n\n### Usage\n\n[](https://github.com/martinribelotta/elfloader#usage)\n\nThe API is simple, first call to #load_elf to obtain an execution context.\n\nC\n    extern int load_elf(const char *path, const ELFEnv_t *env, ELFExec_t **exec);\n\n\nThis function take a path to a file, and ELFEnv_t is a struct containing:\n\nC\n\ttypedef struct {\n\t  const ELFSymbol_t *exported;\n\t  size_t exported_size;\n\t} ELFEnv_t;\n\n\n- exported: Array of symbols to resolve in executable. ELFSymbol_t is a struct contains const char *name for C-String symbol name and void *ptr pointer to memory related to symbol (entry point of function, variable address, etc)\n- size: Size of exported symbol array in elements number\n\nThen, #jumpTo and #get_func calls can be made:\n\nC\n    extern int jumpTo(ELFExec_t *exec);\n\n- MSG(msg) puts style macro used on info/warning",
+      "targetText": "该项目的目标是在裸机或 RTOS 环境下为 ARMv7-M (thumb-2) 架构（又名 Cortex-M、Thumb2 模式下的 Cortex-R）提供 ELF 文件格式的加载程序。\n\n该加载程序不需要 MMU 或特殊操作系统支持（仅对齐内存分配），并且以最小的内存开销运行（仅将文件所需的部分加载到内存中）。\n\n这是使用来自 [GCCarmembedded(arm-none-eabi)](https://launchpad.net/gcc-arm-embedded) 的 gccarm 嵌入式编译器开发的，但在 freestangin 模式下使用 linaroarm-linux-gnueabihf 进行了成功的测试。\n\n### ELF创建\n\n[](https://github.com/martinribelotta/elfloader#elf-creation)\n\n为了正确处理，代码必须具有某些特征进行编译：\n\n- 不允许有公共部分。 所有非初始化数据都在 bss 中（CC -fno-common）\n- 只允许字重定位。  （CC -mword-relocation）这并不是真的，一些编译器生成 **R_ARM_THB_CALL/JMP** 重定位并忽略字重定位标志，因此，加载程序仅处理两个重定位：\n    - **R_ARM_ABS32** 在每次数据访问和一些 jmp（弱/外部）时发出\n    - **R_ARM_THB_JMP/CALL** 在一些短跳转上发出（CC -mlong-call 标志无法修复它）\n- 需要可重定位 ELF（LD -r 选项）\n- 无启动库（LD -nostartfiles）\n\n此外，还可以识别以下内存部分：.sdram_data、.sdram_rodata、.sdram_bss。\n\n应用程序示例位于 **app** 文件夹中\n\n### 用法\n\n[](https://github.com/martinribelotta/elfloader#usage)\n\nAPI很简单，首先调用#load_elf来获取执行上下文。\n\nC\n    extern int load_elf(const char *path, const ELFEnv_t *env, ELFExec_t **exec);\n\n\n该函数采用文件路径，ELFEnv_t 是一个包含以下内容的结构：\n\nC\n\t 类型定义结构{\n\t   const ELFSymbol_t *导出；\n\t   size_t 导出的大小；\n\t ELFEnv_t；\n\n\n- 导出：要在可执行文件中解析的符号数组。  ELFSymbol_t 是一个结构体，包含用于 C 字符串符号名称的 const char *name 和指向与符号相关的内存的指针（函数的入口点、变量地址等）\n- size：导出的符号数组的大小（以元素数为单位）\n\n然后，可以进行 #jumpTo 和 #get_func 调用：\n\nC\n    extern int JumpTo(ELFExec_t *exec);\n\n- MSG(msg) 将样式宏用于信息/警告",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152230290,
+      "lastSeen": 1780152230290
+    },
+    "v2|google|auto|zh-CN|在学习面向对象时": {
+      "sourceText": "在学习面向对象时",
+      "targetText": "在学习面向对象时",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152243111,
+      "lastSeen": 1780152243111
+    },
+    "v2|google|auto|zh-CN|inkedListReplac": {
+      "sourceText": "inkedListReplac",
+      "targetText": "墨水列表替换",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1780152366379,
+      "lastSeen": 1780152366379
+    },
+    "v2|google|auto|zh-CN|LinkedListReplace": {
+      "sourceText": "LinkedListReplace",
+      "targetText": "链表替换",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 2,
+      "firstSeen": 1780152375028,
+      "lastSeen": 1785935262061
+    },
+    "v2|google|auto|zh-CN|HAL_FDCAN_ConfigTxDelayCompensation": {
+      "sourceText": "HAL_FDCAN_ConfigTxDelayCompensation",
+      "targetText": "HAL_FDCAN_ConfigTxDelayCompensation",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784638329474,
+      "lastSeen": 1784638329474
+    },
+    "v2|google|auto|zh-CN|错误计数不断增加": {
+      "sourceText": "错误计数不断增加",
+      "targetText": "错误计数不断增加",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784906551834,
+      "lastSeen": 1784906551834
+    },
+    "v2|google|auto|zh-CN|等总线空闲后重新参与仲裁": {
+      "sourceText": "等总线空闲后重新参与仲裁",
+      "targetText": "等总线空闲后重新参与仲裁",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784906868798,
+      "lastSeen": 1784906868798
+    },
+    "v2|google|auto|zh-CN|收发器回传的总线数据不会传回": {
+      "sourceText": "收发器回传的总线数据不会传回",
+      "targetText": "收发器回传的总线数据不会传回",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784906907250,
+      "lastSeen": 1784906907250
+    },
+    "v2|google|auto|zh-CN|ACK": {
+      "sourceText": "ACK",
+      "targetText": "确认",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784906937206,
+      "lastSeen": 1784906937206
+    },
+    "v2|google|auto|zh-CN|它只说明至少一个节点正确接收了CAN帧": {
+      "sourceText": "它只说明至少一个节点正确接收了CAN帧",
+      "targetText": "它只说明至少一个节点正确接收了CAN帧",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784906959656,
+      "lastSeen": 1784906959656
+    },
+    "v2|google|auto|zh-CN|mathrm": {
+      "sourceText": "mathrm",
+      "targetText": "数学",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784906978649,
+      "lastSeen": 1784906978649
+    },
+    "v2|google|auto|zh-CN|再由示波器执行": {
+      "sourceText": "再由示波器执行",
+      "targetText": "再由示波器执行",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784906980787,
+      "lastSeen": 1784906980787
+    },
+    "v2|google|auto|zh-CN|字段中TX隐性、RX显性\t仲裁失败\t否\t不增加": {
+      "sourceText": "字段中TX隐性、RX显性\t仲裁失败\t否\t不增加",
+      "targetText": "字段中TX隐性、RX显性\t仲裁失败\t否\t不增加",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1784907092672,
+      "lastSeen": 1784907092672
+    },
+    "v2|google|auto|zh-CN|引脚由其他外设模块控制": {
+      "sourceText": "引脚由其他外设模块控制",
+      "targetText": "引脚由其他外设模块控制",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785239380021,
+      "lastSeen": 1785239380021
+    },
+    "v2|google|auto|zh-CN|计数器重载值": {
+      "sourceText": "计数器重载值",
+      "targetText": "计数器重载值",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785239392146,
+      "lastSeen": 1785239392146
+    },
+    "v2|google|auto|zh-CN|20260708180759": {
+      "sourceText": "20260708180759",
+      "targetText": "20260708180759",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785239538731,
+      "lastSeen": 1785239538731
+    },
+    "v2|google|auto|zh-CN|找不到“Pasted image 20260708180759.png”。": {
+      "sourceText": "找不到“Pasted image 20260708180759.png”。",
+      "targetText": "找不到“Pasted image 20260708180759.png”。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785239539944,
+      "lastSeen": 1785239539944
+    },
+    "v2|google|auto|zh-CN|next为指向下一": {
+      "sourceText": "next为指向下一",
+      "targetText": "next为指向下一",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785935454343,
+      "lastSeen": 1785935454343
+    },
+    "v2|google|auto|zh-CN|为指向下一个链表节点的指针。\n相比起数组，链表解决了数组不方便移动，插入，删除元": {
+      "sourceText": "为指向下一个链表节点的指针。\n相比起数组，链表解决了数组不方便移动，插入，删除元",
+      "targetText": "为指向下一个链表节点的指针。\n相比起数组，链表解决了数组不方便移动，插入，删除元",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785935454962,
+      "lastSeen": 1785935454962
+    },
+    "v2|google|auto|zh-CN|组，链表解决了数组不方便移": {
+      "sourceText": "组，链表解决了数组不方便移",
+      "targetText": "组，链表解决了数组不方便移",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785935455919,
+      "lastSeen": 1785935455919
+    },
+    "v2|google|auto|zh-CN|sizeof": {
+      "sourceText": "sizeof",
+      "targetText": "大小",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785935460061,
+      "lastSeen": 1785935460061
+    },
+    "v2|google|auto|zh-CN|f(L == NULL)\n\t{\n\t\tprintf(\"申请空间失败\");\n\t\texit(0);\n\t}": {
+      "sourceText": "f(L == NULL)\n\t{\n\t\tprintf(\"申请空间失败\");\n\t\texit(0);\n\t}",
+      "targetText": "f(L == NULL)\n\t{\n\t\tprintf(\"申请空间失败\");\n\t\texit(0);\n\t}",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785937803965,
+      "lastSeen": 1785937803965
+    },
+    "v2|google|auto|zh-CN|LL)\n\t{\n\t\tprintf(\"申请空间失败\");\n\t\texit(0);": {
+      "sourceText": "LL)\n\t{\n\t\tprintf(\"申请空间失败\");\n\t\texit(0);",
+      "targetText": "LL)\n\t{\n\t\tprintf(\"申请空间失败\");\n\t\texit(0);",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785937803975,
+      "lastSeen": 1785937803975
+    },
+    "v2|google|auto|zh-CN|;\n\t\texit(0);\n\t}": {
+      "sourceText": ";\n\t\texit(0);\n\t}",
+      "targetText": ";\n\t\t 退出（0）；\n\t }",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1785937804295,
+      "lastSeen": 1785937804295
+    },
+    "v2|google|auto|zh-CN|GPIO的硬件结构": {
+      "sourceText": "GPIO的硬件结构",
+      "targetText": "GPIO的硬件结构",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786968479246,
+      "lastSeen": 1786968479246
+    },
+    "v2|google|auto|zh-CN|GPIO可以复用为其他外设功能": {
+      "sourceText": "GPIO可以复用为其他外设功能",
+      "targetText": "GPIO可以复用为其他外设功能",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786968557439,
+      "lastSeen": 1786968557439
+    },
+    "v2|google|auto|zh-CN|````": {
+      "sourceText": "````",
+      "targetText": "````",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786968602620,
+      "lastSeen": 1786968602620
+    },
+    "v2|google|auto|zh-CN|关键组件说明": {
+      "sourceText": "关键组件说明",
+      "targetText": "关键组件说明",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786968616681,
+      "lastSeen": 1786968616681
+    },
+    "v2|google|auto|zh-CN|flowchart LR\n    A[\"上拉/下拉电阻\"] --> B[\"GPIO引脚\"]\n    B --> C[\"保护二极管\"]\n    C --> D[\"施密特触发器\"]\n    D --> E[\"输入数据寄存器\"]\n    D --> F[\"输出控制\"]\n    F --> G[\"推挽/开漏输出\"]\n    G --> B": {
+      "sourceText": "flowchart LR\n    A[\"上拉/下拉电阻\"] --> B[\"GPIO引脚\"]\n    B --> C[\"保护二极管\"]\n    C --> D[\"施密特触发器\"]\n    D --> E[\"输入数据寄存器\"]\n    D --> F[\"输出控制\"]\n    F --> G[\"推挽/开漏输出\"]\n    G --> B",
+      "targetText": "flowchart LR\n   A[\"上拉/下拉电阻\"] --> B[\"GPIO引脚\"]\n   B --> C[\"保护二极管\"]\n   C --> D[\"施密特触发器\"]\n   D --> E[\"输入数据寄存器\"]\n   D --> F[\"输出控制\"]\n   F --> G[\"推挽/开漏输出\"]\n   G --> B",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786968619810,
+      "lastSeen": 1786968619810
+    },
+    "v2|google|auto|zh-CN|owchart LR": {
+      "sourceText": "owchart LR",
+      "targetText": "流程图LR",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786968649795,
+      "lastSeen": 1786968649795
+    },
+    "v2|google|auto|zh-CN|工作原理": {
+      "sourceText": "工作原理",
+      "targetText": "工作原理",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969098802,
+      "lastSeen": 1786969098802
+    },
+    "v2|google|auto|zh-CN|引脚通常设置为复用推挽输出模式": {
+      "sourceText": "引脚通常设置为复用推挽输出模式",
+      "targetText": "引脚通常设置为复用推挽输出模式",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969126409,
+      "lastSeen": 1786969126409
+    },
+    "v2|google|auto|zh-CN|快速地传输": {
+      "sourceText": "快速地传输",
+      "targetText": "快速地传输",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969128237,
+      "lastSeen": 1786969128237
+    },
+    "v2|google|auto|zh-CN|在一个温度监测系统中": {
+      "sourceText": "在一个温度监测系统中",
+      "targetText": "在一个温度监测系统中",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969131649,
+      "lastSeen": 1786969131649
+    },
+    "v2|google|auto|zh-CN|等模拟功能": {
+      "sourceText": "等模拟功能",
+      "targetText": "等模拟功能",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969134905,
+      "lastSeen": 1786969134905
+    },
+    "v2|google|auto|zh-CN|输出电流": {
+      "sourceText": "输出电流",
+      "targetText": "输出电流",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969749557,
+      "lastSeen": 1786969749557
+    },
+    "v2|google|auto|zh-CN|2": {
+      "sourceText": "2",
+      "targetText": "2",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969757289,
+      "lastSeen": 1786969757289
+    },
+    "v2|google|auto|zh-CN|模式": {
+      "sourceText": "模式",
+      "targetText": "模式",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969835056,
+      "lastSeen": 1786969835056
+    },
+    "v2|google|auto|zh-CN|所有引脚": {
+      "sourceText": "所有引脚",
+      "targetText": "所有引脚",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969855912,
+      "lastSeen": 1786969855912
+    },
+    "v2|google|auto|zh-CN|| 参数 | 最小值 | 典型值 | 最大值 | 单位 |\n|---|---|---|---|---|\n| 输入低电平 | -0.3 | - | 0.8 | V |\n| 输入高电平 | 2.0 | - | 3.6 | V |\n| 输出低电平 | - | - | 0.4 | V |\n| 输出高电平 | 2.4 | - | - | V |\n| 输出电流（单引脚） | - | - | 25 | mA |\n| 输出电流（所有引脚） | - | - | 120 | mA |\n| 上拉/下拉电阻 | 30 | 40 | 50 | kΩ |": {
+      "sourceText": "| 参数 | 最小值 | 典型值 | 最大值 | 单位 |\n|---|---|---|---|---|\n| 输入低电平 | -0.3 | - | 0.8 | V |\n| 输入高电平 | 2.0 | - | 3.6 | V |\n| 输出低电平 | - | - | 0.4 | V |\n| 输出高电平 | 2.4 | - | - | V |\n| 输出电流（单引脚） | - | - | 25 | mA |\n| 输出电流（所有引脚） | - | - | 120 | mA |\n| 上拉/下拉电阻 | 30 | 40 | 50 | kΩ |",
+      "targetText": "| 参数 | 最小值 | 典型值 | 最大值 | 单位 |\n|---|---|---|---|---|\n| 输入低电平 | -0.3 | - | 0.8 | V |\n| 输入高电平 | 2.0 | - | 3.6 | V |\n| 输出低电平 | - | - | 0.4 | V |\n| 输出高电平 | 2.4 | - | - | V |\n| 输出电流（单引脚） | - | - | 25 | mA |\n| 输出电流（所有引脚） | - | - | 120 | mA |\n| 上拉/下拉电阻 | 30 | 40 | 50 | kΩ |",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969860772,
+      "lastSeen": 1786969860772
+    },
+    "v2|google|auto|zh-CN|电气特性": {
+      "sourceText": "电气特性",
+      "targetText": "电气特性",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969877424,
+      "lastSeen": 1786969877424
+    },
+    "v2|google|auto|zh-CN|¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q1-gpioled \"锚点链接\")": {
+      "sourceText": "¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q1-gpioled \"锚点链接\")",
+      "targetText": "¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q1-gpioled \"锚点链接\")",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969929274,
+      "lastSeen": 1786969929274
+    },
+    "v2|google|auto|zh-CN|¶": {
+      "sourceText": "¶",
+      "targetText": "¶",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969963638,
+      "lastSeen": 1786969963638
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q2 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q2 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q2“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969967728,
+      "lastSeen": 1786969967728
+    },
+    "v2|google|auto|zh-CN|可能原因": {
+      "sourceText": "可能原因",
+      "targetText": "可能原因",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786969971671,
+      "lastSeen": 1786969971671
+    },
+    "v2|google|auto|zh-CN|github": {
+      "sourceText": "github",
+      "targetText": "github",
+      "sourceLang": "zu",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970010943,
+      "lastSeen": 1786970010943
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q3 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q3 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q3“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970028080,
+      "lastSeen": 1786970028080
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q4-gpio \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q4-gpio \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/01-gpio-driver/#q4-gpio \"锚点链接\")",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970238128,
+      "lastSeen": 1786970238128
+    },
+    "v2|google|auto|zh-CN|小型继电器": {
+      "sourceText": "小型继电器",
+      "targetText": "小型继电器",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970338998,
+      "lastSeen": 1786970338998
+    },
+    "v2|google|auto|zh-CN|不能直接驱动": {
+      "sourceText": "不能直接驱动",
+      "targetText": "不能直接驱动",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970340852,
+      "lastSeen": 1786970340852
+    },
+    "v2|google|auto|zh-CN|驱动电机": {
+      "sourceText": "驱动电机",
+      "targetText": "驱动电机",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970343134,
+      "lastSeen": 1786970343134
+    },
+    "v2|google|auto|zh-CN|7.": {
+      "sourceText": "7.",
+      "targetText": "7.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970348406,
+      "lastSeen": 1786970348406
+    },
+    "v2|google|auto|zh-CN|4.": {
+      "sourceText": "4.",
+      "targetText": "4.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970352088,
+      "lastSeen": 1786970352088
+    },
+    "v2|google|auto|zh-CN|1.": {
+      "sourceText": "1.",
+      "targetText": "1.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970354393,
+      "lastSeen": 1786970354393
+    },
+    "v2|google|auto|zh-CN|2.": {
+      "sourceText": "2.",
+      "targetText": "2.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970365354,
+      "lastSeen": 1786970365354
+    },
+    "v2|google|auto|zh-CN|3.": {
+      "sourceText": "3.",
+      "targetText": "3.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970370567,
+      "lastSeen": 1786970370567
+    },
+    "v2|google|auto|zh-CN|外部中断触发频繁": {
+      "sourceText": "外部中断触发频繁",
+      "targetText": "外部中断触发频繁",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970552378,
+      "lastSeen": 1786970552378
+    },
+    "v2|google|auto|zh-CN|rsal Asynchronous Receiver/Transmitter，通用异步收发器）": {
+      "sourceText": "rsal Asynchronous Receiver/Transmitter，通用异步收发器）",
+      "targetText": "rsal Asynchronous Receiver/Transmitter，通用异步收发器）",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970631197,
+      "lastSeen": 1786970631197
+    },
+    "v2|google|auto|zh-CN|Data": {
+      "sourceText": "Data",
+      "targetText": "数据",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "数据",
+            "资料",
+            "材料"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1786970799955,
+      "lastSeen": 1786970799955
+    },
+    "v2|google|auto|zh-CN|RX引脚": {
+      "sourceText": "RX引脚",
+      "targetText": "RX引脚",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970803748,
+      "lastSeen": 1786970803748
+    },
+    "v2|google|auto|zh-CN|发送器": {
+      "sourceText": "发送器",
+      "targetText": "发送器",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970807826,
+      "lastSeen": 1786970807826
+    },
+    "v2|google|auto|zh-CN|波特率，提高精度": {
+      "sourceText": "波特率，提高精度",
+      "targetText": "波特率，提高精度",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786970890367,
+      "lastSeen": 1786970890367
+    },
+    "v2|google|auto|zh-CN|UART": {
+      "sourceText": "UART",
+      "targetText": "串口",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786971902394,
+      "lastSeen": 1786971902394
+    },
+    "v2|google|auto|zh-CN|获取环形缓冲区中的数据量": {
+      "sourceText": "获取环形缓冲区中的数据量",
+      "targetText": "获取环形缓冲区中的数据量",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786971914139,
+      "lastSeen": 1786971914139
+    },
+    "v2|google|auto|zh-CN|return ch;": {
+      "sourceText": "return ch;",
+      "targetText": "返回ch；",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786972220425,
+      "lastSeen": 1786972220425
+    },
+    "v2|google|auto|zh-CN|else{\n    return -1;\n    }": {
+      "sourceText": "else{\n    return -1;\n    }",
+      "targetText": "否则{\n    返回-1；\n    }",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786972222660,
+      "lastSeen": 1786972222660
+    },
+    "v2|google|auto|zh-CN|else": {
+      "sourceText": "else",
+      "targetText": "别的",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "副词",
+          "terms": [
+            "其他",
+            "否则",
+            "还"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1786972225558,
+      "lastSeen": 1786972225558
+    },
+    "v2|google|auto|zh-CN|PUTCHAR_PROTOTYPE": {
+      "sourceText": "PUTCHAR_PROTOTYPE",
+      "targetText": "PUTCHAR_PROTOTYPE",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786972715661,
+      "lastSeen": 1786972715661
+    },
+    "v2|google|auto|zh-CN|GETCHAR_PROTOTYPE": {
+      "sourceText": "GETCHAR_PROTOTYPE",
+      "targetText": "GETCHAR_PROTOTYPE",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786972847341,
+      "lastSeen": 1786972847341
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q1 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q1 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q1“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786972868921,
+      "lastSeen": 1786972868921
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q2 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q2 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q2“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786972886101,
+      "lastSeen": 1786972886101
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q3)": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q3)",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#q3)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786972902471,
+      "lastSeen": 1786972902471
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#_18 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#_18 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/02-uart-driver/#_18“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973047542,
+      "lastSeen": 1786973047542
+    },
+    "v2|google|auto|zh-CN|定时器在嵌入式系统中扮演着时间管理者的角色": {
+      "sourceText": "定时器在嵌入式系统中扮演着时间管理者的角色",
+      "targetText": "定时器在嵌入式系统中扮演着时间管理者的角色",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973386509,
+      "lastSeen": 1786973386509
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_4 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_4 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_4“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973392265,
+      "lastSeen": 1786973392265
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_5 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_5 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_5“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973420995,
+      "lastSeen": 1786973420995
+    },
+    "v2|google|auto|zh-CN|主要用于时间基准": {
+      "sourceText": "主要用于时间基准",
+      "targetText": "主要用于时间基准",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973550770,
+      "lastSeen": 1786973550770
+    },
+    "v2|google|auto|zh-CN|TIM7": {
+      "sourceText": "TIM7",
+      "targetText": "TIM7",
+      "sourceLang": "ar",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 2,
+      "firstSeen": 1786973554698,
+      "lastSeen": 1786973554784
+    },
+    "v2|google|auto|zh-CN|TIM4": {
+      "sourceText": "TIM4",
+      "targetText": "TIM4",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973606391,
+      "lastSeen": 1786973606391
+    },
+    "v2|google|auto|zh-CN|Timer": {
+      "sourceText": "Timer",
+      "targetText": "定时器",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973610685,
+      "lastSeen": 1786973610685
+    },
+    "v2|google|auto|zh-CN|更新频率": {
+      "sourceText": "更新频率",
+      "targetText": "更新频率",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973618692,
+      "lastSeen": 1786973618692
+    },
+    "v2|google|auto|zh-CN|beginner": {
+      "sourceText": "beginner",
+      "targetText": "初学者",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "初学者",
+            "学徒"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1786973644189,
+      "lastSeen": 1786973644189
+    },
+    "v2|google|auto|zh-CN|¶(https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_8 \"锚点链接\"": {
+      "sourceText": "¶(https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_8 \"锚点链接\"",
+      "targetText": "¶(https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#_8“锚点链接”",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1786973647105,
+      "lastSeen": 1786973647105
+    },
+    "v2|google|auto|zh-CN|自动将当前计数器值保存到捕获寄存器": {
+      "sourceText": "自动将当前计数器值保存到捕获寄存器",
+      "targetText": "自动将当前计数器值保存到捕获寄存器",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144466409,
+      "lastSeen": 1787144466409
+    },
+    "v2|google|auto|zh-CN|需要高精度时": {
+      "sourceText": "需要高精度时",
+      "targetText": "需要高精度时",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144676340,
+      "lastSeen": 1787144676340
+    },
+    "v2|google|auto|zh-CN|001s": {
+      "sourceText": "001s",
+      "targetText": "001s",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144683770,
+      "lastSeen": 1787144683770
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#2_1 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#2_1 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#2_1“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144689410,
+      "lastSeen": 1787144689410
+    },
+    "v2|google|auto|zh-CN|配置原则": {
+      "sourceText": "配置原则",
+      "targetText": "配置原则",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144693386,
+      "lastSeen": 1787144693386
+    },
+    "v2|google|auto|zh-CN|可选触发中断": {
+      "sourceText": "可选触发中断",
+      "targetText": "可选触发中断",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144732237,
+      "lastSeen": 1787144732237
+    },
+    "v2|google|auto|zh-CN|通道数": {
+      "sourceText": "通道数",
+      "targetText": "通道数",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144736268,
+      "lastSeen": 1787144736268
+    },
+    "v2|google|auto|zh-CN|中断未使能": {
+      "sourceText": "中断未使能",
+      "targetText": "中断未使能",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144782397,
+      "lastSeen": 1787144782397
+    },
+    "v2|google|auto|zh-CN|定时器时钟未使能": {
+      "sourceText": "定时器时钟未使能",
+      "targetText": "定时器时钟未使能",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144784295,
+      "lastSeen": 1787144784295
+    },
+    "v2|google|auto|zh-CN|通道未使能": {
+      "sourceText": "通道未使能",
+      "targetText": "通道未使能",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144807806,
+      "lastSeen": 1787144807806
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q2-pwm \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q2-pwm \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q2-pwm \"锚点链接\")",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144811356,
+      "lastSeen": 1787144811356
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q3 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q3 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q3“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144832507,
+      "lastSeen": 1787144832507
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q4 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q4 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q4“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144857799,
+      "lastSeen": 1787144857799
+    },
+    "v2|google|auto|zh-CN|[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q5 \"锚点链接\")": {
+      "sourceText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q5 \"锚点链接\")",
+      "targetText": "[¶](https://x-gen-lab.github.io/knowledge-os/02-technologies/embedded/02-driver-bsp-layer/02-device-driver-development/beginner/05-timer-driver/#q5“锚点链接”)",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787144884442,
+      "lastSeen": 1787144884442
+    },
+    "v2|google|auto|zh-CN|通用时序控制": {
+      "sourceText": "通用时序控制",
+      "targetText": "通用时序控制",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787145013076,
+      "lastSeen": 1787145013076
+    },
+    "v2|google|auto|zh-CN|况下 MCU 本体不应该有 4 mA。更可能的问题是：进入 STOP 前把电源控制脚改成了模拟高阻，导致外围电路没有保持关闭；同时 RTC 和独立看门狗会周期性唤醒/复位 MCU，使它并非持续处于 STOP。": {
+      "sourceText": "况下 MCU 本体不应该有 4 mA。更可能的问题是：进入 STOP 前把电源控制脚改成了模拟高阻，导致外围电路没有保持关闭；同时 RTC 和独立看门狗会周期性唤醒/复位 MCU，使它并非持续处于 STOP。",
+      "targetText": "况下 MCU 本体不应该有 4 mA。更可能的问题是：进入 STOP 前把电源控制脚改成了模拟高阻，导致外围电路没有保持关闭；同时 RTC 和独立看门狗会周期性唤醒/复位 MCU，使它并非持续处于 STOP。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787227038887,
+      "lastSeen": 1787227038887
+    },
+    "v2|google|auto|zh-CN|1 已经调用了真正的 STOP 模式；正常情况下 MCU 本体不应该有 4 mA。更可能的问题是：进入 STOP 前把电源控制脚改成了模拟高阻，导致外围电路没有": {
+      "sourceText": "1 已经调用了真正的 STOP 模式；正常情况下 MCU 本体不应该有 4 mA。更可能的问题是：进入 STOP 前把电源控制脚改成了模拟高阻，导致外围电路没有",
+      "targetText": "1 已经调用了真正的 STOP 模式；正常情况下 MCU 本体不应该有 4 mA。更可能的问题是：进入 STOP 前把电源控制脚改成了模拟高阻，导致外围电路没有",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787227038929,
+      "lastSeen": 1787227038929
+    },
+    "v2|google|auto|zh-CN|控制的 PA4、PA5、PA6、PA9、PA10 随后全部被改成模拟高阻。也就是说，“关闭电平”没有继续保持。如果这些 EN/三极管/MOS 管控制端在硬件上有上拉或会悬空，12 V、48 V、LED、继电器或其他外围就可能重新导通。4 mA 很像外围静态电流，而不是 STM32 STOP 电流。": {
+      "sourceText": "控制的 PA4、PA5、PA6、PA9、PA10 随后全部被改成模拟高阻。也就是说，“关闭电平”没有继续保持。如果这些 EN/三极管/MOS 管控制端在硬件上有上拉或会悬空，12 V、48 V、LED、继电器或其他外围就可能重新导通。4 mA 很像外围静态电流，而不是 STM32 STOP 电流。",
+      "targetText": "控制的 PA4、PA5、PA6、PA9、PA10 随后全部被改成模拟高阻。也就是说，“关闭电平”没有继续保持。如果这些 EN/三极管/MOS 管控制端在硬件上有上拉或会悬空，12 V、48 V、LED、继电器或其他外围就可能重新导通。4 mA 很像外围静态电流，而不是 STM32 STOP 电流。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787227041835,
+      "lastSeen": 1787227041835
+    },
+    "v2|google|auto|zh-CN|RTC_WAKEUPCLOCK_RTCCLK_DIV16": {
+      "sourceText": "RTC_WAKEUPCLOCK_RTCCLK_DIV16",
+      "targetText": "RTC_WAKEUPCLOCK_RTCCLK_DIV16",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1787227044037,
+      "lastSeen": 1787227044037
+    },
+    "v2|google|auto|zh-CN|stdint": {
+      "sourceText": "stdint",
+      "targetText": "标准输入",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795703976866,
+      "lastSeen": 1795703976866
+    },
+    "v2|google|auto|zh-CN|引脚保持低电平": {
+      "sourceText": "引脚保持低电平",
+      "targetText": "引脚保持低电平",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795704193274,
+      "lastSeen": 1795704193274
+    },
+    "v2|google|auto|zh-CN|并且具有较强的驱动能力": {
+      "sourceText": "并且具有较强的驱动能力",
+      "targetText": "并且具有较强的驱动能力",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795704199564,
+      "lastSeen": 1795704199564
+    },
+    "v2|google|auto|zh-CN|button": {
+      "sourceText": "button",
+      "targetText": "按钮",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "按键",
+            "钮",
+            "扣"
+          ]
+        },
+        {
+          "pos": "动词",
+          "terms": [
+            "钮",
+            "扣"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1795704298541,
+      "lastSeen": 1795704298541
+    },
+    "v2|google|auto|zh-CN|code": {
+      "sourceText": "code",
+      "targetText": "代码",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "码",
+            "法典",
+            "法规"
+          ]
+        },
+        {
+          "pos": "动词",
+          "terms": [
+            "略码"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1795704319888,
+      "lastSeen": 1795704319888
+    },
+    "v2|google|auto|zh-CN|都处于高阻态且上拉电阻使线为高电平": {
+      "sourceText": "都处于高阻态且上拉电阻使线为高电平",
+      "targetText": "都处于高阻态且上拉电阻使线为高电平",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795705739144,
+      "lastSeen": 1795705739144
+    },
+    "v2|google|auto|zh-CN|在Keil中设置优化级别为-O2或-O3": {
+      "sourceText": "在Keil中设置优化级别为-O2或-O3",
+      "targetText": "在Keil中设置优化级别为-O2或-O3",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795705744168,
+      "lastSeen": 1795705744168
+    },
+    "v2|google|auto|zh-CN|这里是正在合并的分支的修改内容": {
+      "sourceText": "这里是正在合并的分支的修改内容",
+      "targetText": "这里是正在合并的分支的修改内容",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795705997378,
+      "lastSeen": 1795705997378
+    },
+    "v2|google|auto|zh-CN|3812": {
+      "sourceText": "3812",
+      "targetText": "3812",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706097233,
+      "lastSeen": 1795706097233
+    },
+    "v2|google|auto|zh-CN|而其它处于主动错误状态的单元如果没发现错误": {
+      "sourceText": "而其它处于主动错误状态的单元如果没发现错误",
+      "targetText": "而其它处于主动错误状态的单元如果没发现错误",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706371243,
+      "lastSeen": 1795706371243
+    },
+    "v2|google|auto|zh-CN|隐形电平为1": {
+      "sourceText": "隐形电平为1",
+      "targetText": "隐形电平为1",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706376391,
+      "lastSeen": 1795706376391
+    },
+    "v2|google|auto|zh-CN|当遇到无法恢复的错误时": {
+      "sourceText": "当遇到无法恢复的错误时",
+      "targetText": "当遇到无法恢复的错误时",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706424748,
+      "lastSeen": 1795706424748
+    },
+    "v2|google|auto|zh-CN|回调函数": {
+      "sourceText": "回调函数",
+      "targetText": "回调函数",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706451801,
+      "lastSeen": 1795706451801
+    },
+    "v2|google|auto|zh-CN|组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.": {
+      "sourceText": "组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.",
+      "targetText": "组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706479027,
+      "lastSeen": 1795706479027
+    },
+    "v2|google|auto|zh-CN|int p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.": {
+      "sourceText": "int p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.",
+      "targetText": "int p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706482951,
+      "lastSeen": 1795706482951
+    },
+    "v2|google|auto|zh-CN|和->d的区别\n运算符\n名称\n适用对象\n本质操作\n.\n点运算符\n结构体变量 (实体)\n直接访问成员\n->\n箭头运算符\n结构体指针 (地址)\n先解引用，再访问成员\nC\ntypedef struct { int Pin; int Mode; } LED_CONFIG;\n// 定义一个实体变量 \nled1 LED_CONFIG led1; // 直接赋值 \nled1.Pin = GPIO_PIN_5; // ✅ 正确：用 . 访问实体 \nled1.Mode = GPIO_MODE_OUTPUT_PP;\n// 定义一个指针变量 \nled_ptr LED_CONFIG *led_ptr; // 给指针指向的对象赋值 // 写法 1：标准写法，先解引用 *，再用 . \n(*led_ptr).Pin = GPIO_PIN_5; // ❌ 正确但繁琐，括号不能少 \n// 写法 2：简化写法，编译器自动帮你做了解引用 \nled_ptr->Pin = GPIO_PIN_5; // ✅ 推荐：等价于 (*led_ptr).Pin\n\n\n阿松大\nC\nint p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.": {
+      "sourceText": "和->d的区别\n运算符\n名称\n适用对象\n本质操作\n.\n点运算符\n结构体变量 (实体)\n直接访问成员\n->\n箭头运算符\n结构体指针 (地址)\n先解引用，再访问成员\nC\ntypedef struct { int Pin; int Mode; } LED_CONFIG;\n// 定义一个实体变量 \nled1 LED_CONFIG led1; // 直接赋值 \nled1.Pin = GPIO_PIN_5; // ✅ 正确：用 . 访问实体 \nled1.Mode = GPIO_MODE_OUTPUT_PP;\n// 定义一个指针变量 \nled_ptr LED_CONFIG *led_ptr; // 给指针指向的对象赋值 // 写法 1：标准写法，先解引用 *，再用 . \n(*led_ptr).Pin = GPIO_PIN_5; // ❌ 正确但繁琐，括号不能少 \n// 写法 2：简化写法，编译器自动帮你做了解引用 \nled_ptr->Pin = GPIO_PIN_5; // ✅ 推荐：等价于 (*led_ptr).Pin\n\n\n阿松大\nC\nint p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.",
+      "targetText": "和->d的区别\n运算符\n名称\n适用对象\n本质操作\n.\n点运算符\n结构体变量 (实体)\n直接访问成员\n->\n箭头运算符\n结构体指针 (地址)\n先解引用，再访问成员\nC\ntypedef struct { int Pin; int Mode; } LED_CONFIG;\n// 定义一个实体变量 \nled1 LED_CONFIG led1; // 直接赋值 \nled1.Pin = GPIO_PIN_5; // ✅ 正确：用 . 访问实体 \nled1.Mode = GPIO_MODE_OUTPUT_PP;\n// 定义一个指针变量 \nled_ptr LED_CONFIG *led_ptr; // 给指针指向的对象赋值 // 写法 1：标准写法，先解引用 *，再用 . \n(*led_ptr).Pin = GPIO_PIN_5; // ❌ 正确但繁琐，括号不能少 \n// 写法 2：简化写法，编译器自动帮你做了解引用 \nled_ptr->Pin = GPIO_PIN_5; // ✅ 推荐：等价于 (*led_ptr).Pin\n\n\n阿松大\nC\nint p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706488189,
+      "lastSeen": 1795706488189
+    },
+    "v2|google|auto|zh-CN|.和->d的区别\n运算符\n名称\n适用对象\n本质操作\n.\n点运算符\n结构体变量 (实体)\n直接访问成员\n->\n箭头运算符\n结构体指针 (地址)\n先解引用，再访问成员\nC\ntypedef struct { int Pin; int Mode; } LED_CONFIG;\n// 定义一个实体变量 \nled1 LED_CONFIG led1; // 直接赋值 \nled1.Pin = GPIO_PIN_5; // ✅ 正确：用 . 访问实体 \nled1.Mode = GPIO_MODE_OUTPUT_PP;\n// 定义一个指针变量 \nled_ptr LED_CONFIG *led_ptr; // 给指针指向的对象赋值 // 写法 1：标准写法，先解引用 *，再用 . \n(*led_ptr).Pin = GPIO_PIN_5; // ❌ 正确但繁琐，括号不能少 \n// 写法 2：简化写法，编译器自动帮你做了解引用 \nled_ptr->Pin = GPIO_PIN_5; // ✅ 推荐：等价于 (*led_ptr).Pin\n\n\n阿松大\nC\nint p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.": {
+      "sourceText": ".和->d的区别\n运算符\n名称\n适用对象\n本质操作\n.\n点运算符\n结构体变量 (实体)\n直接访问成员\n->\n箭头运算符\n结构体指针 (地址)\n先解引用，再访问成员\nC\ntypedef struct { int Pin; int Mode; } LED_CONFIG;\n// 定义一个实体变量 \nled1 LED_CONFIG led1; // 直接赋值 \nled1.Pin = GPIO_PIN_5; // ✅ 正确：用 . 访问实体 \nled1.Mode = GPIO_MODE_OUTPUT_PP;\n// 定义一个指针变量 \nled_ptr LED_CONFIG *led_ptr; // 给指针指向的对象赋值 // 写法 1：标准写法，先解引用 *，再用 . \n(*led_ptr).Pin = GPIO_PIN_5; // ❌ 正确但繁琐，括号不能少 \n// 写法 2：简化写法，编译器自动帮你做了解引用 \nled_ptr->Pin = GPIO_PIN_5; // ✅ 推荐：等价于 (*led_ptr).Pin\n\n\n阿松大\nC\nint p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.",
+      "targetText": ".和->d的区别\n运算符\n名称\n适用对象\n本质操作\n.\n点运算符\n结构体变量 (实体)\n直接访问成员\n->\n箭头运算符\n结构体指针 (地址)\n先解引用，再访问成员\nC\ntypedef struct { int Pin; int Mode; } LED_CONFIG;\n// 定义一个实体变量 \nled1 LED_CONFIG led1; // 直接赋值 \nled1.Pin = GPIO_PIN_5; // ✅ 正确：用 . 访问实体 \nled1.Mode = GPIO_MODE_OUTPUT_PP;\n// 定义一个指针变量 \nled_ptr LED_CONFIG *led_ptr; // 给指针指向的对象赋值 // 写法 1：标准写法，先解引用 *，再用 . \n(*led_ptr).Pin = GPIO_PIN_5; // ❌ 正确但繁琐，括号不能少 \n// 写法 2：简化写法，编译器自动帮你做了解引用 \nled_ptr->Pin = GPIO_PIN_5; // ✅ 推荐：等价于 (*led_ptr).Pin\n\n\n阿松大\nC\nint p; //这是一个普通的整型变量\nint *p; //首先从P 处开始,先与*结合,所以说明P 是一个指针,然后再与int 结合,说明指针所指向的内容的类型为int 型.所以P是一个返回整型数据的指针\nint p[3]; //首先从P 处开始,先与[]结合,说明P 是一个数组,然后与int 结合,说明数组里的元素是整型的,所以P 是一个由整型数据组成的数组\nint *p[3]; //首先从P 处开始,先与[]结合,因为其优先级比*高,所以P 是一个数组,然后再与*结合,说明数组里的元素是指针类型,然后再与int 结合,说明指针所指向的内容的类型是整型的,所以P 是一个由返回整型数据的指针所组成的数组\nint (*p)[3]; //首先从P 处开始,先与*结合,说明P 是一个指针然后再与[]结合(与\"()\"这步可以忽略,只是为了改变优先级),说明指针所指向的内容是一个数组,然后再与int 结合,说明数组里的元素是整型的.所以P 是一个指向由整型数据组成的数组的指针\nint **p; //首先从P 开始,先与*结合,说是P 是一个指针,然后再与*结合,说明指针所指向的元素是指针,然后再与int 结合,说明该指针所指向的元素是整型数据.由于二级指针以及更高级的指针极少用在复杂的类型中,所以后面更复杂的类型我们就不考虑多级指针了,最多只考虑一级指针.\nint p(int); //从P 处起,先与()结合,说明P 是一个函数,然后进入()里分析,说明该函数有一个整型变量的参数,然后再与外面的int 结合,说明函数的返回值是一个整型数据\nInt (*p)(int); //从P 处开始,先与指针结合,说明P 是一个指针,然后与()结合,说明指针指向的是一个函数,然后再与()里的int 结合,说明函数有一个int 型的参数,再与最外层的int 结合,说明函数的返回类型是整型,所以P 是一个指向有一个整型参数且返回类型为整型的函数的指针\nint *(*p(int))[3]; //可以先跳过,不看这个类型,过于复杂从P 开始,先与()结合,说明P 是一个函数,然后进入()里面,与int 结合,说明函数有一个整型变量参数,然后再与外面的*结合,说明函数返回的是一个指针,,然后到最外面一层,先与[]结合,说明返回的指针指向的是一个数组,然后再与*结合,说明数组里的元素是指针,然后再与int 结合,说明指针指向的内容是整型数据.所以P 是一个参数为一个整数据且返回一个指向由整型指针变量组成的数组的指针变量的函数.",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706495153,
+      "lastSeen": 1795706495153
+    },
+    "v2|google|auto|zh-CN|阿松大": {
+      "sourceText": "阿松大",
+      "targetText": "阿松大",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706498553,
+      "lastSeen": 1795706498553
+    },
+    "v2|google|auto|zh-CN|推挽输出模式的": {
+      "sourceText": "推挽输出模式的",
+      "targetText": "推挽输出模式的",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706687645,
+      "lastSeen": 1795706687645
+    },
+    "v2|google|auto|zh-CN|timeline": {
+      "sourceText": "timeline",
+      "targetText": "时间线",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706772311,
+      "lastSeen": 1795706772311
+    },
+    "v2|google|auto|zh-CN|分辨率": {
+      "sourceText": "分辨率",
+      "targetText": "分辨率",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1795706866889,
+      "lastSeen": 1795706866889
+    },
+    "v2|google|auto|zh-CN|不然有时候会进入奇怪的状态": {
+      "sourceText": "不然有时候会进入奇怪的状态",
+      "targetText": "不然有时候会进入奇怪的状态",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1797348016315,
+      "lastSeen": 1797348016315
+    },
+    "v2|google|auto|zh-CN|tgvgb啊实打实的啊实打实的hhhhhgjsnsnbshsnsnsbzhznznznshzjnsbxhxjxndbhzjnsbdgdhdndb\ndjdjwnsbshshsjsndbdhshshvvvhnbghnbghnvfhjb": {
+      "sourceText": "tgvgb啊实打实的啊实打实的hhhhhgjsnsnbshsnsnsbzhznznznshzjnsbxhxjxndbhzjnsbdgdhdndb\ndjdjwnsbshshsjsndbdhshshvvvhnbghnbghnvfhjb",
+      "targetText": "tgvgb啊实打实的啊实打实的hhhhhgjsnsnbshsnsnsbzhznznznshzjnsbxhxjxndbhzjnsbdgdhdndb\ndjdjwnsbshshsjsndbdhshshvvvhnbghnbghnvfhjb",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1797348122722,
+      "lastSeen": 1797348122722
+    },
+    "v2|google|auto|zh-CN|超时等待": {
+      "sourceText": "超时等待",
+      "targetText": "超时等待",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1797348133632,
+      "lastSeen": 1797348133632
+    },
+    "v2|google|auto|zh-CN|Obsidian 插件用途对照表": {
+      "sourceText": "Obsidian 插件用途对照表",
+      "targetText": "Obsidian 插件用途对照表",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798033687326,
+      "lastSeen": 1798033687326
+    },
+    "v2|google|auto|zh-CN|Obsidian": {
+      "sourceText": "Obsidian",
+      "targetText": "黑曜石",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "黑曜石"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1798033687326,
+      "lastSeen": 1798033687326
+    },
+    "v2|google|auto|zh-CN|Keyboard": {
+      "sourceText": "Keyboard",
+      "targetText": "键盘",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "键盘"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1798033687326,
+      "lastSeen": 1798033687326
+    },
+    "v2|google|auto|zh-CN|指针加上偏移量的引用": {
+      "sourceText": "指针加上偏移量的引用",
+      "targetText": "指针加上偏移量的引用",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798116609744,
+      "lastSeen": 1798116609744
+    },
+    "v2|google|auto|zh-CN|函数内联": {
+      "sourceText": "函数内联",
+      "targetText": "函数内联",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798116660800,
+      "lastSeen": 1798116660800
+    },
+    "v2|google|auto|zh-CN|三": {
+      "sourceText": "三",
+      "targetText": "三",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117018492,
+      "lastSeen": 1798117018492
+    },
+    "v2|google|auto|zh-CN|它会填充整个缓存行": {
+      "sourceText": "它会填充整个缓存行",
+      "targetText": "它会填充整个缓存行",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117058294,
+      "lastSeen": 1798117058294
+    },
+    "v2|google|auto|zh-CN|多进程是另一种形式的并行编程": {
+      "sourceText": "多进程是另一种形式的并行编程",
+      "targetText": "多进程是另一种形式的并行编程",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117105740,
+      "lastSeen": 1798117105740
+    },
+    "v2|google|auto|zh-CN|仅用于说明原理": {
+      "sourceText": "仅用于说明原理",
+      "targetText": "仅用于说明原理",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117134660,
+      "lastSeen": 1798117134660
+    },
+    "v2|google|auto|zh-CN|thread_function": {
+      "sourceText": "thread_function",
+      "targetText": "线程函数",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117140927,
+      "lastSeen": 1798117140927
+    },
+    "v2|google|auto|zh-CN|19": {
+      "sourceText": "19",
+      "targetText": "19",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117163199,
+      "lastSeen": 1798117163199
+    },
+    "v2|google|auto|zh-CN|_mm_set1_epi32": {
+      "sourceText": "_mm_set1_epi32",
+      "targetText": "_mm_set1_epi32",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117598886,
+      "lastSeen": 1798117598886
+    },
+    "v2|google|auto|zh-CN|vectorization": {
+      "sourceText": "vectorization",
+      "targetText": "矢量化",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117602802,
+      "lastSeen": 1798117602802
+    },
+    "v2|google|auto|zh-CN|的悬浮弹窗变成一个可编辑": {
+      "sourceText": "的悬浮弹窗变成一个可编辑",
+      "targetText": "的悬浮弹窗变成一个可编辑",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117623441,
+      "lastSeen": 1798117623441
+    },
+    "v2|google|auto|zh-CN|编辑时的光标位置和滚动位置": {
+      "sourceText": "编辑时的光标位置和滚动位置",
+      "targetText": "编辑时的光标位置和滚动位置",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117644853,
+      "lastSeen": 1798117644853
+    },
+    "v2|google|auto|zh-CN|支持网页浏览": {
+      "sourceText": "支持网页浏览",
+      "targetText": "支持网页浏览",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117650725,
+      "lastSeen": 1798117650725
+    },
+    "v2|google|auto|zh-CN|PDF": {
+      "sourceText": "PDF",
+      "targetText": "PDF",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117654251,
+      "lastSeen": 1798117654251
+    },
+    "v2|google|auto|zh-CN|在文件资源管理器里显示每个文件夹下的笔记数量": {
+      "sourceText": "在文件资源管理器里显示每个文件夹下的笔记数量",
+      "targetText": "在文件资源管理器里显示每个文件夹下的笔记数量",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 2,
+      "firstSeen": 1798117692681,
+      "lastSeen": 1798465940819
+    },
+    "v2|google|auto|zh-CN|有助于提高实时性": {
+      "sourceText": "有助于提高实时性",
+      "targetText": "有助于提高实时性",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117773856,
+      "lastSeen": 1798117773856
+    },
+    "v2|google|auto|zh-CN|是否推荐内联": {
+      "sourceText": "是否推荐内联",
+      "targetText": "是否推荐内联",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117776223,
+      "lastSeen": 1798117776223
+    },
+    "v2|google|auto|zh-CN|指令集架构": {
+      "sourceText": "指令集架构",
+      "targetText": "指令集架构",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 2,
+      "firstSeen": 1798117907496,
+      "lastSeen": 1798117977504
+    },
+    "v2|google|auto|zh-CN|整套指令集合与寄存器约定，它规定了可用的指令种类、数据类型、寄存器数量与寻址方式，以及可实现的并行能力。": {
+      "sourceText": "整套指令集合与寄存器约定，它规定了可用的指令种类、数据类型、寄存器数量与寻址方式，以及可实现的并行能力。",
+      "targetText": "整套指令集合与寄存器约定，它规定了可用的指令种类、数据类型、寄存器数量与寻址方式，以及可实现的并行能力。",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117911758,
+      "lastSeen": 1798117911758
+    },
+    "v2|google|auto|zh-CN|ture，ISA）是处理器向软件层提供的一整套指令集合与寄存器约定，它规定了可用的指令种类、数据类型、寄存器数量与寻址方式，以及可实现的并行能力。它构成了软件与硬件之间的契约：编译器依据这一契约生成机器码，处理器": {
+      "sourceText": "ture，ISA）是处理器向软件层提供的一整套指令集合与寄存器约定，它规定了可用的指令种类、数据类型、寄存器数量与寻址方式，以及可实现的并行能力。它构成了软件与硬件之间的契约：编译器依据这一契约生成机器码，处理器",
+      "targetText": "ture，ISA）是处理器向软件层提供的一整套指令集合与寄存器约定，它规定了可用的指令种类、数据类型、寄存器数量与寻址方式，以及可实现的并行能力。它构成了软件与硬件之间的契约：编译器依据这一契约生成机器码，处理器",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117913029,
+      "lastSeen": 1798117913029
+    },
+    "v2|google|auto|zh-CN|同时牵涉编译器与处理器的指令集架构。只有理解并利用这些底层细节——例如指令延迟、可用的向量寄存器宽度与并行通道数——才可能写出更高效的代码。\n\n在《性能优化技术详解》中，指令集架构被进一步定位为“指令级优化所依赖的底层对象”：原文指出，指令级优化涉及到编译器和处理器的指令集": {
+      "sourceText": "同时牵涉编译器与处理器的指令集架构。只有理解并利用这些底层细节——例如指令延迟、可用的向量寄存器宽度与并行通道数——才可能写出更高效的代码。\n\n在《性能优化技术详解》中，指令集架构被进一步定位为“指令级优化所依赖的底层对象”：原文指出，指令级优化涉及到编译器和处理器的指令集",
+      "targetText": "同时牵涉编译器与处理器的指令集架构。只有理解并利用这些底层细节——例如指令延迟、可用的向量寄存器宽度与并行通道数——才可能写出更高效的代码。\n\n在《性能优化技术详解》中，指令集架构被进一步定位为“指令级优化所依赖的底层对象”：原文指出，指令级优化涉及到编译器和处理器的指令集",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117921098,
+      "lastSeen": 1798117921098
+    },
+    "v2|google|auto|zh-CN|Preview": {
+      "sourceText": "Preview",
+      "targetText": "预览",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117953131,
+      "lastSeen": 1798117953131
+    },
+    "v2|google|auto|zh-CN|灵感来自同名": {
+      "sourceText": "灵感来自同名",
+      "targetText": "灵感来自同名",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798117956166,
+      "lastSeen": 1798117956166
+    },
+    "v2|google|auto|zh-CN|假设这个条件分支是可预测的": {
+      "sourceText": "假设这个条件分支是可预测的",
+      "targetText": "假设这个条件分支是可预测的",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798118078313,
+      "lastSeen": 1798118078313
+    },
+    "v2|google|auto|zh-CN|笔记属性": {
+      "sourceText": "笔记属性",
+      "targetText": "笔记属性",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798118415165,
+      "lastSeen": 1798118415165
+    },
+    "v2|google|auto|zh-CN|指令级优化": {
+      "sourceText": "指令级优化",
+      "targetText": "指令级优化",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798118426884,
+      "lastSeen": 1798118426884
+    },
+    "v2|google|auto|zh-CN|SSE指令集": {
+      "sourceText": "SSE指令集",
+      "targetText": "SSE指令集",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798118435945,
+      "lastSeen": 1798118435945
+    },
+    "v2|google|auto|zh-CN|支持的数据类型宽度以及一次可处理的数据元素数量": {
+      "sourceText": "支持的数据类型宽度以及一次可处理的数据元素数量",
+      "targetText": "支持的数据类型宽度以及一次可处理的数据元素数量",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798119172189,
+      "lastSeen": 1798119172189
+    },
+    "v2|google|auto|zh-CN|邻居发现": {
+      "sourceText": "邻居发现",
+      "targetText": "邻居发现",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798465591977,
+      "lastSeen": 1798465591977
+    },
+    "v2|google|auto|zh-CN|腰部电机动作": {
+      "sourceText": "腰部电机动作",
+      "targetText": "腰部电机动作",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798465632271,
+      "lastSeen": 1798465632271
+    },
+    "v2|google|auto|zh-CN|MSP430-GCC": {
+      "sourceText": "MSP430-GCC",
+      "targetText": "MSP430-GCC",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798465768439,
+      "lastSeen": 1798465768439
+    },
+    "v2|google|auto|zh-CN|1": {
+      "sourceText": "1",
+      "targetText": "1",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798465841219,
+      "lastSeen": 1798465841219
+    },
+    "v2|google|auto|zh-CN|500": {
+      "sourceText": "500",
+      "targetText": "500",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798465846443,
+      "lastSeen": 1798465846443
+    },
+    "v2|google|auto|zh-CN|12": {
+      "sourceText": "12",
+      "targetText": "12",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798465891792,
+      "lastSeen": 1798465891792
+    },
+    "v2|google|auto|zh-CN|Templater": {
+      "sourceText": "Templater",
+      "targetText": "模板器",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798465942575,
+      "lastSeen": 1798465942575
+    },
+    "v2|google|auto|zh-CN|分支": {
+      "sourceText": "分支",
+      "targetText": "分支",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798467407166,
+      "lastSeen": 1798467407166
+    },
+    "v2|google|auto|zh-CN|- 克隆仓库：git clone git@192.168.0.201:sunxu/test.git\n- 创建一个新的分支并切换进去：git checkout -b sx_dev\n- 切换分支：git switch sx_dev 或者 git checkout sx_dev\n- 查看当前仓库的状态：git status\n- 将修改过的文件添加到暂存区域：git add 文件名 或者 git add .（全部添加）\n- 提交更改：git commit -m “提交信息”\n- 拉取：git pull或者git pull origin sx_dev(拉取分支)\n- 提交：git push或者git push origin sx_dev\n- 合并分支：git switch sx_dev , git merge feature , git push\n- 变基合并：git switch feate , git rebase origin/sx_dev , git merge feature\n- 删除分支：git branch -d sx_dev\n- 从远程仓库删除分支：git push origin --delete sx_dev\n- 查看提交历史：git log\n- 查看工作区和暂存区之间的差异：git diff\n- 查看暂存区和最后一次提交之间的差异：git diff --cached\n- 查看分支：git branch\n- 查看远程分支：git branch -r  （-a）查看所有本地和远程分支": {
+      "sourceText": "- 克隆仓库：git clone git@192.168.0.201:sunxu/test.git\n- 创建一个新的分支并切换进去：git checkout -b sx_dev\n- 切换分支：git switch sx_dev 或者 git checkout sx_dev\n- 查看当前仓库的状态：git status\n- 将修改过的文件添加到暂存区域：git add 文件名 或者 git add .（全部添加）\n- 提交更改：git commit -m “提交信息”\n- 拉取：git pull或者git pull origin sx_dev(拉取分支)\n- 提交：git push或者git push origin sx_dev\n- 合并分支：git switch sx_dev , git merge feature , git push\n- 变基合并：git switch feate , git rebase origin/sx_dev , git merge feature\n- 删除分支：git branch -d sx_dev\n- 从远程仓库删除分支：git push origin --delete sx_dev\n- 查看提交历史：git log\n- 查看工作区和暂存区之间的差异：git diff\n- 查看暂存区和最后一次提交之间的差异：git diff --cached\n- 查看分支：git branch\n- 查看远程分支：git branch -r  （-a）查看所有本地和远程分支",
+      "targetText": "- 克隆仓库：git clone git@192.168.0.201:sunxu/test.git\n- 创建一个新的分支并切换进去：git checkout -b sx_dev\n- 切换分支：git switch sx_dev 或者 git checkout sx_dev\n- 查看当前仓库的状态：git status\n- 将修改过的文件添加到暂存区域：git add 文件名 或者 git add .（全部添加）\n- 提交更改：git commit -m “提交信息”\n- 拉取：git pull或者git pull origin sx_dev(拉取分支)\n- 提交：git push或者git push origin sx_dev\n- 合并分支：git switch sx_dev , git merge feature , git push\n- 变基合并：git switch feate , git rebase origin/sx_dev , git merge feature\n- 删除分支：git branch -d sx_dev\n- 从远程仓库删除分支：git push origin --delete sx_dev\n- 查看提交历史：git log\n- 查看工作区和暂存区之间的差异：git diff\n- 查看暂存区和最后一次提交之间的差异：git diff --cached\n- 查看分支：git branch\n- 查看远程分支：git branch -r  （-a）查看所有本地和远程分支",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798467407200,
+      "lastSeen": 1798467407200
+    },
+    "v2|google|auto|zh-CN|origin": {
+      "sourceText": "origin",
+      "targetText": "起源",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "起源",
+            "来源",
+            "原点"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1798467419971,
+      "lastSeen": 1798467419971
+    },
+    "v2|google|auto|zh-CN|git": {
+      "sourceText": "git",
+      "targetText": "git",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798467423000,
+      "lastSeen": 1798467423000
+    },
+    "v2|google|auto|zh-CN|switch": {
+      "sourceText": "switch",
+      "targetText": "转变",
+      "sourceLang": "en",
+      "targetLang": "zh-CN",
+      "pos": [
+        {
+          "pos": "名词",
+          "terms": [
+            "开关",
+            "交换机",
+            "断路器"
+          ]
+        },
+        {
+          "pos": "动词",
+          "terms": [
+            "交换",
+            "替换",
+            "刷"
+          ]
+        }
+      ],
+      "type": "word",
+      "count": 1,
+      "firstSeen": 1798467424644,
+      "lastSeen": 1798467424644
+    },
+    "v2|google|auto|zh-CN|创建一个新的分支并切换进去": {
+      "sourceText": "创建一个新的分支并切换进去",
+      "targetText": "创建一个新的分支并切换进去",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798467442110,
+      "lastSeen": 1798467442110
+    },
+    "v2|google|auto|zh-CN|的文件添加到暂存区域：git add 文件名 或者 git add .（全部添加）\n提交更改：git commit -m “提交信息”\n提交：git push或者git push origin sx_dev\n变基合并：git switch feate , git rebase origin/sx_dev , git merge feature\n查看提交历史：git log\n查看工作区和暂存区之间的差异：git diff\n查看暂存区和最后一次提交之间的差异：git diff --cached\n标签": {
+      "sourceText": "的文件添加到暂存区域：git add 文件名 或者 git add .（全部添加）\n提交更改：git commit -m “提交信息”\n提交：git push或者git push origin sx_dev\n变基合并：git switch feate , git rebase origin/sx_dev , git merge feature\n查看提交历史：git log\n查看工作区和暂存区之间的差异：git diff\n查看暂存区和最后一次提交之间的差异：git diff --cached\n标签",
+      "targetText": "的文件添加到暂存区域：git add 文件名 或者 git add .（全部添加）\n提交更改：git commit -m “提交信息”\n提交：git push或者git push origin sx_dev\n变基合并：git switch feate , git rebase origin/sx_dev , git merge feature\n查看提交历史：git log\n查看工作区和暂存区之间的差异：git diff\n查看暂存区和最后一次提交之间的差异：git diff --cached\n标签",
+      "sourceLang": "zh-CN",
+      "targetLang": "zh-CN",
+      "pos": [],
+      "type": "sentence",
+      "count": 1,
+      "firstSeen": 1798467489429,
+      "lastSeen": 1798467489429
+    }
+  }
+}

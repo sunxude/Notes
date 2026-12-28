@@ -1,7 +1,12 @@
 [
+  "pdf-plus",
+  "karpathywiki",
   "obsidian-excalidraw-plugin",
+  "file-explorer-note-count",
+  "mouse-tooltip-translator",
+  "omnisearch",
+  "remember-cursor-position",
   "obsidian-tasks-plugin",
-  "calendar-beta",
-  "obsidian-day-planner",
-  "cm-editor-syntax-highlight-obsidian"
+  "templater-obsidian",
+  "obsidian-hover-editor"
 ]

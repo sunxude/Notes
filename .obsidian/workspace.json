@@ -4,53 +4,57 @@
     "type": "split",
     "children": [
       {
-        "id": "db64d64a945b3bbd",
+        "id": "50635a9620e67caa",
         "type": "tabs",
         "children": [
           {
-            "id": "6795d041c306c479",
+            "id": "f9483c8c7ac366e0",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "嵌入式软件开发思维导图.png"
+              },
+              "icon": "lucide-image",
+              "title": "嵌入式软件开发思维导图"
+            }
+          },
+          {
+            "id": "304d3e1efd97a629",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "git操作命令.md",
+                "file": "git相关/git操作命令.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "git操作命令"
             }
           },
           {
-            "id": "96b570a715746f43",
+            "id": "324b1fbfaf34aa70",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "算法/空间复杂度.md",
+                "file": "01-读书笔记/阅读计划.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "空间复杂度"
-            }
-          },
-          {
-            "id": "1975a604f77eae4e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C语言/数组.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "数组"
+              "title": "阅读计划"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -70,7 +74,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -107,7 +113,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 349.5
   },
   "right": {
     "id": "d2538f8a3c1bf435",
@@ -117,39 +123,6 @@
         "id": "83bd400955c7c80d",
         "type": "tabs",
         "children": [
-          {
-            "id": "90ac1c32b159116e",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "算法/时间复杂度.md",
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "时间复杂度 的反向链接列表"
-            }
-          },
-          {
-            "id": "408e94fc9dc61fa0",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "算法/时间复杂度.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "时间复杂度 的出链列表"
-            }
-          },
           {
             "id": "7b06cc286dc394ce",
             "type": "leaf",
@@ -185,41 +158,93 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "算法/时间复杂度.md",
+                "file": "C语言/栈溢出.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "时间复杂度 的大纲"
+              "title": "栈溢出 的大纲"
             }
           },
           {
-            "id": "036927414a5e1850",
+            "id": "8e10f72d8e8e3c9b",
             "type": "leaf",
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           },
           {
-            "id": "d19ccd3323fc0aac",
+            "id": "7229708c55a66d08",
+            "type": "leaf",
+            "state": {
+              "type": "llm-wiki-query-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "llm-wiki-query-view"
+            }
+          },
+          {
+            "id": "8ac83a0191c9fc94",
+            "type": "leaf",
+            "state": {
+              "type": "planner-time-tracker",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "planner-time-tracker"
+            }
+          },
+          {
+            "id": "59d962067a8cd99f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "C语言/性能优化技术详解.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "0a3ec35fecd1aeb5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "C语言/性能优化技术详解.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "a5dda4c33d2bcf3b",
             "type": "leaf",
             "state": {
               "type": "planner-timeline",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Timeline"
+              "icon": "lucide-ghost",
+              "title": "planner-timeline"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 540.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -230,36 +255,68 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
+      "workspaces:管理工作区布局": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "karpathywiki:摄入当前文件": false,
+      "karpathywiki:查询 Wiki": false,
+      "karpathywiki:渲染当前已配置的 LLM Wiki 图": false,
       "obsidian-excalidraw-plugin:新建绘图文件": false,
-      "obsidian-day-planner:Open Timeline": false,
-      "obsidian-day-planner:Open Multi-Day View": false
+      "mouse-tooltip-translator:Open translation panel": false,
+      "mouse-tooltip-translator:Open vocabulary list": false,
+      "mouse-tooltip-translator:Translate page / Restore": false,
+      "omnisearch:Omnisearch": false,
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "1975a604f77eae4e",
+  "active": "304d3e1efd97a629",
   "lastOpenFiles": [
-    "C语言/指针.md",
-    "C语言/数组.md",
-    "算法/数据结构.md",
-    "C语言/递归.md",
-    "C语言/链表.md",
-    "C语言/栈溢出.md",
-    "工作总结/2026-1-21.md",
-    "算法/时间复杂度.md",
-    "通信/CAN.md",
-    "常见问题.md",
-    "C语言/栈.md",
-    "C语言/性能优化技术详解.md",
-    "C语言/退出方式.md",
-    "C语言/进程间通信（IPC）.md",
-    "C语言/库.md",
-    "C语言/多线程.md",
-    "C语言/函数参数.md",
-    "C语言/多进程.md",
+    "git相关/git合并分支.md",
+    "git相关/git操作命令.md",
+    "01-读书笔记/阅读计划.md",
+    "底盘代码描述.md",
+    "待处理.md",
+    "充电桩.md",
+    "华为E3372无线网卡Hilink模式改Modem模式（刷机）.md",
     "未命名.md",
-    "git操作命令.md",
-    "工作总结",
+    "01-读书笔记/C和指针",
     "嵌入式软件开发思维导图.png",
+    "01-读书笔记",
+    "Obsidian 插件用途对照表.md",
+    "templater/读书笔记-Templater.md",
+    "templater",
+    "公司/问题.md",
     "学习路径.md",
-    "算法/空间复杂度.md"
+    "公司/网络驱动程序接口规范（NDIS）.md",
+    "公司/网络驱动程序接口规范.md",
+    "公司/盛泰奇stp-80电机测试.md",
+    "公司/技术文档通用模板.md",
+    "固件升级.md",
+    "电机相关.md",
+    "常见问题.md",
+    "操作.md",
+    "Hardware/SIT3485E-V1.2-cn.pdf",
+    "公司/UDH3-7_RS485指令提取.md",
+    "公司/STS3032分析.md",
+    "Obsidian Markdown 导出 PDF 分页与 CSS 可视化.md",
+    "公司/透传模块测试.md",
+    "公司/路由器配置.md",
+    "公司/机械臂操作及问题排查.md",
+    "公司",
+    "pdf/C++ Primer Plus（第6版）_中文版_带书签_超清.pdf",
+    "hello.c",
+    "git相关",
+    "picture/Pasted image 20260304111218.png",
+    "picture/Pasted image 20260227134209.png",
+    "picture/d9bfcabfea1ddee702ab04b38f29a34d.jpg",
+    "picture/3527f0bc0414e89d3d02b3506d43fda8.jpg",
+    "picture/3d打印件100°.jpg",
+    "picture/3d打印件230°.jpg",
+    "pdf/Fundamentals.of.Power.Electronics.3rd.Edition.pdf",
+    "pdf/STM32参考手册.pdf",
+    "STP124_Test_report/位置往复测试_高速度短行程工况.png",
+    "STP124_Test_report/速度测试_低速旋转_运行细节图.png",
+    "STP124_Test_report/速度测试_低速旋转_拐点细节图.png"
   ]
 }
